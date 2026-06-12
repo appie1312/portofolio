@@ -9,6 +9,7 @@ import Pokemon from './components/pokemon.jsx';
 import List from './components/PokemonList.jsx';
 import Teams from './components/teams.jsx';
 import PokemonDetail from './components/PokemonDetail.jsx';
+import NotFound from './components/not-found.jsx';
 
 function App() {
 
@@ -41,6 +42,7 @@ function App() {
         <Route path="/projecten/list" element={<List />} />
         <Route path="/projecten/teams" element={<Teams />} />
         <Route path="/projecten/list/:name" element={<PokemonDetail />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </>
   );

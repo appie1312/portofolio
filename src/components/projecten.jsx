@@ -1,6 +1,8 @@
 import { NavLink } from "react-router-dom";
 
 export default function Projecten() {
+    const drivingSchoolUrl = import.meta.env.VITE_AUTORIJSCHOOL_URL || (import.meta.env.DEV ? "http://127.0.0.1:8000" : "");
+
     return (
         <main className="projects-page">
             <section className="container projects-section">
@@ -119,10 +121,17 @@ export default function Projecten() {
                                     <span>Bootstrap</span>
                                 </div>
 
-                                <a href="http://127.0.0.1:8000" target="_blank" rel="noreferrer" className="btn project-link">
-                                    Open lokaal project
-                                    <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
-                                </a>
+                                {drivingSchoolUrl ? (
+                                    <a href={drivingSchoolUrl} target="_blank" rel="noreferrer" className="btn project-link">
+                                        Bekijk het project
+                                        <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                    </a>
+                                ) : (
+                                    <span className="project-link project-link-disabled" aria-disabled="true">
+                                        Demo binnenkort online
+                                        <i className="bi bi-clock" aria-hidden="true"></i>
+                                    </span>
+                                )}
                             </div>
                         </div>
 

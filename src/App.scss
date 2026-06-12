@@ -785,6 +785,43 @@ a:focus-visible {
     transform: translateX(3px);
 }
 
+.project-link-disabled {
+    border-color: $lightgray !important;
+    background-color: $lightgray !important;
+    color: $gray !important;
+    cursor: not-allowed;
+}
+
+.not-found-page {
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    background-color: $superlightgray;
+}
+
+.not-found-content {
+    max-width: 42rem;
+    text-align: center;
+}
+
+.not-found-content .section-label {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.not-found-content h1 {
+    margin: 1.25rem 0 0.75rem;
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 700;
+    letter-spacing: -0.06em;
+}
+
+.not-found-content > p:not(.section-label) {
+    margin-bottom: 2rem;
+    color: $gray !important;
+    font-size: 1.05rem;
+}
+
 .driving-preview-column {
     background: linear-gradient(145deg, #b8f263, #73b936);
 }

@@ -1,16 +1,26 @@
-# React + Vite
+# Portfolio Abdulkadir Abdalla
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React-portfolio gebouwd met Vite, React Router, Bootstrap en SCSS.
 
-Currently, two official plugins are available:
+## Lokaal starten
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Controleren
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm run lint
+npm run build
+```
 
-## Expanding the ESLint configuration
+## Deployen op Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Push deze map naar een GitHub-repository.
+2. Importeer de repository in Vercel.
+3. Vercel gebruikt automatisch `npm run build` en publiceert `dist`.
+4. Voeg eventueel `VITE_AUTORIJSCHOOL_URL` toe bij **Settings > Environment Variables** als de Laravel-demo online staat.
+
+De SPA-rewrite in `vercel.json` zorgt dat directe links zoals `/over-mij` en `/projecten/pokemon` blijven werken.
