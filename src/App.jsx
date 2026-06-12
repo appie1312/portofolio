@@ -10,6 +10,7 @@ import List from './components/PokemonList.jsx';
 import Teams from './components/teams.jsx';
 import PokemonDetail from './components/PokemonDetail.jsx';
 import NotFound from './components/not-found.jsx';
+import Rijschool from './components/rijschool.jsx';
 
 function App() {
 
@@ -20,6 +21,7 @@ function App() {
       "/": "Abdulkadir Abdalla | Software Developer",
       "/over-mij": "Over Abdulkadir | Software Developer",
       "/projecten": "Projecten van Abdulkadir Abdalla",
+      "/projecten/rijschool": "Autorijschool Rijvaardig | Project",
     };
 
     document.title = pageTitles[location.pathname] || "Project van Abdulkadir Abdalla";
@@ -42,6 +44,7 @@ function App() {
         <Route path="/projecten/list" element={<List />} />
         <Route path="/projecten/teams" element={<Teams />} />
         <Route path="/projecten/list/:name" element={<PokemonDetail />} />
+        <Route path="/projecten/rijschool" element={<Rijschool />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </>

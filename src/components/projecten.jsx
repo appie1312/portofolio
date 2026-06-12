@@ -1,8 +1,6 @@
 import { NavLink } from "react-router-dom";
 
 export default function Projecten() {
-    const drivingSchoolUrl = import.meta.env.VITE_AUTORIJSCHOOL_URL || (import.meta.env.DEV ? "http://127.0.0.1:8000" : "");
-
     return (
         <main className="projects-page">
             <section className="container projects-section">
@@ -33,21 +31,18 @@ export default function Projecten() {
                                     <span></span>
                                     <small>pokemon-team.app</small>
                                 </div>
-                                <div className="preview-content">
-                                    <div className="preview-copy">
-                                        <span className="preview-label">Pokémon team builder</span>
-                                        <strong>Bouw jouw eigen team.</strong>
-                                        <div className="preview-button">Start met kiezen</div>
+                                <div className="pokemon-simple-preview">
+                                    <div className="pokemon-simple-preview-nav">
+                                        <strong>Pokémon Teams</strong>
+                                        <div><span>Home</span><span>Pokémon</span><span>Teams</span><span>Terug</span></div>
                                     </div>
-                                    <div className="preview-cards">
-                                        <div className="pokemon-preview-card preview-card-one">
-                                            <i className="bi bi-lightning-charge-fill"></i>
-                                        </div>
-                                        <div className="pokemon-preview-card preview-card-two">
-                                            <i className="bi bi-droplet-fill"></i>
-                                        </div>
-                                        <div className="pokemon-preview-card preview-card-three">
-                                            <i className="bi bi-fire"></i>
+                                    <div className="pokemon-simple-preview-hero">
+                                        <span>PokéAPI project</span>
+                                        <strong>Maak jouw eigen Pokémon-team</strong>
+                                        <p>Bekijk verschillende Pokémon, lees hun gegevens en maak je eigen team.</p>
+                                        <div>
+                                            <b>Bekijk Pokémon</b>
+                                            <b>Maak een team</b>
                                         </div>
                                     </div>
                                 </div>
@@ -61,7 +56,7 @@ export default function Projecten() {
                                         <p className="project-number mb-2">Project 01</p>
                                         <h2 className="mb-0">Pokémon API</h2>
                                     </div>
-                                    <span className="project-status">Schoolproject</span>
+                                    <span className="project-status">Javascript</span>
                                 </div>
 
                                 <p className="project-description">
@@ -121,17 +116,10 @@ export default function Projecten() {
                                     <span>Bootstrap</span>
                                 </div>
 
-                                {drivingSchoolUrl ? (
-                                    <a href={drivingSchoolUrl} target="_blank" rel="noreferrer" className="btn project-link">
-                                        Bekijk het project
-                                        <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
-                                    </a>
-                                ) : (
-                                    <span className="project-link project-link-disabled" aria-disabled="true">
-                                        Demo binnenkort online
-                                        <i className="bi bi-clock" aria-hidden="true"></i>
-                                    </span>
-                                )}
+                                <NavLink to="/projecten/rijschool" className="btn project-link">
+                                    Bekijk het project
+                                    <i className="bi bi-arrow-right" aria-hidden="true"></i>
+                                </NavLink>
                             </div>
                         </div>
 
@@ -143,16 +131,26 @@ export default function Projecten() {
                                 <div className="driving-preview-content">
                                     <div className="driving-preview-nav">
                                         <strong><span>R</span> Rijvaardig</strong>
-                                        <div>Dashboard&nbsp;&nbsp; Instructeurs&nbsp;&nbsp; Voertuigen</div>
+                                        <div>Dashboard&nbsp;&nbsp; Instructeurs&nbsp;&nbsp; Wagenpark</div>
                                     </div>
                                     <div className="driving-preview-hero">
                                         <p>Rijschoolbeheer</p>
-                                        <strong>Alles voor een duidelijk wagenpark.</strong>
-                                        <span>Beheer instructeurs en lesvoertuigen vanuit één omgeving.</span>
+                                        <strong>Rust in planning, grip op elk voertuig.</strong>
+                                        <span>Een compacte beheeromgeving voor instructeurs, lesauto&apos;s en toewijzingen.</span>
+                                    </div>
+                                    <div className="driving-preview-stats">
+                                        <div><b>12</b><span>Actieve voertuigen</span></div>
+                                        <div><b>05</b><span>Beschikbare instructeurs</span></div>
+                                        <div><b>03</b><span>Open taken vandaag</span></div>
                                     </div>
                                     <div className="driving-preview-cards">
-                                        <div><b>Instructeurs</b><span>Medewerkers bekijken</span></div>
-                                        <div><b>Wagenpark</b><span>Voertuigen beheren</span></div>
+                                        <div><b>Wagenpark</b><span>Keuringen en types in beeld</span></div>
+                                        <div><b>Planning</b><span>Koppelingen direct aanpassen</span></div>
+                                    </div>
+                                    <div className="driving-preview-strip">
+                                        <span>Kenteken</span>
+                                        <span>Instructeur</span>
+                                        <span>Status</span>
                                     </div>
                                 </div>
                             </div>

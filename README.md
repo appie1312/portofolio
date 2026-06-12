@@ -21,6 +21,4 @@ npm run build
 1. Push deze map naar een GitHub-repository.
 2. Importeer de repository in Vercel.
 3. Vercel gebruikt automatisch `npm run build` en publiceert `dist`.
-4. Voeg eventueel `VITE_AUTORIJSCHOOL_URL` toe bij **Settings > Environment Variables** als de Laravel-demo online staat.
-
 De SPA-rewrite in `vercel.json` zorgt dat directe links zoals `/over-mij` en `/projecten/pokemon` blijven werken.
