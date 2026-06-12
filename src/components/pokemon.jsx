@@ -3,43 +3,24 @@ import PokemonNav from "./PokemonNav";
 
 function Pokemon() {
     return (
-        <main className="pokemon-app pokemon-home">
+        <main className="pokemon-simple-page">
             <PokemonNav />
-            <section className="container pokemon-hero">
-                <div className="row align-items-center g-5">
-                    <div className="col-lg-7">
-                        <p className="pokemon-eyebrow">Pokémon team planner</p>
-                        <h1>Ontdek. Kies. Bouw je team.</h1>
-                        <p className="pokemon-hero-text">
-                            Bekijk Pokémon uit de PokéAPI, ontdek hun eigenschappen en stel een team samen van maximaal vier favorieten.
+            <section className="container py-5">
+                <div className="row justify-content-center text-center py-lg-5">
+                    <div className="col-lg-8">
+                        <span className="badge text-bg-warning mb-3">PokéAPI project</span>
+                        <h1 className="display-4 fw-bold mb-3">Maak jouw eigen Pokémon-team</h1>
+                        <p className="lead text-secondary mb-4">
+                            Bekijk verschillende Pokémon, lees hun gegevens en maak teams met maximaal vier Pokémon.
                         </p>
-                        <div className="d-flex flex-wrap gap-3 pokemon-hero-actions">
-                            <Link to="/projecten/list" className="btn pokemon-primary-button">
-                                Open de Pokédex
-                                <i className="bi bi-arrow-right" aria-hidden="true"></i>
-                            </Link>
-                            <Link to="/projecten/teams" className="btn pokemon-secondary-button">
-                                Bouw een team
-                            </Link>
-                        </div>
-                    </div>
-                    <div className="col-lg-5">
-                        <div className="pokemon-hero-visual" aria-hidden="true">
-                            <span className="hero-pokeball"></span>
-                            <div className="hero-stat-card stat-card-one">
-                                <i className="bi bi-lightning-charge-fill"></i>
-                                <span>20 Pokémon</span>
-                            </div>
-                            <div className="hero-stat-card stat-card-two">
-                                <i className="bi bi-people-fill"></i>
-                                <span>Teams van 4</span>
-                            </div>
+                        <div className="d-flex flex-wrap justify-content-center gap-2">
+                            <Link to="/projecten/list" className="btn btn-primary">Bekijk Pokémon</Link>
+                            <Link to="/projecten/teams" className="btn btn-outline-primary">Maak een team</Link>
                         </div>
                     </div>
                 </div>
             </section>
         </main>
-
     );
 }
 

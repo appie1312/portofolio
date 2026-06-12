@@ -1,0 +1,172 @@
+{
+  ".codex/hooks.json": {
+    "mtime": 1781269138.0644267,
+    "ast_hash": "f2cfc562191a0b42a87d4078aa9d1805",
+    "semantic_hash": ""
+  },
+  "eslint.config.js": {
+    "mtime": 1763725430.7110877,
+    "ast_hash": "49c8473bcfcec3aef596a5fb04a6df06",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1764323192.6386793,
+    "ast_hash": "d2c077a7c50efe1533664476cc5eb2f0",
+    "semantic_hash": ""
+  },
+  "src/App.jsx": {
+    "mtime": 1781272100.6127412,
+    "ast_hash": "5a32b5c1891c9612bc135aaf334d0e5d",
+    "semantic_hash": ""
+  },
+  "src/components/PokemonDetail.jsx": {
+    "mtime": 1781271298.1578915,
+    "ast_hash": "4b587284d29fcd2b28f6f2a105c058cb",
+    "semantic_hash": ""
+  },
+  "src/components/PokemonList.jsx": {
+    "mtime": 1781271298.1543422,
+    "ast_hash": "86d658eb0a6a1f6782522b9b0a1cf6fb",
+    "semantic_hash": ""
+  },
+  "src/components/PokemonNav.jsx": {
+    "mtime": 1781271298.1417923,
+    "ast_hash": "94998c76fe0b354f018c7afeb29d3e0a",
+    "semantic_hash": ""
+  },
+  "src/components/home.jsx": {
+    "mtime": 1781271078.34932,
+    "ast_hash": "a5a2bbdc39221b726380bcd260da1431",
+    "semantic_hash": ""
+  },
+  "src/components/navbar.jsx": {
+    "mtime": 1781270998.3564162,
+    "ast_hash": "cae7b0a6e3ef9943e927da6cae13ac23",
+    "semantic_hash": ""
+  },
+  "src/components/not-found.jsx": {
+    "mtime": 1781272100.6107545,
+    "ast_hash": "608371c60e3c21d3ec1a0b24a6789a37",
+    "semantic_hash": ""
+  },
+  "src/components/over-mij.jsx": {
+    "mtime": 1781270837.0507798,
+    "ast_hash": "5b096acc007efe50b156c56d89f238ce",
+    "semantic_hash": ""
+  },
+  "src/components/pokemon.jsx": {
+    "mtime": 1781271298.152321,
+    "ast_hash": "d33e59b484042d5052f12bd899b44232",
+    "semantic_hash": ""
+  },
+  "src/components/progressbar.jsx": {
+    "mtime": 1781268926.8001287,
+    "ast_hash": "548497b0ed2e37b05d05c50cfe11d012",
+    "semantic_hash": ""
+  },
+  "src/components/projecten.jsx": {
+    "mtime": 1781272100.6150665,
+    "ast_hash": "0a2cf18f7102ce24e8ef6d52dfaac4e8",
+    "semantic_hash": ""
+  },
+  "src/components/teams.jsx": {
+    "mtime": 1781271444.964257,
+    "ast_hash": "accfe4f98dc8cc7b5edb8c97809949f6",
+    "semantic_hash": ""
+  },
+  "src/main.jsx": {
+    "mtime": 1764323265.5897753,
+    "ast_hash": "7515265d5ae62bb8bd57a56d80aca94a",
+    "semantic_hash": ""
+  },
+  "vercel.json": {
+    "mtime": 1781272100.6070888,
+    "ast_hash": "df0b6f70cb174b8f76d732d89f0411ce",
+    "semantic_hash": ""
+  },
+  "vite.config.js": {
+    "mtime": 1763725430.747007,
+    "ast_hash": "88439104b3c207f17d33ef3160e3b080",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/SKILL.md": {
+    "mtime": 1781269138.0583463,
+    "ast_hash": "387caca7fe66d3151e67c512bc93dd25",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/add-watch.md": {
+    "mtime": 1781269121.392976,
+    "ast_hash": "0df0589623217ca38a12bdcabfb42f4c",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/exports.md": {
+    "mtime": 1781269121.3946495,
+    "ast_hash": "7fb1a81aca17a462db70684a324fcfb0",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/extraction-spec.md": {
+    "mtime": 1781269121.3973134,
+    "ast_hash": "a86a7321597b23cc2b22e011b3dc6e1d",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/github-and-merge.md": {
+    "mtime": 1781269121.4038286,
+    "ast_hash": "cde13df085e4c492aeb7ba298a996d0d",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/hooks.md": {
+    "mtime": 1781269121.4049947,
+    "ast_hash": "3f545db6ce646650bb9de588f5512a27",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/query.md": {
+    "mtime": 1781269121.408348,
+    "ast_hash": "c2a8e798674a81b02aa9975f43023819",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/transcribe.md": {
+    "mtime": 1781269121.4103703,
+    "ast_hash": "70f6aa30d6211f3a2c7e9fc45479f50c",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/update.md": {
+    "mtime": 1781269121.4186287,
+    "ast_hash": "0dad167a95bdb389f02fecffb60b1bc8",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1781272100.6213849,
+    "ast_hash": "4344dbcfc6415e5267f72bc55d11c9d8",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1781268855.5601022,
+    "ast_hash": "750a82e3898d9553c78b7854d47c90cf",
+    "semantic_hash": ""
+  },
+  "src/assets/fonts/OFL.txt": {
+    "mtime": 1764935409.902292,
+    "ast_hash": "d7ae91f6f6713af3be84ce02b8f1bb13",
+    "semantic_hash": ""
+  },
+  "public/vite.svg": {
+    "mtime": 1763725430.9043343,
+    "ast_hash": "8e3a10e157f75ada21ab742c022d5430",
+    "semantic_hash": ""
+  },
+  "src/assets/img/home-img.png": {
+    "mtime": 1765269472.095783,
+    "ast_hash": "55b5da18894f8121d940361fd0bbffe9",
+    "semantic_hash": ""
+  },
+  "src/assets/img/name.png": {
+    "mtime": 1764791721.386418,
+    "ast_hash": "2465e01af3dc9e12caa764caba4f1db4",
+    "semantic_hash": ""
+  },
+  "src/assets/react.svg": {
+    "mtime": 1763725430.8781743,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  }
+}

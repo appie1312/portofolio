@@ -15,26 +15,28 @@ function PokemonDetail() {
     fetchData();
   }, [name]);
 
-  if (!pokemon) return <div className="pokemon-loading">Pokémon laden...</div>;
+  if (!pokemon) return <p className="text-center py-5">Pokémon laden...</p>;
 
   return (
-    <main className="pokemon-app">
+    <main className="pokemon-simple-page">
       <PokemonNav />
-      <section className="container pokemon-page-section">
-        <div className="pokemon-detail-card">
-          <div className="pokemon-detail-visual">
-            <span className="detail-number">#{String(pokemon.id).padStart(3, "0")}</span>
-            <img src={pokemon.sprites.front_default} alt={pokemon.name} width="220" height="220" />
-          </div>
-          <div className="pokemon-detail-content">
-            <p className="pokemon-eyebrow">Pokémon profiel</p>
-            <h1 className="text-capitalize">{pokemon.name}</h1>
-            <p className="pokemon-detail-intro">Basisgegevens uit de PokéAPI.</p>
-            <dl className="pokemon-stats">
-              <div><dt>Lengte</dt><dd>{pokemon.height / 10} m</dd></div>
-              <div><dt>Gewicht</dt><dd>{pokemon.weight / 10} kg</dd></div>
-              <div><dt>Type</dt><dd className="text-capitalize">{pokemon.types.map(t => t.type.name).join(", ")}</dd></div>
-            </dl>
+      <section className="container py-5">
+        <div className="card shadow-sm mx-auto pokemon-detail-simple">
+          <div className="row g-0 align-items-center">
+            <div className="col-md-5 text-center bg-light p-4">
+              <img src={pokemon.sprites.front_default} alt={pokemon.name} width="220" height="220" />
+            </div>
+            <div className="col-md-7">
+              <div className="card-body p-4">
+                <span className="badge text-bg-warning mb-2">#{String(pokemon.id).padStart(3, "0")}</span>
+                <h1 className="text-capitalize fw-bold">{pokemon.name}</h1>
+                <ul className="list-group list-group-flush mt-3">
+                  <li className="list-group-item px-0 d-flex justify-content-between"><strong>Lengte</strong><span>{pokemon.height / 10} m</span></li>
+                  <li className="list-group-item px-0 d-flex justify-content-between"><strong>Gewicht</strong><span>{pokemon.weight / 10} kg</span></li>
+                  <li className="list-group-item px-0 d-flex justify-content-between"><strong>Type</strong><span className="text-capitalize">{pokemon.types.map(type => type.type.name).join(", ")}</span></li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </section>

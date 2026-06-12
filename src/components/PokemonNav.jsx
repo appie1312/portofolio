@@ -2,31 +2,19 @@ import { Link, NavLink } from "react-router-dom";
 
 export default function PokemonNav() {
     return (
-        <header className="pokemon-header">
-            <div className="container pokemon-navbar">
-                <Link
-                    to="/projecten/pokemon"
-                    className="pokemon-brand"
-                >
-                    <span className="pokemon-brand-ball" aria-hidden="true"></span>
-                    <span>TEAMDEX</span>
+        <nav className="navbar navbar-expand-md pokemon-simple-nav">
+            <div className="container">
+                <Link to="/projecten/pokemon" className="navbar-brand fw-bold">
+                    Pokémon Teams
                 </Link>
-                <ul className="nav pokemon-nav-links">
-                    <li className="nav-item">
-                        <NavLink to="/projecten/pokemon" end className="nav-link">Start</NavLink>
-                    </li>
-                    <li className="nav-item">
-                        <NavLink to="/projecten/list" className="nav-link">Pokédex</NavLink>
-                    </li>
-                    <li className="nav-item">
-                        <NavLink to="/projecten/teams" className="nav-link">Team builder</NavLink>
-                    </li>
-                </ul>
-                <Link to="/projecten" className="pokemon-exit-link">
-                    <i className="bi bi-arrow-left" aria-hidden="true"></i>
-                    Portfolio
-                </Link>
+
+                <div className="d-flex flex-wrap align-items-center gap-2">
+                    <NavLink to="/projecten/pokemon" end className="btn btn-sm btn-outline-dark">Home</NavLink>
+                    <NavLink to="/projecten/list" className="btn btn-sm btn-outline-dark">Pokémon</NavLink>
+                    <NavLink to="/projecten/teams" className="btn btn-sm btn-outline-dark">Teams</NavLink>
+                    <Link to="/projecten" className="btn btn-sm btn-secondary">Terug</Link>
+                </div>
             </div>
-        </header>
+        </nav>
     );
 }

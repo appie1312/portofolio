@@ -1914,3 +1914,41 @@ a:focus-visible {
 }
 
 @import '../node_modules/bootstrap/scss/bootstrap.scss';
+
+.pokemon-simple-page {
+    min-height: 100vh;
+    background-color: #f4f6f8;
+}
+
+.pokemon-simple-nav {
+    border-bottom: 1px solid #dee2e6;
+    background-color: $white;
+}
+
+.pokemon-simple-nav .navbar-brand {
+    color: #212529 !important;
+}
+
+.pokemon-simple-nav .btn.active {
+    border-color: #212529;
+    background-color: #212529;
+    color: $white !important;
+}
+
+.pokemon-simple-card {
+    border: 1px solid #dee2e6;
+}
+
+.pokemon-detail-simple {
+    max-width: 760px;
+    overflow: hidden;
+}
+
+.pokemon-detail-simple img {
+    image-rendering: pixelated;
+}
+
+.pokemon-simple-picker {
+    max-height: 560px;
+    overflow-y: auto;
+}
