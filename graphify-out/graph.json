@@ -4,114 +4,14 @@
   "graph": {},
   "nodes": [
     {
-      "label": "PokemonDetail.jsx",
-      "file_type": "code",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "components_pokemondetail",
-      "community": 3,
-      "norm_label": "pokemondetail.jsx"
-    },
-    {
-      "label": "PokemonDetail()",
-      "file_type": "code",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "components_pokemondetail_pokemondetail",
-      "community": 3,
-      "norm_label": "pokemondetail()"
-    },
-    {
-      "label": "PokemonList.jsx",
-      "file_type": "code",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "components_pokemonlist",
-      "community": 3,
-      "norm_label": "pokemonlist.jsx"
-    },
-    {
-      "label": "PokemonList()",
-      "file_type": "code",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "components_pokemonlist_pokemonlist",
-      "community": 3,
-      "norm_label": "pokemonlist()"
-    },
-    {
-      "label": "PokemonNav.jsx",
-      "file_type": "code",
-      "source_file": "src/components/PokemonNav.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "components_pokemonnav",
-      "community": 3,
-      "norm_label": "pokemonnav.jsx"
-    },
-    {
-      "label": "PokemonNav()",
-      "file_type": "code",
-      "source_file": "src/components/PokemonNav.jsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "components_pokemonnav_pokemonnav",
-      "community": 3,
-      "norm_label": "pokemonnav()"
-    },
-    {
-      "label": "pokemon.jsx",
-      "file_type": "code",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "components_pokemon",
-      "community": 3,
-      "norm_label": "pokemon.jsx"
-    },
-    {
-      "label": "Pokemon()",
-      "file_type": "code",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "components_pokemon_pokemon",
-      "community": 3,
-      "norm_label": "pokemon()"
-    },
-    {
-      "label": "teams.jsx",
-      "file_type": "code",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "components_teams",
-      "community": 3,
-      "norm_label": "teams.jsx"
-    },
-    {
-      "label": "List()",
-      "file_type": "code",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "components_teams_list",
-      "community": 3,
-      "norm_label": "list()"
-    },
-    {
       "label": "README.md",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L1",
       "_origin": "ast",
+      "id": "readme",
       "community": 2,
-      "norm_label": "readme.md",
-      "id": "readme"
+      "norm_label": "readme.md"
     },
     {
       "label": "Portfolio Abdulkadir Abdalla",
@@ -119,9 +19,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "_origin": "ast",
+      "id": "readme_portfolio_abdulkadir_abdalla",
       "community": 2,
-      "norm_label": "portfolio abdulkadir abdalla",
-      "id": "readme_portfolio_abdulkadir_abdalla"
+      "norm_label": "portfolio abdulkadir abdalla"
     },
     {
       "label": "Lokaal starten",
@@ -129,9 +29,9 @@
       "source_file": "README.md",
       "source_location": "L5",
       "_origin": "ast",
+      "id": "readme_lokaal_starten",
       "community": 2,
-      "norm_label": "lokaal starten",
-      "id": "readme_lokaal_starten"
+      "norm_label": "lokaal starten"
     },
     {
       "label": "Controleren",
@@ -139,9 +39,9 @@
       "source_file": "README.md",
       "source_location": "L12",
       "_origin": "ast",
+      "id": "readme_controleren",
       "community": 2,
-      "norm_label": "controleren",
-      "id": "readme_controleren"
+      "norm_label": "controleren"
     },
     {
       "label": "Deployen op Vercel",
@@ -149,9 +49,9 @@
       "source_file": "README.md",
       "source_location": "L19",
       "_origin": "ast",
+      "id": "readme_deployen_op_vercel",
       "community": 2,
-      "norm_label": "deployen op vercel",
-      "id": "readme_deployen_op_vercel"
+      "norm_label": "deployen op vercel"
     },
     {
       "label": "App.jsx",
@@ -159,19 +59,199 @@
       "source_file": "src/App.jsx",
       "source_location": "L1",
       "_origin": "ast",
+      "id": "src_app",
       "community": 0,
-      "norm_label": "app.jsx",
-      "id": "src_app"
+      "norm_label": "app.jsx"
     },
     {
       "label": "App()",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "_origin": "ast",
+      "id": "src_app_app",
       "community": 0,
-      "norm_label": "app()",
-      "id": "src_app_app"
+      "norm_label": "app()"
+    },
+    {
+      "label": "projecten.jsx",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_projecten",
+      "community": 0,
+      "norm_label": "projecten.jsx"
+    },
+    {
+      "label": "Projecten()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "components_projecten_projecten",
+      "community": 0,
+      "norm_label": "projecten()"
+    },
+    {
+      "label": "rijschool.jsx",
+      "file_type": "code",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_rijschool",
+      "community": 4,
+      "norm_label": "rijschool.jsx"
+    },
+    {
+      "label": "instructors",
+      "file_type": "code",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "components_rijschool_instructors",
+      "community": 4,
+      "norm_label": "instructors"
+    },
+    {
+      "label": "vehicleTypes",
+      "file_type": "code",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "components_rijschool_vehicletypes",
+      "community": 4,
+      "norm_label": "vehicletypes"
+    },
+    {
+      "label": "initialVehicles",
+      "file_type": "code",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "components_rijschool_initialvehicles",
+      "community": 4,
+      "norm_label": "initialvehicles"
+    },
+    {
+      "label": "initialAssignments",
+      "file_type": "code",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "components_rijschool_initialassignments",
+      "community": 4,
+      "norm_label": "initialassignments"
+    },
+    {
+      "label": "Rijschool()",
+      "file_type": "code",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "components_rijschool_rijschool",
+      "community": 4,
+      "norm_label": "rijschool()"
+    },
+    {
+      "label": "PokemonDetail.jsx",
+      "file_type": "code",
+      "source_file": "src/components/PokemonDetail.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemondetail.jsx",
+      "id": "components_pokemondetail"
+    },
+    {
+      "label": "PokemonDetail()",
+      "file_type": "code",
+      "source_file": "src/components/PokemonDetail.jsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemondetail()",
+      "id": "components_pokemondetail_pokemondetail"
+    },
+    {
+      "label": "PokemonList.jsx",
+      "file_type": "code",
+      "source_file": "src/components/PokemonList.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemonlist.jsx",
+      "id": "components_pokemonlist"
+    },
+    {
+      "label": "PokemonList()",
+      "file_type": "code",
+      "source_file": "src/components/PokemonList.jsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemonlist()",
+      "id": "components_pokemonlist_pokemonlist"
+    },
+    {
+      "label": "PokemonNav.jsx",
+      "file_type": "code",
+      "source_file": "src/components/PokemonNav.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemonnav.jsx",
+      "id": "components_pokemonnav"
+    },
+    {
+      "label": "PokemonNav()",
+      "file_type": "code",
+      "source_file": "src/components/PokemonNav.jsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemonnav()",
+      "id": "components_pokemonnav_pokemonnav"
+    },
+    {
+      "label": "pokemon.jsx",
+      "file_type": "code",
+      "source_file": "src/components/pokemon.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemon.jsx",
+      "id": "components_pokemon"
+    },
+    {
+      "label": "Pokemon()",
+      "file_type": "code",
+      "source_file": "src/components/pokemon.jsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "pokemon()",
+      "id": "components_pokemon_pokemon"
+    },
+    {
+      "label": "teams.jsx",
+      "file_type": "code",
+      "source_file": "src/components/teams.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "teams.jsx",
+      "id": "components_teams"
+    },
+    {
+      "label": "List()",
+      "file_type": "code",
+      "source_file": "src/components/teams.jsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "list()",
+      "id": "components_teams_list"
     },
     {
       "label": "not-found.jsx",
@@ -192,26 +272,6 @@
       "community": 0,
       "norm_label": "notfound()",
       "id": "components_not_found_notfound"
-    },
-    {
-      "label": "projecten.jsx",
-      "file_type": "code",
-      "source_file": "src/components/projecten.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "projecten.jsx",
-      "id": "components_projecten"
-    },
-    {
-      "label": "Projecten()",
-      "file_type": "code",
-      "source_file": "src/components/projecten.jsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "projecten()",
-      "id": "components_projecten_projecten"
     },
     {
       "label": "vercel.json",
@@ -275,144 +335,6 @@
     }
   ],
   "links": [
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "components_pokemondetail",
-      "target": "components_pokemondetail_pokemondetail",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "components_pokemondetail",
-      "target": "components_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "components_pokemondetail",
-      "target": "components_pokemonnav_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "components_pokemonlist",
-      "target": "components_pokemonlist_pokemonlist",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "components_pokemonlist",
-      "target": "components_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "components_pokemonlist",
-      "target": "components_pokemonnav_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "components_pokemon",
-      "target": "components_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonNav.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "components_pokemonnav",
-      "target": "components_pokemonnav_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "components_teams",
-      "target": "components_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "components_pokemon",
-      "target": "components_pokemonnav_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "source": "components_teams",
-      "target": "components_pokemonnav_pokemonnav",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "components_pokemon",
-      "target": "components_pokemon_pokemon",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "components_teams",
-      "target": "components_teams_list",
-      "confidence_score": 1.0
-    },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -498,6 +420,28 @@
       "target": "components_projecten_projecten"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_app",
+      "target": "components_rijschool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_app",
+      "target": "components_rijschool_rijschool",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/App.jsx",
@@ -510,22 +454,210 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/components/not-found.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_not_found",
-      "target": "components_not_found_notfound"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "src/components/projecten.jsx",
       "source_location": "L3",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "components_projecten",
       "target": "components_projecten_projecten"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "components_rijschool",
+      "target": "components_rijschool_initialassignments",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "components_rijschool",
+      "target": "components_rijschool_initialvehicles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_rijschool",
+      "target": "components_rijschool_instructors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "components_rijschool",
+      "target": "components_rijschool_rijschool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/rijschool.jsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "components_rijschool",
+      "target": "components_rijschool_vehicletypes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/PokemonDetail.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemondetail",
+      "target": "components_pokemondetail_pokemondetail"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/PokemonDetail.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemondetail",
+      "target": "components_pokemonnav"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/PokemonDetail.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemondetail",
+      "target": "components_pokemonnav_pokemonnav"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/PokemonList.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemonlist",
+      "target": "components_pokemonlist_pokemonlist"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/PokemonList.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemonlist",
+      "target": "components_pokemonnav"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/PokemonList.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemonlist",
+      "target": "components_pokemonnav_pokemonnav"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/pokemon.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemon",
+      "target": "components_pokemonnav"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/PokemonNav.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemonnav",
+      "target": "components_pokemonnav_pokemonnav"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/teams.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_teams",
+      "target": "components_pokemonnav"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/pokemon.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemon",
+      "target": "components_pokemonnav_pokemonnav"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/teams.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_teams",
+      "target": "components_pokemonnav_pokemonnav"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/pokemon.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_pokemon",
+      "target": "components_pokemon_pokemon"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/teams.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_teams",
+      "target": "components_teams_list"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/not-found.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_not_found",
+      "target": "components_not_found_notfound"
     },
     {
       "relation": "contains",
@@ -579,5 +711,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "1244e0ec853e49d1fb6342dd86024aa1f9fe3592"
+  "built_at_commit": "cce70275f7fdf3aa677160e0e42f4f2929a04230"
 }

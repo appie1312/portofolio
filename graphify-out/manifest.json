@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1781272100.6127412,
-    "ast_hash": "5a32b5c1891c9612bc135aaf334d0e5d",
+    "mtime": 1781272456.9619935,
+    "ast_hash": "3226a21d1b216531646625809f6ca717",
     "semantic_hash": ""
   },
   "src/components/PokemonDetail.jsx": {
@@ -65,8 +65,8 @@
     "semantic_hash": ""
   },
   "src/components/projecten.jsx": {
-    "mtime": 1781272100.6150665,
-    "ast_hash": "0a2cf18f7102ce24e8ef6d52dfaac4e8",
+    "mtime": 1781273207.0104754,
+    "ast_hash": "cce2fceb66ab098e306341cb40ef99fa",
     "semantic_hash": ""
   },
   "src/components/teams.jsx": {
@@ -135,8 +135,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1781272100.6213849,
-    "ast_hash": "4344dbcfc6415e5267f72bc55d11c9d8",
+    "mtime": 1781272456.9790907,
+    "ast_hash": "fb333e889c905ece8900b201344b94a5",
     "semantic_hash": ""
   },
   "index.html": {
@@ -167,6 +167,11 @@
   "src/assets/react.svg": {
     "mtime": 1763725430.8781743,
     "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "src/components/rijschool.jsx": {
+    "mtime": 1781273026.0347044,
+    "ast_hash": "1f0c1643b76135ddc4f8ae2406cf3368",
     "semantic_hash": ""
   }
 }
