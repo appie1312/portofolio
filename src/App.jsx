@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import './App.scss'
 import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from './components/navbar.jsx';
@@ -11,6 +12,7 @@ import Teams from './components/teams.jsx';
 import PokemonDetail from './components/PokemonDetail.jsx';
 import NotFound from './components/not-found.jsx';
 import Rijschool from './components/rijschool.jsx';
+
 
 function App() {
 
