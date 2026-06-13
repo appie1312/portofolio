@@ -1,4 +1,5 @@
 import { Link, NavLink } from "react-router-dom";
+import "../styles/pokemon.scss";
 
 export default function PokemonNav() {
     return (

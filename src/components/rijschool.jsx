@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import "../styles/rijschool.scss";
 
 const instructors = [
     { id: 1, name: "Li Zhan", mobile: "06-28493827", employedSince: "17-04-2015", stars: 3 },

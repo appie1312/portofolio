@@ -1,4 +1,5 @@
 import { NavLink } from "react-router-dom";
+import "../styles/projecten.scss";
 
 export default function Projecten() {
     return (

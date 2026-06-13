@@ -1,0 +1,551 @@
+@use './tokens' as *;
+
+.projects-section {
+    padding-top: 4.5rem;
+    padding-bottom: 5rem;
+}
+
+.projects-heading {
+    margin-bottom: 3rem;
+}
+
+.projects-title {
+    max-width: 48rem;
+    font-size: clamp(2.8rem, 6vw, 5.4rem);
+    font-weight: 700;
+    letter-spacing: -0.055em;
+    line-height: 0.98;
+}
+
+.projects-intro {
+    max-width: 42rem;
+    color: #56564f !important;
+    font-size: 1.08rem;
+    line-height: 1.75;
+}
+
+.projects-count {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    color: $gray !important;
+}
+
+.projects-count strong {
+    color: $accent;
+    font-size: 2.3rem;
+}
+
+.projects-count span {
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.featured-project {
+    overflow: hidden;
+    border: 1px solid rgba($superdarkgray, 0.09);
+    border-radius: 1.75rem;
+    background-color: $white;
+    box-shadow: 0 22px 55px rgba(58, 42, 29, 0.1);
+    animation: fadeUp 0.7s 0.1s ease both;
+}
+
+.featured-project + .featured-project {
+    margin-top: 2rem;
+}
+
+.project-preview-column {
+    display: flex;
+    padding: 1.5rem;
+    background: linear-gradient(145deg, rgba($accentlight, 0.9), rgba($accent, 0.92));
+}
+
+.project-preview {
+    width: 100%;
+    min-height: 31rem;
+    overflow: hidden;
+    border: 1px solid rgba($white, 0.55);
+    border-radius: 1.2rem;
+    background-color: $superlightgray;
+    box-shadow: 0 22px 45px rgba(80, 40, 25, 0.2);
+    transform: rotate(-1deg);
+    transition: transform 0.35s ease;
+}
+
+.featured-project:hover .project-preview {
+    transform: rotate(0) translateY(-3px);
+}
+
+.preview-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    height: 3rem;
+    padding: 0 1rem;
+    border-bottom: 1px solid $lightgray;
+    background: $white;
+}
+
+.preview-toolbar > span {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background-color: $lightgray;
+}
+
+.preview-toolbar > span:first-child {
+    background-color: $accent;
+}
+
+.preview-toolbar small {
+    margin-left: auto;
+    color: $gray;
+    font-size: 0.7rem;
+}
+
+.pokemon-simple-preview {
+    min-height: 28rem;
+    background-color: #f4f6f8;
+}
+
+.pokemon-simple-preview-nav {
+    display: flex;
+    min-height: 4rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 1.4rem;
+    border-bottom: 1px solid #dee2e6;
+    background-color: $white;
+}
+
+.pokemon-simple-preview-nav > div {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.pokemon-simple-preview-nav span {
+    padding: 0.3rem 0.55rem;
+    border: 1px solid #495057;
+    border-radius: 0.3rem;
+    font-size: 0.58rem;
+}
+
+.pokemon-simple-preview-nav span:last-child {
+    border-color: #6c757d;
+    background-color: #6c757d;
+    color: $white;
+}
+
+.pokemon-simple-preview-hero {
+    display: flex;
+    min-height: 24rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.pokemon-simple-preview-hero > span {
+    margin-bottom: 0.8rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 0.3rem;
+    background-color: #ffc107;
+    font-size: 0.65rem;
+    font-weight: 700;
+}
+
+.pokemon-simple-preview-hero > strong {
+    max-width: 30rem;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    letter-spacing: -0.04em;
+    line-height: 1;
+}
+
+.pokemon-simple-preview-hero p {
+    max-width: 28rem;
+    margin: 1rem 0 1.3rem;
+    color: #6c757d;
+    font-size: 0.8rem;
+}
+
+.pokemon-simple-preview-hero > div {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.pokemon-simple-preview-hero b {
+    padding: 0.55rem 0.8rem;
+    border: 1px solid #0d6efd;
+    border-radius: 0.35rem;
+    background-color: #0d6efd;
+    color: $white;
+    font-size: 0.65rem;
+}
+
+.pokemon-simple-preview-hero b:last-child {
+    background-color: transparent;
+    color: #0d6efd;
+}
+
+.project-details-column {
+    display: flex;
+}
+
+.project-details {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    padding: clamp(2rem, 4vw, 3.5rem);
+}
+
+.project-number {
+    color: $accent !important;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.project-details h2 {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+.project-status {
+    flex-shrink: 0;
+    padding: 0.35rem 0.65rem;
+    border-radius: 50px;
+    background-color: rgba($accentlight, 0.2);
+    color: $superdarkgray;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.project-description {
+    color: #56564f !important;
+    line-height: 1.75;
+}
+
+.project-features {
+    display: grid;
+    gap: 0.65rem;
+    margin: 0 0 1.5rem;
+}
+
+.project-features li {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: #454640 !important;
+    font-size: 0.9rem;
+}
+
+.project-features i {
+    color: $accent;
+    font-size: 1.05rem;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.project-tags span {
+    padding: 0.35rem 0.65rem;
+    border: 1px solid $lightgray;
+    border-radius: 50px;
+    color: $gray;
+    font-size: 0.72rem;
+}
+
+.project-link {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    gap: 0.65rem;
+    margin-top: auto;
+    padding: 0.85rem 1.1rem;
+    border: 2px solid $superdarkgray !important;
+    border-radius: 50px !important;
+    background-color: $superdarkgray !important;
+    color: $white !important;
+    font-weight: 700 !important;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.project-link:hover {
+    border-color: $accent !important;
+    background-color: $accent !important;
+    color: $white !important;
+    transform: translateY(-2px);
+}
+
+.project-link i {
+    transition: transform 0.25s ease;
+}
+
+.project-link:hover i {
+    transform: translateX(3px);
+}
+
+.project-link-disabled {
+    border-color: $lightgray !important;
+    background-color: $lightgray !important;
+    color: $gray !important;
+    cursor: not-allowed;
+}
+
+.driving-preview-column {
+    background:
+        radial-gradient(circle at top left, rgba(255, 243, 219, 0.45), transparent 36%),
+        linear-gradient(145deg, #c96d4f, #8b5039 55%, #4f5d63);
+}
+
+.driving-preview {
+    background: linear-gradient(180deg, #fcfaf7 0%, #f3eee7 100%);
+    transform: rotate(1deg);
+}
+
+.driving-preview-content {
+    min-height: 28rem;
+    padding: 1.4rem;
+    color: #253038;
+}
+
+.driving-preview-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid rgba(37, 48, 56, 0.08);
+    border-radius: 0.85rem;
+    background: rgba(255, 255, 255, 0.84);
+    font-size: 0.58rem;
+    box-shadow: 0 14px 32px rgba(74, 48, 35, 0.08);
+}
+
+.driving-preview-nav strong {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.02em;
+}
+
+.driving-preview-nav strong span {
+    display: grid;
+    width: 1.5rem;
+    height: 1.5rem;
+    place-items: center;
+    border-radius: 0.4rem;
+    background: #243138;
+    color: #f0c98a;
+}
+
+.driving-preview-nav > div {
+    color: #7c746b;
+}
+
+.driving-preview-hero {
+    position: relative;
+    display: flex;
+    min-height: 13rem;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 1rem;
+    padding: 1.8rem 1.8rem 2rem;
+    overflow: hidden;
+    border-radius: 1.1rem;
+    background: linear-gradient(150deg, #243138 0%, #36454d 100%);
+    box-shadow: 0 24px 48px rgba(45, 36, 30, 0.18);
+}
+
+.driving-preview-hero::after {
+    position: absolute;
+    right: -1.5rem;
+    bottom: -1.5rem;
+    width: 8rem;
+    height: 8rem;
+    border: 1px solid rgba(240, 201, 138, 0.22);
+    border-radius: 1.4rem;
+    content: '';
+    transform: rotate(18deg);
+}
+
+.driving-preview-hero p {
+    margin: 0 0 0.5rem;
+    color: #f0c98a !important;
+    font-size: 0.52rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.driving-preview-hero strong {
+    max-width: 18rem;
+    color: #ffffff;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    letter-spacing: -0.04em;
+    line-height: 0.95;
+}
+
+.driving-preview-hero > span {
+    max-width: 18rem;
+    margin-top: 0.75rem;
+    color: #c8d0d4;
+    font-size: 0.67rem;
+    line-height: 1.6;
+}
+
+.driving-preview-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin-top: 0.85rem;
+}
+
+.driving-preview-stats > div {
+    display: flex;
+    flex-direction: column;
+    padding: 0.95rem 1rem;
+    border: 1px solid rgba(37, 48, 56, 0.08);
+    border-radius: 0.85rem;
+    background: rgba(255, 255, 255, 0.75);
+}
+
+.driving-preview-stats b {
+    color: #243138;
+    font-size: 1rem;
+    letter-spacing: -0.04em;
+}
+
+.driving-preview-stats span {
+    margin-top: 0.2rem;
+    color: #7d766d;
+    font-size: 0.58rem;
+}
+
+.driving-preview-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-top: 0.85rem;
+}
+
+.driving-preview-cards > div {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1rem 1.1rem;
+    border: 1px solid rgba(37, 48, 56, 0.08);
+    border-radius: 0.85rem;
+    background: rgba(255, 255, 255, 0.82);
+}
+
+.driving-preview-cards b {
+    font-size: 0.74rem;
+}
+
+.driving-preview-cards span {
+    margin-top: 0.25rem;
+    color: #7d766d;
+    font-size: 0.59rem;
+}
+
+.driving-preview-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 0.75rem;
+    padding: 0.85rem 1rem;
+    border-radius: 0.8rem;
+    background: rgba(36, 49, 56, 0.08);
+    color: #5d5851;
+    font-size: 0.56rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+@media (max-width: 991.5px) {
+    .projects-section {
+        padding-top: 3.5rem;
+    }
+
+    .projects-count {
+        justify-content: flex-start;
+    }
+
+    .project-preview {
+        min-height: 27rem;
+    }
+}
+
+@media (max-width: 767.5px) {
+    .projects-section {
+        padding-top: 2.75rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .projects-heading {
+        margin-bottom: 2rem;
+    }
+
+    .projects-title {
+        font-size: clamp(2.65rem, 13vw, 4rem);
+    }
+
+    .featured-project {
+        border-radius: 1.25rem;
+    }
+
+    .project-preview-column {
+        padding: 0.8rem;
+    }
+
+    .project-preview {
+        min-height: 22rem;
+        border-radius: 0.9rem;
+    }
+
+    .pokemon-simple-preview-nav {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pokemon-simple-preview-nav > div {
+        flex-wrap: wrap;
+    }
+
+    .pokemon-simple-preview-hero {
+        min-height: 18rem;
+        padding: 1.5rem;
+    }
+
+    .pokemon-simple-preview-hero > strong {
+        font-size: 2.3rem;
+    }
+
+    .project-details {
+        padding: 1.6rem;
+    }
+
+    .project-status {
+        display: none;
+    }
+
+    .driving-preview-stats,
+    .driving-preview-cards,
+    .driving-preview-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .driving-preview-strip {
+        gap: 0.35rem;
+    }
+}

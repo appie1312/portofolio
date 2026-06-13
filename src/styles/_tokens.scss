@@ -1,0 +1,26 @@
+$white: #ffffff;
+$superlightgray: #f5f3ee;
+$lightgray: #dedbd3;
+$gray: #817d74;
+$darkgray: #242522;
+$superdarkgray: #171815;
+$accent: #c8553d;
+$accentlight: #edb458;
+$black: #000000;
+
+@mixin pill-button($radius: 999px) {
+    border-radius: $radius !important;
+    font-weight: 700 !important;
+}
+
+@mixin surface-card(
+    $radius: 1.35rem,
+    $background: rgba(255, 255, 255, 0.82),
+    $border-color: rgba(36, 49, 56, 0.08),
+    $shadow: 0 18px 42px rgba(73, 48, 34, 0.08)
+) {
+    border: 1px solid $border-color !important;
+    border-radius: $radius !important;
+    background: $background !important;
+    box-shadow: $shadow;
+}

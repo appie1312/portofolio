@@ -1,17 +1,18 @@
-import { useEffect } from 'react'
+import { Suspense, lazy, useEffect } from 'react'
 import { SpeedInsights } from "@vercel/speed-insights/react"
 import './App.scss'
 import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from './components/navbar.jsx';
 import Home from './components/home.jsx';
-import OverMij from './components/over-mij.jsx';
-import Projecten from './components/projecten.jsx';
-import Pokemon from './components/pokemon.jsx';
-import List from './components/PokemonList.jsx';
-import Teams from './components/teams.jsx';
-import PokemonDetail from './components/PokemonDetail.jsx';
-import NotFound from './components/not-found.jsx';
-import Rijschool from './components/rijschool.jsx';
+
+const OverMij = lazy(() => import('./components/over-mij.jsx'));
+const Projecten = lazy(() => import('./components/projecten.jsx'));
+const Pokemon = lazy(() => import('./components/pokemon.jsx'));
+const List = lazy(() => import('./components/PokemonList.jsx'));
+const Teams = lazy(() => import('./components/teams.jsx'));
+const PokemonDetail = lazy(() => import('./components/PokemonDetail.jsx'));
+const NotFound = lazy(() => import('./components/not-found.jsx'));
+const Rijschool = lazy(() => import('./components/rijschool.jsx'));
 
 
 function App() {
@@ -34,21 +35,29 @@ function App() {
     location.pathname === "/over-mij" ||
     location.pathname === "/projecten";
 
+  const routeFallback = (
+    <main className="container py-5 route-loading-state">
+      <p className="mb-0">Pagina wordt geladen...</p>
+    </main>
+  );
+
   return (
     <>
       {showNavbar && <Navbar />}
 
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/over-mij" element={<OverMij />} />
-        <Route path="/projecten" element={<Projecten />} />
-        <Route path="/projecten/pokemon" element={<Pokemon />} />
-        <Route path="/projecten/list" element={<List />} />
-        <Route path="/projecten/teams" element={<Teams />} />
-        <Route path="/projecten/list/:name" element={<PokemonDetail />} />
-        <Route path="/projecten/rijschool" element={<Rijschool />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+      <Suspense fallback={routeFallback}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/over-mij" element={<OverMij />} />
+          <Route path="/projecten" element={<Projecten />} />
+          <Route path="/projecten/pokemon" element={<Pokemon />} />
+          <Route path="/projecten/list" element={<List />} />
+          <Route path="/projecten/teams" element={<Teams />} />
+          <Route path="/projecten/list/:name" element={<PokemonDetail />} />
+          <Route path="/projecten/rijschool" element={<Rijschool />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Suspense>
       <SpeedInsights />
     </>
   );

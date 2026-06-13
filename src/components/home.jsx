@@ -1,5 +1,32 @@
 import { NavLink } from "react-router-dom";
+import homeImageDesktop from "../assets/img/home-img.webp";
 import homeImage from "../assets/img/home-img.png";
+
+function HeroVisual({ mobile = false }) {
+    return (
+        <div className={`hero-visual hero-animate hero-delay-3${mobile ? " hero-visual-mobile" : ""}`}>
+            <span className="visual-code code-one" aria-hidden="true">&lt;/&gt;</span>
+            <span className="visual-code code-two" aria-hidden="true">{`{ }`}</span>
+            <picture>
+                <source srcSet={homeImageDesktop} type="image/webp" />
+                <img
+                    src={homeImage}
+                    alt="Illustratie van Abdulkadir die aan een website werkt"
+                    className="hero-image"
+                    width="796"
+                    height="602"
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
+                />
+            </picture>
+            <div className="availability-badge">
+                <span aria-hidden="true"></span>
+                Developer in opleiding
+            </div>
+        </div>
+    );
+}
 
 export default function Home() {
     return (
@@ -8,6 +35,9 @@ export default function Home() {
                 <div className="row align-items-center hero-row g-5">
                     <div className="col-lg-7 hero-content">
                         <p className="hero-label mb-3 hero-animate hero-delay-1">Software development student</p>
+                        <div className="hero-visual-inline d-md-none">
+                            <HeroVisual mobile />
+                        </div>
                         <h1 className="hero-name mb-3 hero-animate hero-delay-2">
                             Abdulkadir<br />Abdalla<span>.</span>
                         </h1>
@@ -37,19 +67,7 @@ export default function Home() {
                         </ul>
                     </div>
                     <div className="col-lg-5 hero-visual-column">
-                        <div className="hero-visual hero-animate hero-delay-3">
-                            <span className="visual-code code-one" aria-hidden="true">&lt;/&gt;</span>
-                            <span className="visual-code code-two" aria-hidden="true">{`{ }`}</span>
-                            <img
-                                src={homeImage}
-                                alt="Illustratie van Abdulkadir die aan een website werkt"
-                                className="hero-image"
-                            />
-                            <div className="availability-badge">
-                                <span aria-hidden="true"></span>
-                                Developer in opleiding
-                            </div>
-                        </div>
+                        <HeroVisual />
                     </div>
                 </div>
             </section>
