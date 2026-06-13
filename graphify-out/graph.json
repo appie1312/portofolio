@@ -4,54 +4,284 @@
   "graph": {},
   "nodes": [
     {
-      "label": "README.md",
-      "file_type": "document",
-      "source_file": "README.md",
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "readme",
-      "community": 2,
-      "norm_label": "readme.md"
+      "id": "package",
+      "community": 5,
+      "norm_label": "package.json"
     },
     {
-      "label": "Portfolio Abdulkadir Abdalla",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L1",
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
       "_origin": "ast",
-      "id": "readme_portfolio_abdulkadir_abdalla",
-      "community": 2,
-      "norm_label": "portfolio abdulkadir abdalla"
+      "id": "package_name",
+      "community": 5,
+      "norm_label": "name"
     },
     {
-      "label": "Lokaal starten",
-      "file_type": "document",
-      "source_file": "README.md",
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "package_private",
+      "community": 5,
+      "norm_label": "private"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "package_version",
+      "community": 5,
+      "norm_label": "version"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "readme_lokaal_starten",
-      "community": 2,
-      "norm_label": "lokaal starten"
+      "id": "package_type",
+      "community": 5,
+      "norm_label": "type"
     },
     {
-      "label": "Controleren",
-      "file_type": "document",
-      "source_file": "README.md",
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "package_scripts",
+      "community": 5,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "package_scripts_dev",
+      "community": 5,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "package_scripts_build",
+      "community": 5,
+      "norm_label": "build"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "package_scripts_lint",
+      "community": 5,
+      "norm_label": "lint"
+    },
+    {
+      "label": "preview",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "package_scripts_preview",
+      "community": 5,
+      "norm_label": "preview"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "readme_controleren",
-      "community": 2,
-      "norm_label": "controleren"
+      "id": "package_dependencies",
+      "community": 6,
+      "norm_label": "dependencies"
     },
     {
-      "label": "Deployen op Vercel",
-      "file_type": "document",
-      "source_file": "README.md",
-      "source_location": "L19",
+      "label": "@vercel/speed-insights",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
       "_origin": "ast",
-      "id": "readme_deployen_op_vercel",
-      "community": 2,
-      "norm_label": "deployen op vercel"
+      "id": "package_dependencies_vercel_speed_insights",
+      "community": 6,
+      "norm_label": "@vercel/speed-insights"
+    },
+    {
+      "label": "bootstrap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "package_dependencies_bootstrap",
+      "community": 6,
+      "norm_label": "bootstrap"
+    },
+    {
+      "label": "bootstrap-icons",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "package_dependencies_bootstrap_icons",
+      "community": 6,
+      "norm_label": "bootstrap-icons"
+    },
+    {
+      "label": "react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "package_dependencies_react",
+      "community": 6,
+      "norm_label": "react"
+    },
+    {
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "package_dependencies_react_dom",
+      "community": 6,
+      "norm_label": "react-dom"
+    },
+    {
+      "label": "react-router-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "package_dependencies_react_router_dom",
+      "community": 6,
+      "norm_label": "react-router-dom"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "package_devdependencies",
+      "community": 4,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@eslint/js",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "package_devdependencies_eslint_js",
+      "community": 4,
+      "norm_label": "@eslint/js"
+    },
+    {
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "package_devdependencies_types_react",
+      "community": 4,
+      "norm_label": "@types/react"
+    },
+    {
+      "label": "@types/react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "package_devdependencies_types_react_dom",
+      "community": 4,
+      "norm_label": "@types/react-dom"
+    },
+    {
+      "label": "@vitejs/plugin-react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "package_devdependencies_vitejs_plugin_react",
+      "community": 4,
+      "norm_label": "@vitejs/plugin-react"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "package_devdependencies_eslint",
+      "community": 4,
+      "norm_label": "eslint"
+    },
+    {
+      "label": "eslint-plugin-react-hooks",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "package_devdependencies_eslint_plugin_react_hooks",
+      "community": 4,
+      "norm_label": "eslint-plugin-react-hooks"
+    },
+    {
+      "label": "eslint-plugin-react-refresh",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "package_devdependencies_eslint_plugin_react_refresh",
+      "community": 4,
+      "norm_label": "eslint-plugin-react-refresh"
+    },
+    {
+      "label": "globals",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "package_devdependencies_globals",
+      "community": 4,
+      "norm_label": "globals"
+    },
+    {
+      "label": "sass-embedded",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "package_devdependencies_sass_embedded",
+      "community": 4,
+      "norm_label": "sass-embedded"
+    },
+    {
+      "label": "vite",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "package_devdependencies_vite",
+      "community": 4,
+      "norm_label": "vite"
     },
     {
       "label": "App.jsx",
@@ -67,11 +297,61 @@
       "label": "App()",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L15",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "src_app_app",
       "community": 0,
       "norm_label": "app()"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "readme.md",
+      "id": "readme"
+    },
+    {
+      "label": "Portfolio Abdulkadir Abdalla",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "portfolio abdulkadir abdalla",
+      "id": "readme_portfolio_abdulkadir_abdalla"
+    },
+    {
+      "label": "Lokaal starten",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "lokaal starten",
+      "id": "readme_lokaal_starten"
+    },
+    {
+      "label": "Controleren",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "controleren",
+      "id": "readme_controleren"
+    },
+    {
+      "label": "Deployen op Vercel",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 2,
+      "norm_label": "deployen op vercel",
+      "id": "readme_deployen_op_vercel"
     },
     {
       "label": "projecten.jsx",
@@ -79,9 +359,9 @@
       "source_file": "src/components/projecten.jsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_projecten",
       "community": 0,
-      "norm_label": "projecten.jsx"
+      "norm_label": "projecten.jsx",
+      "id": "components_projecten"
     },
     {
       "label": "Projecten()",
@@ -89,9 +369,9 @@
       "source_file": "src/components/projecten.jsx",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "components_projecten_projecten",
       "community": 0,
-      "norm_label": "projecten()"
+      "norm_label": "projecten()",
+      "id": "components_projecten_projecten"
     },
     {
       "label": "rijschool.jsx",
@@ -99,9 +379,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "components_rijschool",
-      "community": 4,
-      "norm_label": "rijschool.jsx"
+      "community": 0,
+      "norm_label": "rijschool.jsx",
+      "id": "components_rijschool"
     },
     {
       "label": "instructors",
@@ -109,9 +389,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "components_rijschool_instructors",
-      "community": 4,
-      "norm_label": "instructors"
+      "community": 0,
+      "norm_label": "instructors",
+      "id": "components_rijschool_instructors"
     },
     {
       "label": "vehicleTypes",
@@ -119,9 +399,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "components_rijschool_vehicletypes",
-      "community": 4,
-      "norm_label": "vehicletypes"
+      "community": 0,
+      "norm_label": "vehicletypes",
+      "id": "components_rijschool_vehicletypes"
     },
     {
       "label": "initialVehicles",
@@ -129,9 +409,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "components_rijschool_initialvehicles",
-      "community": 4,
-      "norm_label": "initialvehicles"
+      "community": 0,
+      "norm_label": "initialvehicles",
+      "id": "components_rijschool_initialvehicles"
     },
     {
       "label": "initialAssignments",
@@ -139,9 +419,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L34",
       "_origin": "ast",
-      "id": "components_rijschool_initialassignments",
-      "community": 4,
-      "norm_label": "initialassignments"
+      "community": 0,
+      "norm_label": "initialassignments",
+      "id": "components_rijschool_initialassignments"
     },
     {
       "label": "Rijschool()",
@@ -149,9 +429,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L36",
       "_origin": "ast",
-      "id": "components_rijschool_rijschool",
-      "community": 4,
-      "norm_label": "rijschool()"
+      "community": 0,
+      "norm_label": "rijschool()",
+      "id": "components_rijschool_rijschool"
     },
     {
       "label": "PokemonDetail.jsx",
@@ -338,42 +618,272 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme",
-      "target": "readme_portfolio_abdulkadir_abdalla"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "README.md",
+      "source_file": "package.json",
       "source_location": "L12",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_portfolio_abdulkadir_abdalla",
-      "target": "readme_controleren"
+      "source": "package",
+      "target": "package_dependencies",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L19",
+      "source_file": "package.json",
+      "source_location": "L20",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_portfolio_abdulkadir_abdalla",
-      "target": "readme_deployen_op_vercel"
+      "source": "package",
+      "target": "package_devdependencies",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "README.md",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_private",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
       "source_location": "L5",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "readme_portfolio_abdulkadir_abdalla",
-      "target": "readme_lokaal_starten"
+      "source": "package",
+      "target": "package_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_lint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "package_scripts",
+      "target": "package_scripts_preview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_bootstrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_bootstrap_icons",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_react_router_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_vercel_speed_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_eslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_eslint_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_eslint_plugin_react_hooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_eslint_plugin_react_refresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_globals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_sass_embedded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_types_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_types_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vitejs_plugin_react",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -426,9 +936,9 @@
       "source_file": "src/App.jsx",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_app",
-      "target": "components_rijschool",
-      "confidence_score": 1.0
+      "target": "components_rijschool"
     },
     {
       "relation": "imports",
@@ -437,9 +947,9 @@
       "source_file": "src/App.jsx",
       "source_location": "L13",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_app",
-      "target": "components_rijschool_rijschool",
-      "confidence_score": 1.0
+      "target": "components_rijschool_rijschool"
     },
     {
       "relation": "contains",
@@ -450,6 +960,46 @@
       "confidence_score": 1.0,
       "source": "src_app",
       "target": "src_app_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme",
+      "target": "readme_portfolio_abdulkadir_abdalla"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_portfolio_abdulkadir_abdalla",
+      "target": "readme_controleren"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_portfolio_abdulkadir_abdalla",
+      "target": "readme_deployen_op_vercel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "readme_portfolio_abdulkadir_abdalla",
+      "target": "readme_lokaal_starten"
     },
     {
       "relation": "contains",
@@ -467,9 +1017,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_rijschool",
-      "target": "components_rijschool_initialassignments",
-      "confidence_score": 1.0
+      "target": "components_rijschool_initialassignments"
     },
     {
       "relation": "contains",
@@ -477,9 +1027,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_rijschool",
-      "target": "components_rijschool_initialvehicles",
-      "confidence_score": 1.0
+      "target": "components_rijschool_initialvehicles"
     },
     {
       "relation": "contains",
@@ -487,9 +1037,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_rijschool",
-      "target": "components_rijschool_instructors",
-      "confidence_score": 1.0
+      "target": "components_rijschool_instructors"
     },
     {
       "relation": "contains",
@@ -497,9 +1047,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_rijschool",
-      "target": "components_rijschool_rijschool",
-      "confidence_score": 1.0
+      "target": "components_rijschool_rijschool"
     },
     {
       "relation": "contains",
@@ -507,9 +1057,9 @@
       "source_file": "src/components/rijschool.jsx",
       "source_location": "L12",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "components_rijschool",
-      "target": "components_rijschool_vehicletypes",
-      "confidence_score": 1.0
+      "target": "components_rijschool_vehicletypes"
     },
     {
       "relation": "contains",
@@ -711,5 +1261,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "cce70275f7fdf3aa677160e0e42f4f2929a04230"
+  "built_at_commit": "9fc08e8170d3d5f411ea3b37a0e08f66eb514e89"
 }

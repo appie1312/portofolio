@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { SpeedInsights } from "@vercel/speed-insights/next"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 import './App.scss'
 import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from './components/navbar.jsx';

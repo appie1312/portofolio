@@ -10,13 +10,13 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1764323192.6386793,
-    "ast_hash": "d2c077a7c50efe1533664476cc5eb2f0",
+    "mtime": 1781357157.6735423,
+    "ast_hash": "1ec8c74269550c4684bdc83857dc608b",
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1781272456.9619935,
-    "ast_hash": "3226a21d1b216531646625809f6ca717",
+    "mtime": 1781357178.9778032,
+    "ast_hash": "e0b4099a73bdcc126cd40009d9443649",
     "semantic_hash": ""
   },
   "src/components/PokemonDetail.jsx": {
