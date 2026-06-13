@@ -5,21 +5,23 @@ import homeImage from "../assets/img/home-img.png";
 function HeroVisual({ mobile = false }) {
     return (
         <div className={`hero-visual hero-animate hero-delay-3${mobile ? " hero-visual-mobile" : ""}`}>
-            <span className="visual-code code-one" aria-hidden="true">&lt;/&gt;</span>
-            <span className="visual-code code-two" aria-hidden="true">{`{ }`}</span>
-            <picture>
-                <source srcSet={homeImageDesktop} type="image/webp" />
-                <img
-                    src={homeImage}
-                    alt="Illustratie van Abdulkadir die aan een website werkt"
-                    className="hero-image"
-                    width="796"
-                    height="602"
-                    loading="eager"
-                    fetchPriority="high"
-                    decoding="async"
-                />
-            </picture>
+            <div className="hero-visual-frame">
+                <span className="visual-code code-one" aria-hidden="true">&lt;/&gt;</span>
+                <span className="visual-code code-two" aria-hidden="true">{`{ }`}</span>
+                <picture>
+                    <source srcSet={homeImageDesktop} type="image/webp" />
+                    <img
+                        src={homeImage}
+                        alt="Illustratie van Abdulkadir die aan een website werkt"
+                        className="hero-image"
+                        width="796"
+                        height="602"
+                        loading="eager"
+                        fetchPriority="high"
+                        decoding="async"
+                    />
+                </picture>
+            </div>
             <div className="availability-badge">
                 <span aria-hidden="true"></span>
                 Developer in opleiding

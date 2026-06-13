@@ -1,16 +1,16 @@
 # Graph Report - thema1  (2026-06-13)
 
 ## Corpus Check
-- 29 files · ~33,790 words
+- 29 files · ~33,937 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 74 nodes · 78 edges · 8 communities (7 shown, 1 thin omitted)
+- 107 nodes · 109 edges · 10 communities (9 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7e6f6e39`
+- Built from commit: `cdc60a66`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -23,18 +23,20 @@
 - [[_COMMUNITY_Community 5|Community 5]]
 - [[_COMMUNITY_Community 6|Community 6]]
 - [[_COMMUNITY_Community 7|Community 7]]
+- [[_COMMUNITY_Community 8|Community 8]]
+- [[_COMMUNITY_Community 9|Community 9]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `scripts` - 5 edges
-2. `PokemonNav()` - 5 edges
-3. `Portfolio Abdulkadir Abdalla` - 4 edges
-4. `App()` - 2 edges
-5. `Home()` - 2 edges
-6. `Projecten()` - 2 edges
-7. `Rijschool()` - 2 edges
-8. `NotFound()` - 2 edges
-9. `private` - 1 edges
-10. `dev` - 1 edges
+1. `What You Must Do When Invoked` - 11 edges
+2. `/graphify` - 10 edges
+3. `graphify reference: extra exports and benchmark` - 8 edges
+4. `scripts` - 5 edges
+5. `PokemonNav()` - 5 edges
+6. `Step 3 - Extract entities and relationships` - 4 edges
+7. `Portfolio Abdulkadir Abdalla` - 4 edges
+8. `App()` - 2 edges
+9. `Home()` - 2 edges
+10. `Projecten()` - 2 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -42,11 +44,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (8 total, 1 thin omitted)
+## Communities (10 total, 1 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.14
-Nodes (12): Home(), NotFound(), Projecten(), App(), List, NotFound, OverMij, Pokemon (+4 more)
+Cohesion: 0.10
+Nodes (17): Home(), NotFound(), Projecten(), initialAssignments, initialVehicles, instructors, Rijschool(), vehicleTypes (+9 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.33
@@ -69,11 +71,19 @@ Cohesion: 0.29
 Nodes (7): dependencies, bootstrap, bootstrap-icons, react, react-dom, react-router-dom, @vercel/speed-insights
 
 ### Community 7 - "Community 7"
-Cohesion: 0.33
-Nodes (5): initialAssignments, initialVehicles, instructors, Rijschool(), vehicleTypes
+Cohesion: 0.14
+Nodes (14): Part A - Structural extraction for code files, Part B - Semantic extraction (parallel subagents), Part C - Merge AST + semantic into final extraction, Step 0 - GitHub repos and multi-path merge (only if a URL or several paths), Step 1 - Ensure graphify is installed, Step 2.5 - Video and audio (only if video files detected), Step 2 - Detect files, Step 3 - Extract entities and relationships (+6 more)
+
+### Community 8 - "Community 8"
+Cohesion: 0.20
+Nodes (9): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Usage (+1 more)
+
+### Community 9 - "Community 9"
+Cohesion: 0.22
+Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
 
 ## Knowledge Gaps
-- **45 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+40 more)
+- **72 isolated node(s):** `Usage`, `What graphify is for`, `Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)`, `Step 1 - Ensure graphify is installed`, `Step 2 - Detect files` (+67 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -81,10 +91,14 @@ Nodes (5): initialAssignments, initialVehicles, instructors, Rijschool(), vehicl
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `Community 4` to `Community 5`?**
-  _High betweenness centrality (0.092) - this node is a cross-community bridge._
-- **Why does `dependencies` connect `Community 6` to `Community 5`?**
-  _High betweenness centrality (0.056) - this node is a cross-community bridge._
-- **What connects `name`, `private`, `version` to the rest of the system?**
-  _45 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.043) - this node is a cross-community bridge._
+- **Why does `What You Must Do When Invoked` connect `Community 7` to `Community 8`?**
+  _High betweenness centrality (0.036) - this node is a cross-community bridge._
+- **Why does `/graphify` connect `Community 8` to `Community 7`?**
+  _High betweenness centrality (0.029) - this node is a cross-community bridge._
+- **What connects `Usage`, `What graphify is for`, `Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)` to the rest of the system?**
+  _72 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.13725490196078433 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10144927536231885 - nodes in this community are weakly interconnected._
+- **Should `Community 7` be split into smaller, more focused modules?**
+  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._

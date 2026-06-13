@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect } from 'react'
+import { Suspense, lazy, useEffect, useLayoutEffect } from 'react'
 import { SpeedInsights } from "@vercel/speed-insights/react"
 import './App.scss'
 import { Routes, Route, useLocation } from "react-router-dom";
@@ -18,6 +18,10 @@ const Rijschool = lazy(() => import('./components/rijschool.jsx'));
 function App() {
 
   const location = useLocation();
+
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }, [location.pathname]);
 
   useEffect(() => {
     const pageTitles = {
