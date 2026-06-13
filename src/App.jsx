@@ -51,6 +51,8 @@ function App() {
       </Routes>
     </>
   );
+
+  <SpeedInsights />
 }
 
 export default App;
