@@ -33,7 +33,7 @@ export default function Home() {
                         <ul className="hero-facts d-flex flex-wrap gap-3 gap-md-4 p-0 mb-0" aria-label="Korte informatie">
                             <li><strong>Focus</strong><span>Frontend & full-stack</span></li>
                             <li><strong>Opleiding</strong><span>MBO niveau 4</span></li>
-                            <li><strong>Talen</strong><span>NL, EN & Somalisch</span></li>
+                            <li><strong>Talen</strong><span>Nederlands, Engels & Somalisch</span></li>
                         </ul>
                     </div>
                     <div className="col-lg-5 hero-visual-column">

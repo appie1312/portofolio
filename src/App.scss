@@ -1209,6 +1209,20 @@ a:focus-visible {
 }
 
 @media (max-width: 767.5px) {
+    .hero-row {
+        flex-direction: column-reverse;
+        gap: 2rem !important;
+        padding-top: 1.5rem;
+    }
+
+    .hero-content {
+        padding-top: 0;
+    }
+
+    .hero-visual-column {
+        order: -1;
+    }
+
     .driving-preview-stats,
     .driving-preview-cards,
     .driving-preview-strip {
