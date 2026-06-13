@@ -49,6 +49,8 @@ function App() {
         <Route path="/projecten/rijschool" element={<Rijschool />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+      
+      <SpeedInsights />
     </>
   );
 }
