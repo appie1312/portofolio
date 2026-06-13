@@ -1,16 +1,16 @@
 # Graph Report - thema1  (2026-06-13)
 
 ## Corpus Check
-- 29 files · ~32,105 words
+- 29 files · ~33,790 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 63 nodes · 66 edges · 7 communities (6 shown, 1 thin omitted)
+- 74 nodes · 78 edges · 8 communities (7 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e8fc9089`
+- Built from commit: `7e6f6e39`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,18 +22,19 @@
 - [[_COMMUNITY_Community 4|Community 4]]
 - [[_COMMUNITY_Community 5|Community 5]]
 - [[_COMMUNITY_Community 6|Community 6]]
+- [[_COMMUNITY_Community 7|Community 7]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `scripts` - 5 edges
 2. `PokemonNav()` - 5 edges
 3. `Portfolio Abdulkadir Abdalla` - 4 edges
-4. `Home()` - 2 edges
-5. `Projecten()` - 2 edges
-6. `Rijschool()` - 2 edges
-7. `NotFound()` - 2 edges
-8. `private` - 1 edges
-9. `dev` - 1 edges
-10. `build` - 1 edges
+4. `App()` - 2 edges
+5. `Home()` - 2 edges
+6. `Projecten()` - 2 edges
+7. `Rijschool()` - 2 edges
+8. `NotFound()` - 2 edges
+9. `private` - 1 edges
+10. `dev` - 1 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -41,11 +42,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (7 total, 1 thin omitted)
+## Communities (8 total, 1 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.19
-Nodes (8): Home(), NotFound(), Projecten(), initialAssignments, initialVehicles, instructors, Rijschool(), vehicleTypes
+Cohesion: 0.14
+Nodes (12): Home(), NotFound(), Projecten(), App(), List, NotFound, OverMij, Pokemon (+4 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.33
@@ -56,8 +57,8 @@ Cohesion: 0.40
 Nodes (4): Controleren, Deployen op Vercel, Lokaal starten, Portfolio Abdulkadir Abdalla
 
 ### Community 4 - "Community 4"
-Cohesion: 0.18
-Nodes (11): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, sass-embedded, @types/react (+3 more)
+Cohesion: 0.17
+Nodes (12): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, pyright, sass-embedded (+4 more)
 
 ### Community 5 - "Community 5"
 Cohesion: 0.20
@@ -67,8 +68,12 @@ Nodes (9): name, private, scripts, build, dev, lint, preview, type (+1 more)
 Cohesion: 0.29
 Nodes (7): dependencies, bootstrap, bootstrap-icons, react, react-dom, react-router-dom, @vercel/speed-insights
 
+### Community 7 - "Community 7"
+Cohesion: 0.33
+Nodes (5): initialAssignments, initialVehicles, instructors, Rijschool(), vehicleTypes
+
 ## Knowledge Gaps
-- **36 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+31 more)
+- **45 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+40 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -76,8 +81,10 @@ Nodes (7): dependencies, bootstrap, bootstrap-icons, react, react-dom, react-rou
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `Community 4` to `Community 5`?**
-  _High betweenness centrality (0.114) - this node is a cross-community bridge._
+  _High betweenness centrality (0.092) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `Community 6` to `Community 5`?**
-  _High betweenness centrality (0.075) - this node is a cross-community bridge._
+  _High betweenness centrality (0.056) - this node is a cross-community bridge._
 - **What connects `name`, `private`, `version` to the rest of the system?**
-  _36 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _45 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `Community 0` be split into smaller, more focused modules?**
+  _Cohesion score 0.13725490196078433 - nodes in this community are weakly interconnected._
