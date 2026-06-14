@@ -1,16 +1,16 @@
 # Graph Report - thema1  (2026-06-14)
 
 ## Corpus Check
-- 38 files · ~30,687 words
+- 38 files · ~30,991 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 150 nodes · 195 edges · 13 communities (12 shown, 1 thin omitted)
+- 151 nodes · 196 edges · 13 communities (12 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c2e4e1d4`
+- Built from commit: `d5b427fb`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -32,8 +32,8 @@
 1. `What You Must Do When Invoked` - 11 edges
 2. `/graphify` - 10 edges
 3. `graphify reference: extra exports and benchmark` - 8 edges
-4. `normalizePathname()` - 6 edges
-5. `scripts` - 6 edges
+4. `scripts` - 6 edges
+5. `normalizePathname()` - 6 edges
 6. `fetchPokemonList()` - 6 edges
 7. `App()` - 5 edges
 8. `getSeo()` - 5 edges
@@ -74,12 +74,12 @@ Cohesion: 0.21
 Nodes (12): PokemonDetail(), PokemonList(), PokemonNav(), List(), fetchPokemon(), fetchPokemonList(), requestPokemon(), createId() (+4 more)
 
 ### Community 4 - "Community 4"
-Cohesion: 0.17
-Nodes (12): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, pyright, sass-embedded (+4 more)
+Cohesion: 0.09
+Nodes (22): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, pyright, sass-embedded (+14 more)
 
 ### Community 5 - "Community 5"
-Cohesion: 0.11
-Nodes (17): dependencies, bootstrap, bootstrap-icons, react, react-dom, react-router-dom, @vercel/speed-insights, name (+9 more)
+Cohesion: 0.25
+Nodes (8): dependencies, bootstrap, bootstrap-icons, react, react-dom, react-router-dom, @vercel/analytics, @vercel/speed-insights
 
 ### Community 6 - "Community 6"
 Cohesion: 0.26
@@ -102,7 +102,7 @@ Cohesion: 0.50
 Nodes (3): Navbar(), navigationItems, shouldHideNavbar()
 
 ## Knowledge Gaps
-- **82 isolated node(s):** `OverMij`, `Projecten`, `Pokemon`, `List`, `Teams` (+77 more)
+- **83 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+78 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -111,15 +111,13 @@ _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `normalizePathname()` connect `Community 6` to `Community 0`?**
   _High betweenness centrality (0.023) - this node is a cross-community bridge._
-- **Why does `devDependencies` connect `Community 4` to `Community 5`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
 - **Why does `getSeo()` connect `Community 6` to `Community 0`?**
   _High betweenness centrality (0.022) - this node is a cross-community bridge._
-- **What connects `OverMij`, `Projecten`, `Pokemon` to the rest of the system?**
-  _82 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `name`, `private`, `version` to the rest of the system?**
+  _83 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.08465608465608465 - nodes in this community are weakly interconnected._
-- **Should `Community 5` be split into smaller, more focused modules?**
-  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
+- **Should `Community 4` be split into smaller, more focused modules?**
+  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
 - **Should `Community 7` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._

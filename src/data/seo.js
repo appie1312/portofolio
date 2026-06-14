@@ -1,4 +1,4 @@
-export const siteUrl = "https://portfolio-abdulkadir.vercel.app";
+export const siteUrl = "https://abdulkadirabdalla.nl";
 
 export const pageSeo = {
     "/": {

@@ -68,6 +68,7 @@ function App() {
     pathname === "/over-mij" ||
     pathname === "/projecten" ||
     pathname === "/privacy";
+  const showFooter = !pathname.startsWith("/projecten");
 
   const routeFallback = (
     <main className="container py-5 route-loading-state">
@@ -93,7 +94,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
-      <Footer />
+      {showFooter && <Footer />}
       <Analytics />
       <SpeedInsights />
     </>

@@ -37,7 +37,7 @@ export default function Home() {
                 <div className="row align-items-center hero-row g-5">
                     <div className="col-lg-7 hero-content">
                         <p className="hero-label mb-3 hero-animate hero-delay-1">Software development student</p>
-                        <div className="hero-visual-inline d-md-none">
+                        <div className="hero-visual-inline">
                             <HeroVisual mobile />
                         </div>
                         <h1 className="hero-name mb-3 hero-animate hero-delay-2">
@@ -47,18 +47,17 @@ export default function Home() {
                             Ik ben leergierig en wil mezelf verder ontwikkelen als developer.
                         </h2>
                         <p className="hero-intro mb-4">
-                            Ik ben Abdulkadir, een developer uit Breukelen, en studeer Software Development aan MBO Utrecht.
-                            Ik leer graag full stack werken, maar richt me het liefst op frontend: van een rustig ontwerp
-                            in Figma tot een volledige website met React, JavaScript en een API.
+                         Ik ben Abdulkadir, een full stack developer uit Breukelen, en studeer Software Development aan MBO Utrecht. 
+                         Ik richt me het liefst op de frontend: van een ontwerp in Figma tot een volledige website met React, PHP en MySQL.
                         </p>
 
                         <div className="d-flex flex-wrap gap-3 mb-5 hero-actions">
-                            <NavLink to="/projecten" className="btn btn-dark button-custom px-4 py-2">
-                                Bekijk mijn projecten
+                            <NavLink to="/over-mij" className="btn btn-dark button-custom px-4 py-2">
+                                Leer mij kennen
                                 <i className="bi bi-arrow-up-right ms-2" aria-hidden="true"></i>
                             </NavLink>
-                            <NavLink to="/over-mij" className="btn btn-outline-dark button-custom px-4 py-2">
-                                Leer mij kennen
+                            <NavLink to="/projecten" className="btn btn-outline-dark button-custom px-4 py-2">
+                                Bekijk mijn projecten
                             </NavLink>
                         </div>
 

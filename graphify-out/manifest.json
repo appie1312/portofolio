@@ -10,13 +10,13 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1781437024.475273,
-    "ast_hash": "044c578dc3f3c970f875323e7e7e1b48",
+    "mtime": 1781445362.5132132,
+    "ast_hash": "05b8480e6ee0d7b520dd343bdb939393",
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1781442418.3032992,
-    "ast_hash": "70c9f48389a748b2e2340e04b89d9535",
+    "mtime": 1781445370.3887763,
+    "ast_hash": "f701e2995b092922a8bfec382436719c",
     "semantic_hash": ""
   },
   "src/components/PokemonDetail.jsx": {
@@ -80,8 +80,8 @@
     "semantic_hash": ""
   },
   "vercel.json": {
-    "mtime": 1781442418.3811116,
-    "ast_hash": "e61aafacb0c2be28af61c5efbdec3590",
+    "mtime": 1781443205.3410451,
+    "ast_hash": "700296de729a2f9d658c190ad3e9fc85",
     "semantic_hash": ""
   },
   "vite.config.js": {
@@ -200,8 +200,8 @@
     "semantic_hash": ""
   },
   "tests/app.test.js": {
-    "mtime": 1781442418.3850248,
-    "ast_hash": "a133bfb55397f32427b44697fad8d671",
+    "mtime": 1781443205.3571033,
+    "ast_hash": "8a02cb91fe7faf399aa8c1393f85e5b7",
     "semantic_hash": ""
   },
   "public/google52b2532be2252c55.html": {
@@ -232,6 +232,11 @@
   "src/components/privacy.jsx": {
     "mtime": 1781442418.296081,
     "ast_hash": "b8c26e1749af6716c14a97f7ddb1f42b",
+    "semantic_hash": ""
+  },
+  "public/404.html": {
+    "mtime": 1781443205.3339472,
+    "ast_hash": "936a33fa84596d73268d1c5fbb4e4121",
     "semantic_hash": ""
   }
 }

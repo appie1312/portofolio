@@ -55,7 +55,7 @@ test("sitemap en SEO-config bevatten dezelfde routes", async () => {
     const sitemap = await readFile("public/sitemap.xml", "utf8");
     for (const route of Object.keys(pageSeo)) {
         const suffix = route === "/" ? "/" : route;
-        assert.match(sitemap, new RegExp(`portfolio-abdulkadir\\.vercel\\.app${suffix.replaceAll("/", "\\/")}<`));
+        assert.match(sitemap, new RegExp(`abdulkadirabdalla\\.nl${suffix.replaceAll("/", "\\/")}<`));
     }
 });
 
