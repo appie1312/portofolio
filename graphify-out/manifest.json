@@ -10,23 +10,23 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1781359713.102304,
-    "ast_hash": "4bbe95f9f83dc200604c2b9441e7030a",
+    "mtime": 1781437024.475273,
+    "ast_hash": "044c578dc3f3c970f875323e7e7e1b48",
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1781360791.3029556,
-    "ast_hash": "7b0ac504a6a1cdb6b96a52de348db63b",
+    "mtime": 1781437459.0226233,
+    "ast_hash": "a4983440f997ca0ffea76047496262d1",
     "semantic_hash": ""
   },
   "src/components/PokemonDetail.jsx": {
-    "mtime": 1781272245.6084242,
-    "ast_hash": "169a0782da3813dd8c9b4daa2690c0b0",
+    "mtime": 1781437480.933331,
+    "ast_hash": "b1b6191d978087864eeba90791839608",
     "semantic_hash": ""
   },
   "src/components/PokemonList.jsx": {
-    "mtime": 1781272245.60334,
-    "ast_hash": "a14202ee749f90ea95297e27f59f0df6",
+    "mtime": 1781437217.2263057,
+    "ast_hash": "30323e7cb8f7a243358ae234fcb6a880",
     "semantic_hash": ""
   },
   "src/components/PokemonNav.jsx": {
@@ -35,13 +35,13 @@
     "semantic_hash": ""
   },
   "src/components/home.jsx": {
-    "mtime": 1781360476.9604053,
-    "ast_hash": "3656fb9773b562c39633c234127ba737",
+    "mtime": 1781437480.9492009,
+    "ast_hash": "4b7999991d91afaab4b751e7b899ef21",
     "semantic_hash": ""
   },
   "src/components/navbar.jsx": {
-    "mtime": 1781270998.3564162,
-    "ast_hash": "cae7b0a6e3ef9943e927da6cae13ac23",
+    "mtime": 1781437068.0251825,
+    "ast_hash": "0b56737ace64fff30adfa570f244127e",
     "semantic_hash": ""
   },
   "src/components/not-found.jsx": {
@@ -50,8 +50,8 @@
     "semantic_hash": ""
   },
   "src/components/over-mij.jsx": {
-    "mtime": 1781270837.0507798,
-    "ast_hash": "5b096acc007efe50b156c56d89f238ce",
+    "mtime": 1781437068.0331821,
+    "ast_hash": "bd28e0b477cce37033f530b1124f0836",
     "semantic_hash": ""
   },
   "src/components/pokemon.jsx": {
@@ -70,18 +70,18 @@
     "semantic_hash": ""
   },
   "src/components/teams.jsx": {
-    "mtime": 1781272293.8535957,
-    "ast_hash": "92deec0c203c4acd2d3c799aa2d8e7dd",
+    "mtime": 1781437872.5618587,
+    "ast_hash": "cf8c43afe79749169905c2a76807bad9",
     "semantic_hash": ""
   },
   "src/main.jsx": {
-    "mtime": 1781358885.4192946,
-    "ast_hash": "6e30f95b0ab6b2f4d5c09825ee4b5c1e",
+    "mtime": 1781437459.0392616,
+    "ast_hash": "27f64e4cb24a6b522ba5b2cedf345ab6",
     "semantic_hash": ""
   },
   "vercel.json": {
-    "mtime": 1781272100.6070888,
-    "ast_hash": "df0b6f70cb174b8f76d732d89f0411ce",
+    "mtime": 1781437523.7147515,
+    "ast_hash": "38bf8de049d8c07eacd6cf4b40c4f27c",
     "semantic_hash": ""
   },
   "vite.config.js": {
@@ -135,13 +135,13 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1781272456.9790907,
-    "ast_hash": "fb333e889c905ece8900b201344b94a5",
+    "mtime": 1781437251.2891197,
+    "ast_hash": "ee2bc61ca509889df2c5289434d4c813",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1781268855.5601022,
-    "ast_hash": "750a82e3898d9553c78b7854d47c90cf",
+    "mtime": 1781436491.211617,
+    "ast_hash": "8b65053c751a5c8439951eb9e3ed1a0c",
     "semantic_hash": ""
   },
   "src/assets/fonts/OFL.txt": {
@@ -149,29 +149,14 @@
     "ast_hash": "d7ae91f6f6713af3be84ce02b8f1bb13",
     "semantic_hash": ""
   },
-  "public/vite.svg": {
-    "mtime": 1763725430.9043343,
-    "ast_hash": "8e3a10e157f75ada21ab742c022d5430",
-    "semantic_hash": ""
-  },
   "src/assets/img/home-img.png": {
     "mtime": 1765269472.095783,
     "ast_hash": "55b5da18894f8121d940361fd0bbffe9",
     "semantic_hash": ""
   },
-  "src/assets/img/name.png": {
-    "mtime": 1764791721.386418,
-    "ast_hash": "2465e01af3dc9e12caa764caba4f1db4",
-    "semantic_hash": ""
-  },
-  "src/assets/react.svg": {
-    "mtime": 1763725430.8781743,
-    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
-    "semantic_hash": ""
-  },
   "src/components/rijschool.jsx": {
-    "mtime": 1781359744.4190156,
-    "ast_hash": "1c2d866a7b43b7c3e7678b3192f75a53",
+    "mtime": 1781437480.933331,
+    "ast_hash": "595d5887712580d19f63a3a2e8b16591",
     "semantic_hash": ""
   },
   "public/robots.txt": {
@@ -179,14 +164,44 @@
     "ast_hash": "21c91678e027012ef2eb2755716c15b5",
     "semantic_hash": ""
   },
-  "src/assets/img/home-img-mobile.webp": {
-    "mtime": 1781358828.663,
-    "ast_hash": "71af0b57b10c140b7e5eca448b460a38",
-    "semantic_hash": ""
-  },
   "src/assets/img/home-img.webp": {
     "mtime": 1781358816.853,
     "ast_hash": "5534cf718ec49236168c729875fd6242",
+    "semantic_hash": ""
+  },
+  "scripts/prerender-seo.mjs": {
+    "mtime": 1781437302.352903,
+    "ast_hash": "c058ba294b153de0591e7040a1fad466",
+    "semantic_hash": ""
+  },
+  "src/components/footer.jsx": {
+    "mtime": 1781437068.0261807,
+    "ast_hash": "edb177c24c6c4244c834490be3280ee2",
+    "semantic_hash": ""
+  },
+  "src/data/seo.js": {
+    "mtime": 1781437459.00948,
+    "ast_hash": "e67b98113fb03712873d149ebd0c06f0",
+    "semantic_hash": ""
+  },
+  "src/utils/navbarVisibility.js": {
+    "mtime": 1781437024.4495852,
+    "ast_hash": "8a09b10a98d47d84fdb614fe5a55d2e8",
+    "semantic_hash": ""
+  },
+  "src/utils/pokemonApi.js": {
+    "mtime": 1781437024.431788,
+    "ast_hash": "22f454307025f20759c8aa9119c646d5",
+    "semantic_hash": ""
+  },
+  "src/utils/teams.js": {
+    "mtime": 1781437523.6989963,
+    "ast_hash": "97a6c520bbda036a0a898a30d60e7be8",
+    "semantic_hash": ""
+  },
+  "tests/app.test.js": {
+    "mtime": 1781437872.5618587,
+    "ast_hash": "f1af054e90fbe5837a6f6a2c90cd5915",
     "semantic_hash": ""
   }
 }

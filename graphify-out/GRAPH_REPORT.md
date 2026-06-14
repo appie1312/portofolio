@@ -1,16 +1,16 @@
-# Graph Report - thema1  (2026-06-13)
+# Graph Report - thema1  (2026-06-14)
 
 ## Corpus Check
-- 29 files · ~33,954 words
+- 36 files · ~29,089 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 107 nodes · 109 edges · 10 communities (9 shown, 1 thin omitted)
+- 142 nodes · 184 edges · 11 communities (10 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0f023232`
+- Built from commit: `1f654f21`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,50 +25,64 @@
 - [[_COMMUNITY_Community 7|Community 7]]
 - [[_COMMUNITY_Community 8|Community 8]]
 - [[_COMMUNITY_Community 9|Community 9]]
+- [[_COMMUNITY_Community 10|Community 10]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `What You Must Do When Invoked` - 11 edges
 2. `/graphify` - 10 edges
 3. `graphify reference: extra exports and benchmark` - 8 edges
-4. `scripts` - 5 edges
-5. `PokemonNav()` - 5 edges
-6. `Step 3 - Extract entities and relationships` - 4 edges
-7. `Portfolio Abdulkadir Abdalla` - 4 edges
-8. `App()` - 2 edges
-9. `Home()` - 2 edges
-10. `Projecten()` - 2 edges
+4. `scripts` - 6 edges
+5. `normalizePathname()` - 6 edges
+6. `fetchPokemonList()` - 6 edges
+7. `App()` - 5 edges
+8. `getSeo()` - 5 edges
+9. `getCanonicalUrl()` - 5 edges
+10. `fetchPokemon()` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `PokemonDetail()` --calls--> `fetchPokemon()`  [EXTRACTED]
+  src/components/PokemonDetail.jsx → src/utils/pokemonApi.js
+- `PokemonList()` --calls--> `fetchPokemonList()`  [EXTRACTED]
+  src/components/PokemonList.jsx → src/utils/pokemonApi.js
+- `App()` --calls--> `getCanonicalUrl()`  [EXTRACTED]
+  src/App.jsx → src/data/seo.js
+- `App()` --calls--> `getSeo()`  [EXTRACTED]
+  src/App.jsx → src/data/seo.js
+- `App()` --calls--> `normalizePathname()`  [EXTRACTED]
+  src/App.jsx → src/data/seo.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (10 total, 1 thin omitted)
+## Communities (11 total, 1 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.10
-Nodes (17): Home(), NotFound(), Projecten(), initialAssignments, initialVehicles, instructors, Rijschool(), vehicleTypes (+9 more)
+Cohesion: 0.08
+Nodes (19): Footer(), quickLinks, socialLinks, Home(), NotFound(), Projecten(), initialAssignments, initialVehicles (+11 more)
 
 ### Community 1 - "Community 1"
-Cohesion: 0.33
-Nodes (5): buildCommand, framework, outputDirectory, rewrites, $schema
+Cohesion: 0.25
+Nodes (7): buildCommand, framework, headers, outputDirectory, rewrites, $schema, trailingSlash
 
 ### Community 2 - "Community 2"
 Cohesion: 0.40
 Nodes (4): Controleren, Deployen op Vercel, Lokaal starten, Portfolio Abdulkadir Abdalla
+
+### Community 3 - "Community 3"
+Cohesion: 0.21
+Nodes (12): PokemonDetail(), PokemonList(), PokemonNav(), List(), fetchPokemon(), fetchPokemonList(), requestPokemon(), createId() (+4 more)
 
 ### Community 4 - "Community 4"
 Cohesion: 0.17
 Nodes (12): devDependencies, eslint, @eslint/js, eslint-plugin-react-hooks, eslint-plugin-react-refresh, globals, pyright, sass-embedded (+4 more)
 
 ### Community 5 - "Community 5"
-Cohesion: 0.20
-Nodes (9): name, private, scripts, build, dev, lint, preview, type (+1 more)
+Cohesion: 0.11
+Nodes (17): dependencies, bootstrap, bootstrap-icons, react, react-dom, react-router-dom, @vercel/speed-insights, name (+9 more)
 
 ### Community 6 - "Community 6"
-Cohesion: 0.29
-Nodes (7): dependencies, bootstrap, bootstrap-icons, react, react-dom, react-router-dom, @vercel/speed-insights
+Cohesion: 0.26
+Nodes (8): Navbar(), navigationItems, getCanonicalUrl(), getSeo(), normalizePathname(), pageSeo, App(), shouldHideNavbar()
 
 ### Community 7 - "Community 7"
 Cohesion: 0.14
@@ -83,7 +97,7 @@ Cohesion: 0.22
 Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
 
 ## Knowledge Gaps
-- **72 isolated node(s):** `OverMij`, `Projecten`, `Pokemon`, `List`, `Teams` (+67 more)
+- **80 isolated node(s):** `Lokaal starten`, `Controleren`, `Deployen op Vercel`, `name`, `private` (+75 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -91,14 +105,16 @@ Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `Community 4` to `Community 5`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
-- **Why does `What You Must Do When Invoked` connect `Community 7` to `Community 8`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
-- **Why does `/graphify` connect `Community 8` to `Community 7`?**
-  _High betweenness centrality (0.029) - this node is a cross-community bridge._
-- **What connects `OverMij`, `Projecten`, `Pokemon` to the rest of the system?**
-  _72 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
+- **Why does `normalizePathname()` connect `Community 6` to `Community 0`?**
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+- **Why does `getSeo()` connect `Community 6` to `Community 0`?**
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
+- **What connects `Lokaal starten`, `Controleren`, `Deployen op Vercel` to the rest of the system?**
+  _80 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
-  _Cohesion score 0.10144927536231885 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08465608465608465 - nodes in this community are weakly interconnected._
+- **Should `Community 5` be split into smaller, more focused modules?**
+  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
 - **Should `Community 7` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
