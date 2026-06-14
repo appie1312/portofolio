@@ -56,4 +56,12 @@ export const prerenderContent = {
             { href: "/over-mij", label: "Meer over mij" },
         ],
     },
+    "/privacy": {
+        heading: "Privacyverklaring",
+        intro: "Lees hoe deze portfolio-website omgaat met technische gegevens, Vercel Speed Insights, PokéAPI, lokale browseropslag en e-mailcontact.",
+        links: [
+            { href: "/", label: "Terug naar home" },
+            { href: "mailto:abdulkadirabdalla1312@gmail.com", label: "Contact via e-mail" },
+        ],
+    },
 };

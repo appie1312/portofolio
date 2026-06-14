@@ -41,6 +41,10 @@
       "destination": "/projecten/rijschool/index.html"
     },
     {
+      "source": "/privacy",
+      "destination": "/privacy/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

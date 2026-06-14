@@ -75,8 +75,8 @@
     "semantic_hash": ""
   },
   "src/main.jsx": {
-    "mtime": 1781437459.0392616,
-    "ast_hash": "27f64e4cb24a6b522ba5b2cedf345ab6",
+    "mtime": 1781441618.7280788,
+    "ast_hash": "7c975c1f745a3e926aafb706b6ab4289",
     "semantic_hash": ""
   },
   "vercel.json": {
@@ -140,8 +140,8 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1781436491.211617,
-    "ast_hash": "8b65053c751a5c8439951eb9e3ed1a0c",
+    "mtime": 1781441535.3547735,
+    "ast_hash": "0f5af849d478cf53f0c97ca6ad62158f",
     "semantic_hash": ""
   },
   "src/assets/fonts/OFL.txt": {
@@ -170,8 +170,8 @@
     "semantic_hash": ""
   },
   "scripts/prerender-seo.mjs": {
-    "mtime": 1781437302.352903,
-    "ast_hash": "c058ba294b153de0591e7040a1fad466",
+    "mtime": 1781441618.7073987,
+    "ast_hash": "43749fc112cb6002eaccd9f421fd0a8e",
     "semantic_hash": ""
   },
   "src/components/footer.jsx": {
@@ -180,8 +180,8 @@
     "semantic_hash": ""
   },
   "src/data/seo.js": {
-    "mtime": 1781437459.00948,
-    "ast_hash": "e67b98113fb03712873d149ebd0c06f0",
+    "mtime": 1781441521.7402809,
+    "ast_hash": "0969e5024178ff2296fe6677320577ac",
     "semantic_hash": ""
   },
   "src/utils/navbarVisibility.js": {
@@ -200,13 +200,33 @@
     "semantic_hash": ""
   },
   "tests/app.test.js": {
-    "mtime": 1781437872.5618587,
-    "ast_hash": "f1af054e90fbe5837a6f6a2c90cd5915",
+    "mtime": 1781441618.7461796,
+    "ast_hash": "96b1339bde29fcfca0c839223f0ca30d",
     "semantic_hash": ""
   },
   "public/google52b2532be2252c55.html": {
     "mtime": 1781440858.9679947,
     "ast_hash": "b0334a8a52e8a2e2e3f662ae6f472cd0",
+    "semantic_hash": ""
+  },
+  "src/data/prerender-content.js": {
+    "mtime": 1781441618.6921673,
+    "ast_hash": "2c2dc727ae0c3308cd3f9825b77d785b",
+    "semantic_hash": ""
+  },
+  "public/apple-touch-icon.png": {
+    "mtime": 1781441795.8620112,
+    "ast_hash": "278526b4e4d4f845b77d6ca93cf1209b",
+    "semantic_hash": ""
+  },
+  "public/favicon-32.png": {
+    "mtime": 1781441795.8383381,
+    "ast_hash": "68a16a580adab5000c50c7d1c7e7150e",
+    "semantic_hash": ""
+  },
+  "public/favicon.png": {
+    "mtime": 1781441795.790203,
+    "ast_hash": "e9eda9d50a70b644f7aa031e5253df77",
     "semantic_hash": ""
   }
 }

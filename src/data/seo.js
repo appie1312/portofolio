@@ -29,6 +29,10 @@ export const pageSeo = {
         title: "Autorijschool Rijvaardig | Portfolio Abdulkadir",
         description: "Een React-demo voor het beheren van rijschoolinstructeurs, lesvoertuigen en voertuigtoewijzingen.",
     },
+    "/privacy": {
+        title: "Privacyverklaring | Portfolio Abdulkadir",
+        description: "Lees hoe de portfolio-website van Abdulkadir Abdalla omgaat met technische gegevens, lokale opslag en externe diensten.",
+    },
 };
 
 export function normalizePathname(pathname) {

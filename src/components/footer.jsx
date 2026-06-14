@@ -4,6 +4,7 @@ const quickLinks = [
     { label: "Home", to: "/" },
     { label: "Over mij", to: "/over-mij" },
     { label: "Projecten", to: "/projecten" },
+    { label: "Privacy", to: "/privacy" },
 ];
 
 const socialLinks = [

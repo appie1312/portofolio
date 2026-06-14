@@ -294,6 +294,56 @@ li {
 }
 
 
+// Privacy
+.privacy-content {
+    max-width: 54rem;
+    padding-top: 4.5rem;
+    padding-bottom: 5rem;
+}
+
+.privacy-header {
+    margin-bottom: 3rem;
+}
+
+.privacy-header h1 {
+    margin: 1rem 0;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+.privacy-header > p:last-child,
+.privacy-content section p {
+    color: #56564f !important;
+    line-height: 1.75;
+}
+
+.privacy-header > p:last-child {
+    max-width: 44rem;
+    font-size: 1.1rem;
+}
+
+.privacy-content section {
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba($superdarkgray, 0.1);
+}
+
+.privacy-content section h2 {
+    margin-bottom: 0.75rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+.privacy-content section p:last-child {
+    margin-bottom: 0;
+}
+
+.privacy-content a {
+    color: $accent !important;
+    font-weight: 700;
+}
+
+
 li {
     list-style-type: none;
 }

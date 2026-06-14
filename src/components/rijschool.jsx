@@ -129,6 +129,9 @@ export default function Rijschool() {
                                         Een overzichtelijke demo voor het beheren van instructeurs, lesvoertuigen en
                                         toewijzingen. Modern, helder en zonder overbodige drukte.
                                     </p>
+                                    <p className="driving-demo-note mb-4">
+                                        Dit is een fictieve schooldemo. Alle namen, telefoonnummers en voertuiggegevens zijn verzonnen.
+                                    </p>
                                     <div className="d-flex flex-wrap gap-2">
                                         <button className="btn driving-action-button" onClick={() => setView("instructors")}>Bekijk instructeurs</button>
                                         <button className="btn driving-secondary-button" onClick={() => setView("vehicles")}>Bekijk voertuigen</button>

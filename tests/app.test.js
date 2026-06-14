@@ -7,7 +7,7 @@ import { fetchPokemon } from "../src/utils/pokemonApi.js";
 import { prerenderContent } from "../src/data/prerender-content.js";
 
 test("SEO geeft iedere openbare route indexeerbare metadata", () => {
-    for (const route of ["/", "/over-mij", "/projecten", "/projecten/pokemon", "/projecten/list", "/projecten/teams", "/projecten/rijschool"]) {
+    for (const route of ["/", "/over-mij", "/projecten", "/projecten/pokemon", "/projecten/list", "/projecten/teams", "/projecten/rijschool", "/privacy"]) {
         assert.equal(getSeo(route).index, true);
         assert.ok(getSeo(route).title);
         assert.ok(getSeo(route).description);

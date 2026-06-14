@@ -15,6 +15,7 @@ const Teams = lazy(() => import('./components/teams.jsx'));
 const PokemonDetail = lazy(() => import('./components/PokemonDetail.jsx'));
 const NotFound = lazy(() => import('./components/not-found.jsx'));
 const Rijschool = lazy(() => import('./components/rijschool.jsx'));
+const Privacy = lazy(() => import('./components/privacy.jsx'));
 
 function updateMeta(selector, attribute, value) {
   let element = document.head.querySelector(selector);
@@ -64,7 +65,8 @@ function App() {
   const showNavbar =
     pathname === "/" ||
     pathname === "/over-mij" ||
-    pathname === "/projecten";
+    pathname === "/projecten" ||
+    pathname === "/privacy";
 
   const routeFallback = (
     <main className="container py-5 route-loading-state">
@@ -86,6 +88,7 @@ function App() {
           <Route path="/projecten/teams" element={<Teams />} />
           <Route path="/projecten/list/:name" element={<PokemonDetail />} />
           <Route path="/projecten/rijschool" element={<Rijschool />} />
+          <Route path="/privacy" element={<Privacy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
