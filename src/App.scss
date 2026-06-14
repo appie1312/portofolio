@@ -1,6 +1,7 @@
 @use 'sass:meta';
 @use './styles/tokens' as *;
 
+// Basis
 @font-face {
     font-family: "Lato";
     src: url('./assets/fonts/Lato-Bold.ttf') format('truetype');
@@ -53,10 +54,27 @@ button,
     color: $superdarkgray !important;
 }
 
+
+li {
+    list-style-type: none;
+}
+
+
+// Navigatie
 .site-header {
-    position: relative;
+    position: sticky;
     z-index: 20;
+    top: 0;
     padding: 1.15rem 0 0;
+    transition: transform 0.25s ease;
+}
+
+.site-header.is-hidden {
+    transform: translateY(-115%);
+}
+
+.site-header:focus-within {
+    transform: translateY(0);
 }
 
 .site-header > .navbar {
@@ -112,7 +130,7 @@ button,
     position: relative;
     display: block;
     padding: 0.8rem 0.85rem;
-    color: #5b5a54 !important;
+    color: $superdarkgray !important;
     font-size: 0.92rem;
     text-decoration: none;
     transition: color 0.25s ease, transform 0.25s ease;
@@ -198,10 +216,90 @@ button,
     display: none;
 }
 
+
+// Footer
+.site-footer {
+    margin-top: auto;
+    padding-top: 0.75rem;
+}
+
+.footer-content {
+    display: flex;
+    width: 100%;
+    min-height: 4.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 0.65rem max(1rem, calc((100vw - 1320px) / 2 + 0.75rem));
+    border: 1px solid rgba($superdarkgray, 0.08);
+    border-bottom: 0;
+    border-radius: 1.4rem 1.4rem 0 0;
+    background: rgba($white, 0.72);
+    box-shadow: 0 -8px 30px rgba(55, 43, 32, 0.06);
+    backdrop-filter: blur(14px);
+}
+
+.footer-copyright {
+    color: $superdarkgray !important;
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.footer-links,
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 0;
+}
+
+.footer-links a {
+    position: relative;
+    color: $superdarkgray !important;
+    font-size: 0.88rem;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    color: $accent !important;
+    transform: translateY(-1px);
+}
+
+.footer-socials {
+    gap: 0.6rem;
+}
+
+.footer-socials a {
+    display: grid;
+    width: 2.4rem;
+    height: 2.4rem;
+    place-items: center;
+    border: 1px solid rgba($superdarkgray, 0.12);
+    border-radius: 0.8rem;
+    background-color: rgba($white, 0.65);
+    color: $superdarkgray !important;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-socials a:hover,
+.footer-socials a:focus-visible {
+    border-color: $accent;
+    background-color: $accent;
+    color: $white !important;
+    transform: translateY(-2px);
+}
+
+
 li {
     list-style-type: none;
 }
 
+
+// Homepage
 .hero-section {
     position: relative;
     isolation: isolate;
@@ -248,7 +346,7 @@ li {
     max-width: 38rem;
     font-size: 1.1rem;
     line-height: 1.7;
-    color: #56564f !important;
+    color: $superdarkgray !important;
 }
 
 .hero-visual {
@@ -364,7 +462,7 @@ li {
 }
 
 .hero-facts span {
-    color: #5e5e5e;
+    color: $superdarkgray;
 }
 
 .button-custom {
@@ -398,6 +496,8 @@ li {
     color: $white !important;
 }
 
+
+// Over mij en vaardigheden
 .name-text {
     font-family: 'Lato';
     font-weight: 700;
@@ -405,7 +505,7 @@ li {
 
 .about-section p:not(.section-label) {
     line-height: 1.8;
-    color: #505050 !important;
+    color: $superdarkgray !important;
 }
 
 .skill-tabs {
@@ -446,7 +546,7 @@ a:focus-visible {
     border: 1px solid #e3e3e3;
     border-radius: 18px;
     background-color: $white;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 12px 30px rgba($superdarkgray, 0.06);
     transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
@@ -488,6 +588,8 @@ a:focus-visible {
     animation: fillSkillBar 0.8s ease-out both;
 }
 
+
+// Niet gevonden
 .not-found-page {
     display: grid;
     min-height: 100vh;
@@ -518,6 +620,9 @@ a:focus-visible {
     font-size: 1.05rem;
 }
 
+
+
+// Homepage titel en animaties
 .hero-name {
     color: $superdarkgray;
     font-family: 'Lato', sans-serif;
@@ -533,7 +638,7 @@ a:focus-visible {
 
 .hero-title {
     max-width: 37rem;
-    color: #373832;
+    color: $superdarkgray;
     font-size: clamp(1.35rem, 2vw, 1.85rem);
     font-weight: 400;
     line-height: 1.35;
@@ -582,6 +687,8 @@ a:focus-visible {
         width: var(--skill-progress);
     }
 }
+
+
 
 
 @include meta.load-css('./styles/responsive');

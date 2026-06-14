@@ -116,7 +116,7 @@ export default function Rijschool() {
             </nav>
 
             <div className="container py-4 py-md-5">
-                {message && <div className="alert alert-dismissible driving-alert"><span>{message}</span><button className="btn-close" onClick={() => setMessage("")} aria-label="Melding sluiten"></button></div>}
+                {message && <div className="alert alert-dismissible driving-alert" role="status" aria-live="polite"><span>{message}</span><button className="btn-close" onClick={() => setMessage("")} aria-label="Melding sluiten"></button></div>}
 
                 {view === "dashboard" && (
                     <>
@@ -165,8 +165,9 @@ export default function Rijschool() {
                         <p className="driving-section-intro">Aantal instructeurs: {instructors.length}</p>
                         <div className="table-responsive driving-table-wrap">
                             <table className="table table-hover align-middle mb-0 driving-table">
-                                <thead className="table-light"><tr><th>Naam</th><th>Mobiel</th><th>In dienst</th><th>Sterren</th><th></th></tr></thead>
-                                <tbody>{instructors.map((instructor) => <tr key={instructor.id}><td>{instructor.name}</td><td>{instructor.mobile}</td><td>{instructor.employedSince}</td><td className="driving-stars">{"★".repeat(instructor.stars)}</td><td><button className="btn btn-sm driving-table-button" onClick={() => openInstructor(instructor.id)}>Voertuigen</button></td></tr>)}</tbody>
+                                <caption className="visually-hidden">Overzicht van instructeurs</caption>
+                                <thead className="table-light"><tr><th scope="col">Naam</th><th scope="col">Mobiel</th><th scope="col">In dienst</th><th scope="col">Sterren</th><th scope="col">Acties</th></tr></thead>
+                                <tbody>{instructors.map((instructor) => <tr key={instructor.id}><td>{instructor.name}</td><td>{instructor.mobile}</td><td>{instructor.employedSince}</td><td className="driving-stars" aria-label={`${instructor.stars} van 5 sterren`}><span aria-hidden="true">{"★".repeat(instructor.stars)}</span></td><td><button className="btn btn-sm driving-table-button" onClick={() => openInstructor(instructor.id)}>Voertuigen</button></td></tr>)}</tbody>
                             </table>
                         </div>
                     </section>
@@ -178,7 +179,8 @@ export default function Rijschool() {
                         <p className="driving-section-intro">Wel en niet toegewezen lesvoertuigen.</p>
                         <div className="table-responsive driving-table-wrap">
                             <table className="table table-hover align-middle mb-0 driving-table">
-                                <thead className="table-light"><tr><th>Kenteken</th><th>Type</th><th>Bouwjaar</th><th>Brandstof</th><th>Instructeur</th><th></th></tr></thead>
+                                <caption className="visually-hidden">Overzicht van alle lesvoertuigen</caption>
+                                <thead className="table-light"><tr><th scope="col">Kenteken</th><th scope="col">Type</th><th scope="col">Bouwjaar</th><th scope="col">Brandstof</th><th scope="col">Instructeur</th><th scope="col">Acties</th></tr></thead>
                                 <tbody>{vehicles.map((vehicle) => {
                                     const instructor = instructors.find((item) => item.id === assignments[vehicle.id]);
                                     return <tr key={vehicle.id}><td>{vehicle.plate}</td><td>{vehicle.model}</td><td>{vehicle.year}</td><td>{vehicle.fuel}</td><td>{instructor?.name || "Niet toegewezen"}</td><td><button className="btn btn-sm driving-danger-button" onClick={() => deleteVehicle(vehicle.id)}>Verwijder</button></td></tr>;
@@ -198,7 +200,8 @@ export default function Rijschool() {
 
                         <div className="table-responsive driving-table-wrap">
                             <table className="table table-hover align-middle mb-0 driving-table">
-                                <thead className="table-light"><tr><th>Voertuig</th><th>Kenteken</th><th>Brandstof</th><th>Rijbewijs</th><th>Acties</th></tr></thead>
+                                <caption className="visually-hidden">Voertuigen van {selectedInstructor.name}</caption>
+                                <thead className="table-light"><tr><th scope="col">Voertuig</th><th scope="col">Kenteken</th><th scope="col">Brandstof</th><th scope="col">Rijbewijs</th><th scope="col">Acties</th></tr></thead>
                                 <tbody>{assignedVehicles.length === 0 ? <tr><td colSpan="5" className="driving-muted-text">Geen voertuigen toegewezen.</td></tr> : assignedVehicles.map((vehicle) => <tr key={vehicle.id}><td>{vehicleTypes[vehicle.typeId].name} · {vehicle.model}</td><td>{vehicle.plate}</td><td>{vehicle.fuel}</td><td>{vehicleTypes[vehicle.typeId].license}</td><td><div className="d-flex gap-2"><button className="btn btn-sm driving-table-button" onClick={() => startEditing(vehicle)}>Wijzig</button><button className="btn btn-sm driving-danger-button" onClick={() => removeAssignment(vehicle.id)}>Ontkoppel</button></div></td></tr>)}</tbody>
                             </table>
                         </div>
@@ -207,12 +210,12 @@ export default function Rijschool() {
 
                 {view === "edit" && editingVehicle && (
                     <section className="card driving-edit-card"><div className="card-body p-4"><h1 className="h3 fw-bold mb-4">Voertuig wijzigen</h1><form onSubmit={saveVehicle} className="row g-3">
-                        <div className="col-md-6"><label className="form-label">Instructeur</label><select className="form-select" value={editingVehicle.instructorId} onChange={(event) => setEditingVehicle({ ...editingVehicle, instructorId: event.target.value })}>{instructors.map((instructor) => <option key={instructor.id} value={instructor.id}>{instructor.name}</option>)}</select></div>
-                        <div className="col-md-6"><label className="form-label">Type voertuig</label><select className="form-select" value={editingVehicle.typeId} onChange={(event) => setEditingVehicle({ ...editingVehicle, typeId: event.target.value })}>{Object.entries(vehicleTypes).map(([typeId, type]) => <option key={typeId} value={typeId}>{type.name} ({type.license})</option>)}</select></div>
-                        <div className="col-md-6"><label className="form-label">Model</label><input className="form-control" value={editingVehicle.model} onChange={(event) => setEditingVehicle({ ...editingVehicle, model: event.target.value })} required /></div>
-                        <div className="col-md-6"><label className="form-label">Kenteken</label><input className="form-control" value={editingVehicle.plate} onChange={(event) => setEditingVehicle({ ...editingVehicle, plate: event.target.value.toUpperCase() })} maxLength="10" required /></div>
-                        <div className="col-md-6"><label className="form-label">Bouwjaar</label><input className="form-control" value={editingVehicle.year} onChange={(event) => setEditingVehicle({ ...editingVehicle, year: event.target.value })} required /></div>
-                        <div className="col-md-6"><label className="form-label">Brandstof</label><select className="form-select" value={editingVehicle.fuel} onChange={(event) => setEditingVehicle({ ...editingVehicle, fuel: event.target.value })}><option>Benzine</option><option>Diesel</option><option>Elektrisch</option></select></div>
+                        <div className="col-md-6"><label className="form-label" htmlFor="vehicle-instructor">Instructeur</label><select id="vehicle-instructor" className="form-select" value={editingVehicle.instructorId} onChange={(event) => setEditingVehicle({ ...editingVehicle, instructorId: event.target.value })}>{instructors.map((instructor) => <option key={instructor.id} value={instructor.id}>{instructor.name}</option>)}</select></div>
+                        <div className="col-md-6"><label className="form-label" htmlFor="vehicle-type">Type voertuig</label><select id="vehicle-type" className="form-select" value={editingVehicle.typeId} onChange={(event) => setEditingVehicle({ ...editingVehicle, typeId: event.target.value })}>{Object.entries(vehicleTypes).map(([typeId, type]) => <option key={typeId} value={typeId}>{type.name} ({type.license})</option>)}</select></div>
+                        <div className="col-md-6"><label className="form-label" htmlFor="vehicle-model">Model</label><input id="vehicle-model" className="form-control" value={editingVehicle.model} onChange={(event) => setEditingVehicle({ ...editingVehicle, model: event.target.value })} required /></div>
+                        <div className="col-md-6"><label className="form-label" htmlFor="vehicle-plate">Kenteken</label><input id="vehicle-plate" className="form-control" value={editingVehicle.plate} onChange={(event) => setEditingVehicle({ ...editingVehicle, plate: event.target.value.toUpperCase() })} maxLength="10" required /></div>
+                        <div className="col-md-6"><label className="form-label" htmlFor="vehicle-year">Bouwjaar</label><input id="vehicle-year" className="form-control" type="number" min="1950" max="2100" value={editingVehicle.year} onChange={(event) => setEditingVehicle({ ...editingVehicle, year: event.target.value })} required /></div>
+                        <div className="col-md-6"><label className="form-label" htmlFor="vehicle-fuel">Brandstof</label><select id="vehicle-fuel" className="form-select" value={editingVehicle.fuel} onChange={(event) => setEditingVehicle({ ...editingVehicle, fuel: event.target.value })}><option>Benzine</option><option>Diesel</option><option>Elektrisch</option></select></div>
                         <div className="col-12 d-flex gap-2"><button className="btn driving-action-button" type="submit">Opslaan</button><button className="btn driving-back-button" type="button" onClick={() => setView("instructor")}>Annuleren</button></div>
                     </form></div></section>
                 )}

@@ -1,9 +1,45 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
+  "trailingSlash": false,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    }
+  ],
   "rewrites": [
+    {
+      "source": "/over-mij",
+      "destination": "/over-mij/index.html"
+    },
+    {
+      "source": "/projecten",
+      "destination": "/projecten/index.html"
+    },
+    {
+      "source": "/projecten/pokemon",
+      "destination": "/projecten/pokemon/index.html"
+    },
+    {
+      "source": "/projecten/list",
+      "destination": "/projecten/list/index.html"
+    },
+    {
+      "source": "/projecten/teams",
+      "destination": "/projecten/teams/index.html"
+    },
+    {
+      "source": "/projecten/rijschool",
+      "destination": "/projecten/rijschool/index.html"
+    },
     {
       "source": "/(.*)",
       "destination": "/index.html"

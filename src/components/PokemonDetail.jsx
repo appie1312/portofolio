@@ -1,21 +1,31 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import PokemonNav from "./PokemonNav";
+import { fetchPokemon } from "../utils/pokemonApi.js";
 
 function PokemonDetail() {
   const { name } = useParams();
   const [pokemon, setPokemon] = useState(null);
+  const [error, setError] = useState("");
 
   useEffect(() => {
-    async function fetchData() {
-      const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${name}`);
-      const data = await res.json();
-      setPokemon(data);
-    }
-    fetchData();
+    const controller = new AbortController();
+    let isActive = true;
+    fetchPokemon(name, controller.signal)
+      .then(data => {
+        if (isActive) setPokemon(data);
+      })
+      .catch(error => {
+        if (isActive && error.name !== "AbortError") setError(error.message);
+      });
+    return () => {
+      isActive = false;
+      controller.abort();
+    };
   }, [name]);
 
-  if (!pokemon) return <p className="text-center py-5">Pokémon laden...</p>;
+  if (error) return <main className="pokemon-simple-page"><PokemonNav /><p className="container alert alert-danger my-5" role="alert">{error}</p></main>;
+  if (!pokemon) return <p className="text-center py-5" role="status">Pokémon laden...</p>;
 
   return (
     <main className="pokemon-simple-page">
@@ -24,7 +34,7 @@ function PokemonDetail() {
         <div className="card shadow-sm mx-auto pokemon-detail-simple">
           <div className="row g-0 align-items-center">
             <div className="col-md-5 text-center bg-light p-4">
-              <img src={pokemon.sprites.front_default} alt={pokemon.name} width="220" height="220" />
+              {pokemon.sprites.front_default && <img src={pokemon.sprites.front_default} alt={pokemon.name} width="220" height="220" />}
             </div>
             <div className="col-md-7">
               <div className="card-body p-4">

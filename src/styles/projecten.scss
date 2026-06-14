@@ -1,5 +1,6 @@
 @use './tokens' as *;
 
+// Intro en projectkaarten
 .projects-section {
     padding-top: 4.5rem;
     padding-bottom: 5rem;
@@ -105,6 +106,9 @@
     font-size: 0.7rem;
 }
 
+
+
+// Pokémon-preview
 .pokemon-simple-preview {
     min-height: 28rem;
     background-color: #f4f6f8;
@@ -191,6 +195,9 @@
     color: #0d6efd;
 }
 
+
+
+// Projectinformatie
 .project-details-column {
     display: flex;
 }
@@ -302,6 +309,10 @@
     cursor: not-allowed;
 }
 
+
+
+
+// Rijschool-preview
 .driving-preview-column {
     background:
         radial-gradient(circle at top left, rgba(255, 243, 219, 0.45), transparent 36%),
@@ -472,6 +483,9 @@
     text-transform: uppercase;
 }
 
+
+
+// Responsive
 @media (max-width: 991.5px) {
     .projects-section {
         padding-top: 3.5rem;

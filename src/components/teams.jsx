@@ -1,49 +1,62 @@
 import { useEffect, useState } from "react";
 import PokemonNav from "./PokemonNav";
+import { fetchPokemonList } from "../utils/pokemonApi.js";
+import { createTeam as addTeam, loadTeams, saveTeams } from "../utils/teams.js";
 
 function List() {
   const [pokemons, setPokemons] = useState([]);
-  const [teams, setTeams] = useState([]);
-  const [currentTeamIndex, setCurrentTeamIndex] = useState(null);
+  const [teams, setTeams] = useState(loadTeams);
+  const [currentTeamId, setCurrentTeamId] = useState(null);
   const [newTeamName, setNewTeamName] = useState("");
+  const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("https://pokeapi.co/api/v2/pokemon?limit=20")
-      .then(response => response.json())
-      .then(data => setPokemons(data.results))
-      .catch(() => setPokemons([]));
+    const controller = new AbortController();
+    let isActive = true;
+    fetchPokemonList(controller.signal)
+      .then(data => {
+        if (isActive) setPokemons(data.results);
+      })
+      .catch(error => {
+        if (isActive && error.name !== "AbortError") setError(error.message);
+      });
+    return () => {
+      isActive = false;
+      controller.abort();
+    };
   }, []);
 
-  const currentTeam = currentTeamIndex !== null ? teams[currentTeamIndex] : null;
+  useEffect(() => {
+    saveTeams(teams);
+  }, [teams]);
 
-  const createTeam = () => {
+  const currentTeam = teams.find(team => team.id === currentTeamId) || null;
+
+  const createTeam = (event) => {
+    event.preventDefault();
     const name = newTeamName.trim();
     if (!name) return;
-    setTeams(prevTeams => [...prevTeams, { name, members: [] }]);
-    setCurrentTeamIndex(teams.length);
+    const updatedTeams = addTeam(teams, name);
+    setTeams(updatedTeams);
+    setCurrentTeamId(updatedTeams.at(-1).id);
     setNewTeamName("");
   };
 
-  const deleteTeam = (index) => {
+  const deleteTeam = (teamId) => {
     if (!window.confirm("Weet je zeker dat je dit team wilt verwijderen?")) return;
-    setTeams(prev => prev.filter((_, i) => i !== index));
-    setCurrentTeamIndex(prevIndex => {
-      if (prevIndex === null) return null;
-      if (prevIndex === index) return null;
-      if (prevIndex > index) return prevIndex - 1;
-      return prevIndex;
-    });
+    setTeams(prev => prev.filter(team => team.id !== teamId));
+    if (currentTeamId === teamId) setCurrentTeamId(null);
   };
 
   const addToTeam = (pokemon) => {
     if (!currentTeam || currentTeam.members.length >= 4) return;
-    setTeams(prev => prev.map((team, i) => i === currentTeamIndex ? { ...team, members: [...team.members, pokemon] } : team));
+    setTeams(prev => prev.map(team => team.id === currentTeamId ? { ...team, members: [...team.members, pokemon] } : team));
   };
 
   const deleteMember = (memberIndex) => {
-    if (currentTeamIndex === null) return;
+    if (currentTeamId === null) return;
     if (!window.confirm("Weet je zeker dat je deze Pokémon uit het team wilt verwijderen?")) return;
-    setTeams(prev => prev.map((team, i) => i === currentTeamIndex ? { ...team, members: team.members.filter((_, mi) => mi !== memberIndex) } : team));
+    setTeams(prev => prev.map(team => team.id === currentTeamId ? { ...team, members: team.members.filter((_, index) => index !== memberIndex) } : team));
   };
 
   return (
@@ -58,10 +71,11 @@ function List() {
             <div className="card shadow-sm mb-4">
               <div className="card-body">
                 <h2 className="h5">Nieuw team</h2>
-                <div className="input-group">
-                  <input type="text" className="form-control" placeholder="Teamnaam" value={newTeamName} onChange={(event) => setNewTeamName(event.target.value)} />
-                  <button className="btn btn-primary" onClick={createTeam} disabled={!newTeamName.trim()}>Aanmaken</button>
-                </div>
+                <form className="input-group" onSubmit={createTeam}>
+                  <label className="visually-hidden" htmlFor="team-name">Teamnaam</label>
+                  <input id="team-name" type="text" className="form-control" placeholder="Teamnaam" maxLength="40" value={newTeamName} onChange={(event) => setNewTeamName(event.target.value)} />
+                  <button className="btn btn-primary" type="submit" disabled={!newTeamName.trim()}>Aanmaken</button>
+                </form>
               </div>
             </div>
 
@@ -71,11 +85,13 @@ function List() {
                 <div className="list-group">
                   {teams.length === 0 ? (
                     <div className="list-group-item text-secondary">Nog geen teams aangemaakt.</div>
-                  ) : teams.map((team, index) => (
-                    <button key={index} type="button" className={`list-group-item list-group-item-action d-flex justify-content-between align-items-center${currentTeamIndex === index ? " active" : ""}`} onClick={() => setCurrentTeamIndex(index)}>
-                      <span>{team.name} ({team.members.length}/4)</span>
-                      <span className="btn btn-sm btn-danger" onClick={(event) => { event.stopPropagation(); deleteTeam(index); }}>Verwijder</span>
-                    </button>
+                  ) : teams.map(team => (
+                    <div key={team.id} className="list-group-item d-flex justify-content-between align-items-center gap-2">
+                      <button type="button" className={`btn flex-grow-1 text-start${currentTeamId === team.id ? " active" : ""}`} onClick={() => setCurrentTeamId(team.id)} aria-pressed={currentTeamId === team.id}>
+                        {team.name} ({team.members.length}/4)
+                      </button>
+                      <button type="button" className="btn btn-sm btn-danger" onClick={() => deleteTeam(team.id)} aria-label={`Verwijder team ${team.name}`}>Verwijder</button>
+                    </div>
                   ))}
                 </div>
               </div>
@@ -90,7 +106,7 @@ function List() {
                   ) : currentTeam.members.length === 0 ? (
                     <li className="list-group-item px-0 text-secondary">Dit team is nog leeg.</li>
                   ) : currentTeam.members.map((pokemon, index) => (
-                    <li key={index} className="list-group-item px-0 d-flex justify-content-between align-items-center">
+                    <li key={pokemon.name} className="list-group-item px-0 d-flex justify-content-between align-items-center">
                       <span className="text-capitalize">{pokemon.name}</span>
                       <button className="btn btn-sm btn-outline-danger" onClick={() => deleteMember(index)}>Verwijder</button>
                     </li>
@@ -104,6 +120,7 @@ function List() {
             <div className="card shadow-sm">
               <div className="card-body">
                 <h2 className="h5 mb-3">Beschikbare Pokémon</h2>
+                {error && <p className="alert alert-danger" role="alert">{error}</p>}
                 <div className="list-group pokemon-simple-picker">
                   {pokemons.map(pokemon => {
                     const alreadyInTeam = currentTeam ? currentTeam.members.some(member => member.name === pokemon.name) : false;

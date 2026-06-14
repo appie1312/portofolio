@@ -129,6 +129,29 @@
 }
 
 @media (max-width: 767.5px) {
+    .footer-content {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 0.8rem 1rem;
+        min-height: 0;
+        padding: 0.85rem 1rem;
+        border-radius: 1.2rem 1.2rem 0 0;
+    }
+
+    .footer-content nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 0.65rem 1rem;
+    }
+
+    .footer-socials {
+        justify-content: flex-end;
+    }
+
     .hero-row {
         gap: 0 !important;
         padding-top: 1.5rem;

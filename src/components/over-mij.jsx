@@ -73,9 +73,9 @@ export default function OverMij() {
                 <p className="section-label">Over mij</p>
                 <h1 className="display-5 fw-bold mb-4">Ik ben leergierig en vind het leuk om websites en applicaties te bouwen.</h1>
                 <p>
-                    Mijn naam is Abdulkadir Abdalla, ik ben 18 jaar oud en ik woon in Breukelen. Ik volg de opleiding Software
+                    Mijn naam is Abdulkadir Abdalla en ik woon in Breukelen. Ik volg de opleiding Software
                     Development niveau 4 aan het MBO Utrecht. Tijdens mijn opleiding heb ik veel geleerd over frontend en backend
-                    development.
+                    development. Ik leer graag de volledige stack, maar mijn voorkeur ligt bij frontend development.
                 </p>
                 <p>
                     Ik vind het vooral leuk om websites te bouwen die er netjes uitzien en goed werken. Ik heb ervaring met HTML,

@@ -1,5 +1,6 @@
 @use './tokens' as *;
 
+// Pagina en navigatie
 .driving-demo-page {
     min-height: 100vh;
     background:
@@ -65,6 +66,7 @@
     color: #ffffff !important;
 }
 
+// Dashboard
 .driving-alert {
     border: 1px solid rgba(201, 109, 79, 0.16);
     border-radius: 1rem;
@@ -134,6 +136,9 @@
     font-size: 1rem;
 }
 
+
+
+// Knoppen
 .driving-action-button,
 .driving-secondary-button,
 .driving-table-button,
@@ -192,6 +197,9 @@
     background: rgba(201, 109, 79, 0.1) !important;
 }
 
+
+
+// Kaarten, tabellen en formulier
 .driving-info-card,
 .driving-section-shell,
 .driving-edit-card,

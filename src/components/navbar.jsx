@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { NavLink } from "react-router-dom";
+import { shouldHideNavbar } from "../utils/navbarVisibility.js";
 
 const navigationItems = [
     { label: "Home", to: "/", end: true },
@@ -9,6 +10,8 @@ const navigationItems = [
 
 export default function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
+    const [isHidden, setIsHidden] = useState(false);
+    const lastScrollY = useRef(0);
 
     useEffect(() => {
         const closeMenu = (event) => {
@@ -21,8 +24,23 @@ export default function Navbar() {
         return () => window.removeEventListener("keydown", closeMenu);
     }, []);
 
+    useEffect(() => {
+        lastScrollY.current = window.scrollY;
+
+        const handleScroll = () => {
+            const currentScrollY = window.scrollY;
+            const nextVisibility = shouldHideNavbar(currentScrollY, lastScrollY.current, menuOpen);
+            if (nextVisibility !== null) setIsHidden(nextVisibility);
+
+            lastScrollY.current = currentScrollY;
+        };
+
+        window.addEventListener("scroll", handleScroll, { passive: true });
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, [menuOpen]);
+
     return (
-        <header className="site-header">
+        <header className={`site-header${isHidden ? " is-hidden" : ""}`}>
             <nav className="navbar navbar-expand-lg" aria-label="Hoofdnavigatie">
                 <div className="container site-nav">
                 <NavLink to="/" className="navbar-brand site-logo" aria-label="Ga naar de homepage">

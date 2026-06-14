@@ -13,6 +13,7 @@ npm run dev
 
 ```bash
 npm run lint
+npm test
 npm run build
 ```
 
@@ -21,4 +22,5 @@ npm run build
 1. Push deze map naar een GitHub-repository.
 2. Importeer de repository in Vercel.
 3. Vercel gebruikt automatisch `npm run build` en publiceert `dist`.
-De SPA-rewrite in `vercel.json` zorgt dat directe links zoals `/over-mij` en `/projecten/pokemon` blijven werken.
+
+De build maakt voor iedere openbare route een HTML-bestand met eigen SEO-metadata. De rewrites in `vercel.json` serveren deze bestanden en gebruiken voor overige React-routes de SPA-fallback.

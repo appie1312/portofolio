@@ -47,8 +47,8 @@ export default function Home() {
                             Ik ben leergierig en wil mezelf verder ontwikkelen als developer.
                         </h2>
                         <p className="hero-intro mb-4">
-                            Ik ben Abdulkadir, een 18-jarige developer uit Breukelen, en studeer Software Development
-                            aan MBO Utrecht. Ik werk graag aan de volledige ervaring: van een rustig ontwerp
+                            Ik ben Abdulkadir, een developer uit Breukelen, en studeer Software Development aan MBO Utrecht.
+                            Ik leer graag full stack werken, maar richt me het liefst op frontend: van een rustig ontwerp
                             in Figma tot een volledige website met React, JavaScript en een API.
                         </p>
 
@@ -63,7 +63,7 @@ export default function Home() {
                         </div>
 
                         <ul className="hero-facts d-flex flex-wrap gap-3 gap-md-4 p-0 mb-0" aria-label="Korte informatie">
-                            <li><strong>Focus</strong><span>Frontend & full-stack</span></li>
+                            <li><strong>Focus</strong><span>Full stack, voorkeur frontend</span></li>
                             <li><strong>Opleiding</strong><span>MBO niveau 4</span></li>
                             <li><strong>Talen</strong><span>Nederlands, Engels & Somalisch</span></li>
                         </ul>

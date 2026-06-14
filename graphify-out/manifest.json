@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1781358863.6710594,
-    "ast_hash": "e5f7fa5f396464003421eeec9cff5ebf",
+    "mtime": 1781360791.3029556,
+    "ast_hash": "7b0ac504a6a1cdb6b96a52de348db63b",
     "semantic_hash": ""
   },
   "src/components/PokemonDetail.jsx": {
@@ -35,8 +35,8 @@
     "semantic_hash": ""
   },
   "src/components/home.jsx": {
-    "mtime": 1781359513.0671263,
-    "ast_hash": "e8a143a15c2eb3eebb086afe33667a50",
+    "mtime": 1781360476.9604053,
+    "ast_hash": "3656fb9773b562c39633c234127ba737",
     "semantic_hash": ""
   },
   "src/components/navbar.jsx": {
