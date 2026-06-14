@@ -4,6 +4,7 @@ import { getSeo, normalizePathname, pageSeo } from "../src/data/seo.js";
 import { shouldHideNavbar } from "../src/utils/navbarVisibility.js";
 import { createTeam, loadTeams, saveTeams, teamsStorageKey } from "../src/utils/teams.js";
 import { fetchPokemon } from "../src/utils/pokemonApi.js";
+import { prerenderContent } from "../src/data/prerender-content.js";
 
 test("SEO geeft iedere openbare route indexeerbare metadata", () => {
     for (const route of ["/", "/over-mij", "/projecten", "/projecten/pokemon", "/projecten/list", "/projecten/teams", "/projecten/rijschool"]) {
@@ -55,6 +56,16 @@ test("sitemap en SEO-config bevatten dezelfde routes", async () => {
     for (const route of Object.keys(pageSeo)) {
         const suffix = route === "/" ? "/" : route;
         assert.match(sitemap, new RegExp(`portfolio-abdulkadir\\.vercel\\.app${suffix.replaceAll("/", "\\/")}<`));
+    }
+});
+
+test("iedere openbare route bevat statische inhoud voor crawlers", () => {
+    assert.deepEqual(Object.keys(prerenderContent).sort(), Object.keys(pageSeo).sort());
+
+    for (const content of Object.values(prerenderContent)) {
+        assert.ok(content.heading);
+        assert.ok(content.intro);
+        assert.ok(content.links.length > 0);
     }
 });
 
