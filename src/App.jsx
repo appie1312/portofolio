@@ -1,4 +1,5 @@
 import { Suspense, lazy, useEffect, useLayoutEffect } from 'react'
+import { Analytics } from "@vercel/analytics/react"
 import { SpeedInsights } from "@vercel/speed-insights/react"
 import './App.scss'
 import { Routes, Route, useLocation } from "react-router-dom";
@@ -93,6 +94,7 @@ function App() {
         </Routes>
       </Suspense>
       <Footer />
+      <Analytics />
       <SpeedInsights />
     </>
   );

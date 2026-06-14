@@ -79,3 +79,17 @@ test("PokéAPI-fouten krijgen een duidelijke melding", async () => {
         globalThis.fetch = originalFetch;
     }
 });
+
+test("de statische foutpagina helpt bezoekers en blijft uit Google", async () => {
+    const { readFile } = await import("node:fs/promises");
+    const page = await readFile("public/404.html", "utf8");
+    assert.match(page, /noindex, follow/);
+    assert.match(page, /href="\/"/);
+    assert.match(page, /href="\/projecten"/);
+});
+
+test("de website bevat responsive media queries", async () => {
+    const { readFile } = await import("node:fs/promises");
+    const responsiveStyles = await readFile("src/styles/_responsive.scss", "utf8");
+    assert.match(responsiveStyles, /@media\s*\(max-width:/);
+});

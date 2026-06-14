@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#171815" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <title>Pagina niet gevonden | Portfolio Abdulkadir</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+        background: #f7f5f1;
+        color: #171815;
+        font-family: Arial, sans-serif;
+      }
+      main { width: min(42rem, calc(100% - 2rem)); text-align: center; }
+      .label {
+        display: inline-block;
+        margin: 0 0 1rem;
+        padding: 0.4rem 0.8rem;
+        border-radius: 999px;
+        background: #d76b4f;
+        color: #fff;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+      h1 { margin: 0 0 1rem; font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1; }
+      p { margin: 0 auto 2rem; color: #56564f; font-size: 1.05rem; line-height: 1.7; }
+      nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+      a {
+        padding: 0.8rem 1.1rem;
+        border: 2px solid #171815;
+        border-radius: 999px;
+        background: #171815;
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      a + a { background: transparent; color: #171815; }
+      a:focus-visible { outline: 3px solid #5b9dd9; outline-offset: 3px; }
+      @media (max-width: 480px) {
+        nav { align-items: stretch; flex-direction: column; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="label">404</p>
+      <h1>Deze pagina bestaat niet.</h1>
+      <p>De link is mogelijk veranderd of verkeerd ingevoerd. Ga terug naar een van de belangrijkste pagina's.</p>
+      <nav aria-label="Nuttige links">
+        <a href="/">Terug naar home</a>
+        <a href="/projecten">Bekijk projecten</a>
+      </nav>
+    </main>
+  </body>
+</html>

@@ -15,8 +15,8 @@
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1781437459.0226233,
-    "ast_hash": "a4983440f997ca0ffea76047496262d1",
+    "mtime": 1781442418.3032992,
+    "ast_hash": "70c9f48389a748b2e2340e04b89d9535",
     "semantic_hash": ""
   },
   "src/components/PokemonDetail.jsx": {
@@ -80,8 +80,8 @@
     "semantic_hash": ""
   },
   "vercel.json": {
-    "mtime": 1781437523.7147515,
-    "ast_hash": "38bf8de049d8c07eacd6cf4b40c4f27c",
+    "mtime": 1781442418.3811116,
+    "ast_hash": "e61aafacb0c2be28af61c5efbdec3590",
     "semantic_hash": ""
   },
   "vite.config.js": {
@@ -155,8 +155,8 @@
     "semantic_hash": ""
   },
   "src/components/rijschool.jsx": {
-    "mtime": 1781437480.933331,
-    "ast_hash": "595d5887712580d19f63a3a2e8b16591",
+    "mtime": 1781442418.342077,
+    "ast_hash": "9bd54a7b972ff3549c478fb0615c6330",
     "semantic_hash": ""
   },
   "public/robots.txt": {
@@ -175,13 +175,13 @@
     "semantic_hash": ""
   },
   "src/components/footer.jsx": {
-    "mtime": 1781437068.0261807,
-    "ast_hash": "edb177c24c6c4244c834490be3280ee2",
+    "mtime": 1781442418.3340733,
+    "ast_hash": "5633f96734f67a7e4fdcaccade1c3680",
     "semantic_hash": ""
   },
   "src/data/seo.js": {
-    "mtime": 1781441521.7402809,
-    "ast_hash": "0969e5024178ff2296fe6677320577ac",
+    "mtime": 1781442418.362618,
+    "ast_hash": "85bd0ff65886eba6ab18d561bac19361",
     "semantic_hash": ""
   },
   "src/utils/navbarVisibility.js": {
@@ -200,8 +200,8 @@
     "semantic_hash": ""
   },
   "tests/app.test.js": {
-    "mtime": 1781441618.7461796,
-    "ast_hash": "96b1339bde29fcfca0c839223f0ca30d",
+    "mtime": 1781442418.3850248,
+    "ast_hash": "a133bfb55397f32427b44697fad8d671",
     "semantic_hash": ""
   },
   "public/google52b2532be2252c55.html": {
@@ -210,8 +210,8 @@
     "semantic_hash": ""
   },
   "src/data/prerender-content.js": {
-    "mtime": 1781441618.6921673,
-    "ast_hash": "2c2dc727ae0c3308cd3f9825b77d785b",
+    "mtime": 1781442418.3728206,
+    "ast_hash": "276463ca215ca97ab854f1589c7f4367",
     "semantic_hash": ""
   },
   "public/apple-touch-icon.png": {
@@ -227,6 +227,11 @@
   "public/favicon.png": {
     "mtime": 1781441795.790203,
     "ast_hash": "e9eda9d50a70b644f7aa031e5253df77",
+    "semantic_hash": ""
+  },
+  "src/components/privacy.jsx": {
+    "mtime": 1781442418.296081,
+    "ast_hash": "b8c26e1749af6716c14a97f7ddb1f42b",
     "semantic_hash": ""
   }
 }
