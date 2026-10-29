@@ -19,8 +19,13 @@
 html,
 body,
 #root {
-    height: 100%;
+    min-height: 100%;
     background-color: $superlightgray;
+}
+
+html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
 }
 
 #root {
@@ -33,7 +38,9 @@ main {
 }
 
 body {
-    overflow-x: hidden;
+    // Clip horizontale animaties zonder van body een tweede scrollcontainer te maken.
+    overflow-x: clip;
+    min-height: 100vh;
 }
 
 h1,
@@ -66,11 +73,12 @@ li {
     z-index: 20;
     top: 0;
     padding: 1.15rem 0 0;
-    transition: transform 0.25s ease;
+    transition: opacity 0.6s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.site-header.is-hidden {
-    transform: translateY(-115%);
+.site-header.intro-hidden {
+    z-index: 10000;
+    transition: none;
 }
 
 .site-header:has(:focus-visible) {
@@ -162,8 +170,21 @@ li {
     transform-origin: left;
 }
 
+.contact-links {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.mobile-contact-links {
+    display: none;
+}
+
 .nav-contact {
-    padding: 0.85rem 1.05rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.85rem 1rem;
     border: 1px solid $superdarkgray !important;
     border-radius: 1rem;
     background-color: $superdarkgray !important;
@@ -207,8 +228,17 @@ li {
     background-color: rgba($accentlight, 0.18);
 }
 
+.nav-contact i,
 .contact-menu i {
     width: 1rem;
+    text-align: center;
+}
+
+.nav-contact i {
+    color: currentColor;
+}
+
+.contact-menu i {
     color: $accent;
 }
 
@@ -219,6 +249,7 @@ li {
 
 // Footer
 .site-footer {
+    flex: 0 0 auto;
     margin-top: auto;
     padding-top: 0.75rem;
 }
@@ -226,7 +257,7 @@ li {
 .footer-content {
     display: flex;
     width: 100%;
-    min-height: 4.5rem;
+    height: 4.5rem;
     align-items: center;
     justify-content: space-between;
     gap: 1.25rem;
@@ -350,7 +381,14 @@ li {
 
 
 // Homepage
+.home-page {
+    min-height: auto;
+    background-color: $superlightgray;
+}
+
 .hero-section {
+    --hero-glow-opacity: 1;
+    --hero-glow-y: 0px;
     position: relative;
     isolation: isolate;
 }
@@ -366,12 +404,15 @@ li {
     background: rgba($accentlight, 0.16);
     filter: blur(3px);
     content: '';
+    opacity: var(--hero-glow-opacity);
+    transform: translateY(var(--hero-glow-y));
+    will-change: opacity, transform;
 }
 
 .hero-row {
-    min-height: calc(100vh - 118px);
+    min-height: calc(100svh - 190px);
     padding-top: 2.5rem;
-    padding-bottom: 4.5rem;
+    padding-bottom: 2.25rem;
 }
 
 .hero-content {
@@ -441,9 +482,42 @@ li {
 }
 
 .route-loading-state {
-    min-height: 40vh;
     display: grid;
+    width: 100%;
+    min-height: 40vh;
+    flex: 0 0 auto;
     place-items: center;
+    padding: 3rem 1rem;
+}
+
+.loading-circle {
+    width: 4rem;
+    height: 4rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.loading-circle__arc {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    color: $accent;
+}
+
+.loading-circle__arc circle {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-dasharray: 82 114;
+    filter: drop-shadow(0 0.5rem 1rem rgba(36, 37, 34, 0.12));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .loading-circle__arc circle {
+        stroke-dasharray: none;
+    }
 }
 
 .visual-code {
@@ -572,15 +646,19 @@ li {
     top: 0.25rem;
     bottom: 0.25rem;
     left: 0.25rem;
-    width: calc(50% - 0.25rem);
+    width: calc((100% - 0.5rem) / 3);
     border-radius: 50px;
     background-color: $superdarkgray;
     content: '';
-    transition: transform 0.3s ease;
+    transition: left 0.3s ease;
 }
 
 .skill-tabs[data-active="backend"]::before {
-    transform: translateX(100%);
+    left: calc(0.25rem + ((100% - 0.5rem) / 3));
+}
+
+.skill-tabs[data-active="tools"]::before {
+    left: calc(0.25rem + (((100% - 0.5rem) / 3) * 2));
 }
 
 .skill-tabs button {
@@ -706,6 +784,13 @@ a:focus-visible {
     color: $accent;
 }
 
+.hero-name.hero-name-during-intro {
+    visibility: hidden;
+    animation: none;
+    opacity: 1;
+    transform: none;
+}
+
 .hero-title {
     max-width: 37rem;
     color: #373832;
@@ -715,31 +800,41 @@ a:focus-visible {
 }
 
 .hero-animate {
-    animation: fadeUp 0.75s ease both;
+    animation: fadeUp 0.45s ease-out both;
 }
 
 .hero-delay-1 {
-    animation-delay: 0.05s;
+    animation-delay: 0.03s;
 }
 
 .hero-delay-2 {
-    animation-delay: 0.14s;
+    animation-delay: 0.07s;
 }
 
 .hero-delay-3 {
-    animation-delay: 0.24s;
+    animation-delay: 0.11s;
 }
 
 .hero-intro,
 .hero-actions,
 .hero-facts {
-    animation: fadeUp 0.75s 0.32s ease both;
+    animation: fadeUp 0.45s 0.12s ease-out both;
+}
+
+// Alleen na de intro staan deze elementen al op hun eindpositie.
+.home-page.intro-gsap-complete .hero-animate,
+.home-page.intro-gsap-complete .hero-intro,
+.home-page.intro-gsap-complete .hero-actions,
+.home-page.intro-gsap-complete .hero-facts {
+    animation: none;
+    opacity: 1;
+    transform: none;
 }
 
 @keyframes fadeUp {
     from {
         opacity: 0;
-        transform: translateY(22px);
+        transform: translateY(12px);
     }
 
     to {
@@ -757,6 +852,7 @@ a:focus-visible {
         width: var(--skill-progress);
     }
 }
+
 
 
 

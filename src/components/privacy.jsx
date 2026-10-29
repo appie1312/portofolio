@@ -35,17 +35,6 @@ export default function Privacy() {
                 </section>
 
                 <section>
-                    <h2>Pokémon-project en lokale opslag</h2>
-                    <p>
-                        Het Pokémon-project haalt openbare gegevens op bij PokéAPI. Hierdoor maakt je browser
-                        rechtstreeks verbinding met deze externe dienst. Teams die je zelf aanmaakt, worden alleen
-                        in de lokale opslag van je browser bewaard. Ze worden niet naar Abdulkadir verstuurd. Je kunt
-                        deze gegevens verwijderen via de instellingen van je browser of door de teams in de demo te
-                        verwijderen.
-                    </p>
-                </section>
-
-                <section>
                     <h2>Contact via e-mail</h2>
                     <p>
                         Wanneer je zelf een e-mail stuurt, worden je e-mailadres, naam en de inhoud van je bericht
@@ -67,9 +56,8 @@ export default function Privacy() {
                 <section>
                     <h2>Externe partijen</h2>
                     <p>
-                        Voor hosting en prestatiemetingen wordt Vercel gebruikt. Het Pokémon-project gebruikt
-                        PokéAPI. Deze partijen kunnen gegevens verwerken volgens hun eigen privacyvoorwaarden.
-                        Persoonsgegevens worden niet verkocht.
+                        Voor hosting en prestatiemetingen wordt Vercel gebruikt. Deze partij kan gegevens verwerken
+                        volgens de eigen privacyvoorwaarden. Persoonsgegevens worden niet verkocht.
                     </p>
                 </section>
 

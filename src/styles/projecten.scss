@@ -50,7 +50,7 @@
     border-radius: 1.75rem;
     background-color: $white;
     box-shadow: 0 22px 55px rgba(58, 42, 29, 0.1);
-    animation: fadeUp 0.7s 0.1s ease both;
+    animation: fadeUp 0.45s 0.06s ease-out both;
 }
 
 .featured-project + .featured-project {
@@ -64,6 +64,7 @@
 }
 
 .project-preview {
+    position: relative;
     width: 100%;
     min-height: 31rem;
     overflow: hidden;
@@ -77,6 +78,90 @@
 
 .featured-project:hover .project-preview {
     transform: rotate(0) translateY(-3px);
+}
+
+.project-preview-frames {
+    position: relative;
+    height: calc(31rem - 3rem);
+    overflow: hidden;
+    background: $white;
+}
+
+.project-preview-frame {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.28s ease;
+}
+
+.project-preview-frame.is-active {
+    animation: previewSlideIn 0.38s ease-out both;
+    opacity: 1;
+}
+
+.project-preview-frame iframe {
+    display: block;
+    width: 100%;
+    height: calc(100% + 2rem);
+    border: 0;
+    background: $white;
+    pointer-events: none;
+}
+
+.project-preview-frame > div {
+    width: 100%;
+    min-height: 100%;
+}
+
+.preview-slider-arrow {
+    position: absolute;
+    z-index: 4;
+    top: 50%;
+    display: grid;
+    width: 2.65rem;
+    height: 2.65rem;
+    place-items: center;
+    border: 1px solid rgba($superdarkgray, 0.12);
+    border-radius: 50%;
+    background-color: rgba($white, 0.92);
+    box-shadow: 0 12px 26px rgba(58, 42, 29, 0.16);
+    color: $superdarkgray !important;
+    transform: translateY(-50%);
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.preview-slider-arrow:hover,
+.preview-slider-arrow:focus-visible {
+    background-color: $superdarkgray;
+    color: $white !important;
+    transform: translateY(-50%) scale(1.06);
+}
+
+.preview-slider-arrow i {
+    color: inherit !important;
+    font-size: 1.15rem;
+}
+
+.preview-slider-arrow-left {
+    left: 0.85rem;
+}
+
+.preview-slider-arrow-right {
+    right: 0.85rem;
+}
+
+@keyframes previewSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(0.9rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 .preview-toolbar {
@@ -106,96 +191,322 @@
     font-size: 0.7rem;
 }
 
-
-
-// Pokémon-preview
-.pokemon-simple-preview {
-    min-height: 28rem;
-    background-color: #f4f6f8;
+.telecom-preview-column {
+    background:
+        radial-gradient(circle at top left, rgba(215, 25, 32, 0.32), transparent 36%),
+        linear-gradient(145deg, #111827 0%, #d71920 100%);
 }
 
-.pokemon-simple-preview-nav {
+.telecom-project-preview {
+    background-color: #ffffff;
+}
+
+.telecom-preview {
+    min-height: 28rem;
+    padding: 1rem;
+    background: #ffffff;
+    color: #111827;
+}
+
+.telecom-preview-nav {
     display: flex;
-    min-height: 4rem;
+    min-height: 3.4rem;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    padding: 0.8rem 1.4rem;
-    border-bottom: 1px solid #dee2e6;
-    background-color: $white;
+    gap: 0.75rem;
+    padding: 0.45rem 0.55rem;
+    border-bottom: 1px solid #e5e7eb;
+    background-color: #ffffff;
 }
 
-.pokemon-simple-preview-nav > div {
-    display: flex;
-    gap: 0.4rem;
-}
-
-.pokemon-simple-preview-nav span {
-    padding: 0.3rem 0.55rem;
-    border: 1px solid #495057;
-    border-radius: 0.3rem;
-    font-size: 0.58rem;
-}
-
-.pokemon-simple-preview-nav span:last-child {
-    border-color: #6c757d;
-    background-color: #6c757d;
-    color: $white;
-}
-
-.pokemon-simple-preview-hero {
-    display: flex;
-    min-height: 24rem;
-    flex-direction: column;
+.telecom-preview-brand {
+    display: inline-flex;
+    min-width: 0;
     align-items: center;
+    gap: 0.45rem;
+}
+
+.telecom-preview-brand span {
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 0.45rem;
+    background: #d71920;
+    color: #ffffff;
+    font-size: 0.84rem;
+    font-weight: 900;
+}
+
+.telecom-preview-brand strong {
+    color: #111827;
+    font-size: 0.72rem;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.telecom-preview-links {
+    display: flex;
+    flex: 1 1 auto;
     justify-content: center;
-    padding: 2rem;
+    gap: 0.35rem;
+    min-width: 0;
+}
+
+.telecom-preview-links span {
+    padding: 0.35rem 0.42rem;
+    border-radius: 0.45rem;
+    color: #4b5563;
+    font-size: 0.62rem;
+    font-weight: 850;
+}
+
+.telecom-preview-links span.is-active {
+    background-color: #fff5f5;
+    color: #d71920;
+}
+
+.telecom-preview-nav > b {
+    flex: 0 0 auto;
+    padding: 0.42rem 0.55rem;
+    border-radius: 0.45rem;
+    background-color: #d71920;
+    color: #ffffff;
+    font-size: 0.6rem;
+    font-weight: 900;
+}
+
+.telecom-preview-hero {
+    display: grid;
+    min-height: 18.2rem;
+    grid-template-columns: minmax(0, 1.05fr) minmax(10rem, 0.95fr);
+    gap: 1rem;
+    align-items: center;
+    padding: 1.25rem 0.3rem 0.2rem;
+}
+
+.telecom-preview-hero > div {
+    padding-left: 0.35rem;
+}
+
+.telecom-preview-hero > div > span,
+.telecom-page-hero > span {
+    color: #d71920;
+    font-size: 0.56rem;
+    font-weight: 950;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.telecom-preview-hero strong,
+.telecom-page-hero strong {
+    display: block;
+    max-width: 18rem;
+    margin-top: 0.5rem;
+    color: #111827;
+    font-size: clamp(1.55rem, 3.2vw, 2.35rem);
+    font-weight: 950;
+    letter-spacing: -0.04em;
+    line-height: 0.98;
+}
+
+.telecom-preview-hero p,
+.telecom-page-hero p {
+    max-width: 19rem;
+    margin: 0.75rem 0 1rem;
+    color: #5b6472 !important;
+    font-size: 0.68rem;
+    line-height: 1.55;
+}
+
+.telecom-preview-hero > div > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.telecom-preview-hero b {
+    padding: 0.55rem 0.7rem;
+    border: 1px solid #d71920;
+    border-radius: 0.45rem;
+    background-color: #d71920;
+    color: #ffffff;
+    font-size: 0.58rem;
+    font-weight: 900;
+}
+
+.telecom-preview-hero b:last-child {
+    background-color: #ffffff;
+    color: #d71920;
+}
+
+.telecom-preview-hero figure {
+    position: relative;
+    min-height: 15.8rem;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background-color: #f3f4f6;
+    box-shadow: 0 18px 34px rgba(17, 24, 39, 0.18);
+}
+
+.telecom-preview-hero img {
+    width: 100%;
+    height: 100%;
+    min-height: 15.8rem;
+    object-fit: cover;
+}
+
+.telecom-preview-hero figcaption {
+    position: absolute;
+    right: 0.65rem;
+    bottom: 0.65rem;
+    padding: 0.45rem 0.6rem;
+    border: 1px solid rgba(17, 24, 39, 0.1);
+    border-radius: 0.45rem;
+    background: rgba(255, 255, 255, 0.92);
+    color: #111827;
+    font-size: 0.58rem;
+    font-weight: 900;
+}
+
+.telecom-trust-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.45rem;
+    margin-top: 0.85rem;
+}
+
+.telecom-trust-row span {
+    padding: 0.55rem 0.45rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.45rem;
+    background-color: #f9fafb;
+    color: #374151;
+    font-size: 0.58rem;
+    font-weight: 900;
     text-align: center;
 }
 
-.pokemon-simple-preview-hero > span {
-    margin-bottom: 0.8rem;
-    padding: 0.3rem 0.6rem;
-    border-radius: 0.3rem;
-    background-color: #ffc107;
-    font-size: 0.65rem;
-    font-weight: 700;
+.telecom-page-hero {
+    margin: 1rem 0;
+    padding: 1.25rem;
+    border-radius: 0.5rem;
+    background:
+        radial-gradient(circle at top right, rgba(215, 25, 32, 0.09), transparent 10rem),
+        #fff7f7;
 }
 
-.pokemon-simple-preview-hero > strong {
-    max-width: 30rem;
-    font-size: clamp(2rem, 4vw, 3.2rem);
-    letter-spacing: -0.04em;
+.telecom-page-hero-prices {
+    margin-bottom: 0.8rem;
+}
+
+.telecom-service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+}
+
+.telecom-service-grid > div {
+    display: flex;
+    min-height: 6.1rem;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0.82rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+    box-shadow: 0 10px 22px rgba(17, 24, 39, 0.06);
+}
+
+.telecom-service-grid i {
+    display: grid;
+    width: 2.1rem;
+    height: 2.1rem;
+    place-items: center;
+    margin-bottom: 0.55rem;
+    border-radius: 0.45rem;
+    background-color: #d71920;
+    color: $white;
+    font-size: 0.95rem;
+}
+
+.telecom-service-grid strong {
+    color: #111827;
+    font-size: 0.72rem;
+    font-weight: 950;
+}
+
+.telecom-service-grid span {
+    margin-top: 0.25rem;
+    color: #6b7280;
+    font-size: 0.58rem;
+}
+
+.telecom-price-tool,
+.telecom-about-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1fr;
+    gap: 0.75rem;
+}
+
+.telecom-price-tool > div,
+.telecom-about-grid > div {
+    min-height: 8.5rem;
+    padding: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    background: #ffffff;
+    box-shadow: 0 12px 26px rgba(17, 24, 39, 0.08);
+}
+
+.telecom-price-tool span {
+    display: grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    margin-bottom: 0.7rem;
+    border-radius: 50%;
+    background-color: #d71920;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 950;
+}
+
+.telecom-price-tool strong,
+.telecom-about-grid strong {
+    display: block;
+    color: #111827;
+    font-size: 0.9rem;
+    font-weight: 950;
+}
+
+.telecom-price-tool small,
+.telecom-about-grid span {
+    display: block;
+    margin-top: 0.35rem;
+    color: #6b7280;
+    font-size: 0.62rem;
+}
+
+.telecom-price-tool b {
+    display: block;
+    margin-top: 0.65rem;
+    color: #d71920;
+    font-size: 1.75rem;
+    font-weight: 950;
     line-height: 1;
 }
 
-.pokemon-simple-preview-hero p {
-    max-width: 28rem;
-    margin: 1rem 0 1.3rem;
-    color: #6c757d;
-    font-size: 0.8rem;
+.telecom-about-grid {
+    grid-template-columns: repeat(3, 1fr);
 }
 
-.pokemon-simple-preview-hero > div {
-    display: flex;
-    gap: 0.5rem;
+.telecom-about-grid > div {
+    min-height: 7.2rem;
+    background: #f9fafb;
 }
-
-.pokemon-simple-preview-hero b {
-    padding: 0.55rem 0.8rem;
-    border: 1px solid #0d6efd;
-    border-radius: 0.35rem;
-    background-color: #0d6efd;
-    color: $white;
-    font-size: 0.65rem;
-}
-
-.pokemon-simple-preview-hero b:last-child {
-    background-color: transparent;
-    color: #0d6efd;
-}
-
-
 
 // Projectinformatie
 .project-details-column {
@@ -308,183 +619,6 @@
     color: $gray !important;
     cursor: not-allowed;
 }
-
-
-
-
-// Rijschool-preview
-.driving-preview-column {
-    background:
-        radial-gradient(circle at top left, rgba(255, 243, 219, 0.45), transparent 36%),
-        linear-gradient(145deg, #c96d4f, #8b5039 55%, #4f5d63);
-}
-
-.driving-preview {
-    background: linear-gradient(180deg, #fcfaf7 0%, #f3eee7 100%);
-    transform: rotate(1deg);
-}
-
-.driving-preview-content {
-    min-height: 28rem;
-    padding: 1.4rem;
-    color: #253038;
-}
-
-.driving-preview-nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0.8rem 0.9rem;
-    border: 1px solid rgba(37, 48, 56, 0.08);
-    border-radius: 0.85rem;
-    background: rgba(255, 255, 255, 0.84);
-    font-size: 0.58rem;
-    box-shadow: 0 14px 32px rgba(74, 48, 35, 0.08);
-}
-
-.driving-preview-nav strong {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.7rem;
-    letter-spacing: 0.02em;
-}
-
-.driving-preview-nav strong span {
-    display: grid;
-    width: 1.5rem;
-    height: 1.5rem;
-    place-items: center;
-    border-radius: 0.4rem;
-    background: #243138;
-    color: #f0c98a;
-}
-
-.driving-preview-nav > div {
-    color: #7c746b;
-}
-
-.driving-preview-hero {
-    position: relative;
-    display: flex;
-    min-height: 13rem;
-    flex-direction: column;
-    justify-content: center;
-    margin-top: 1rem;
-    padding: 1.8rem 1.8rem 2rem;
-    overflow: hidden;
-    border-radius: 1.1rem;
-    background: linear-gradient(150deg, #243138 0%, #36454d 100%);
-    box-shadow: 0 24px 48px rgba(45, 36, 30, 0.18);
-}
-
-.driving-preview-hero::after {
-    position: absolute;
-    right: -1.5rem;
-    bottom: -1.5rem;
-    width: 8rem;
-    height: 8rem;
-    border: 1px solid rgba(240, 201, 138, 0.22);
-    border-radius: 1.4rem;
-    content: '';
-    transform: rotate(18deg);
-}
-
-.driving-preview-hero p {
-    margin: 0 0 0.5rem;
-    color: #f0c98a !important;
-    font-size: 0.52rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-}
-
-.driving-preview-hero strong {
-    max-width: 18rem;
-    color: #ffffff;
-    font-size: clamp(1.5rem, 3vw, 2.5rem);
-    letter-spacing: -0.04em;
-    line-height: 0.95;
-}
-
-.driving-preview-hero > span {
-    max-width: 18rem;
-    margin-top: 0.75rem;
-    color: #c8d0d4;
-    font-size: 0.67rem;
-    line-height: 1.6;
-}
-
-.driving-preview-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.75rem;
-    margin-top: 0.85rem;
-}
-
-.driving-preview-stats > div {
-    display: flex;
-    flex-direction: column;
-    padding: 0.95rem 1rem;
-    border: 1px solid rgba(37, 48, 56, 0.08);
-    border-radius: 0.85rem;
-    background: rgba(255, 255, 255, 0.75);
-}
-
-.driving-preview-stats b {
-    color: #243138;
-    font-size: 1rem;
-    letter-spacing: -0.04em;
-}
-
-.driving-preview-stats span {
-    margin-top: 0.2rem;
-    color: #7d766d;
-    font-size: 0.58rem;
-}
-
-.driving-preview-cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0.75rem;
-    margin-top: 0.85rem;
-}
-
-.driving-preview-cards > div {
-    display: flex;
-    flex-direction: column;
-    padding: 1rem 1rem 1.1rem;
-    border: 1px solid rgba(37, 48, 56, 0.08);
-    border-radius: 0.85rem;
-    background: rgba(255, 255, 255, 0.82);
-}
-
-.driving-preview-cards b {
-    font-size: 0.74rem;
-}
-
-.driving-preview-cards span {
-    margin-top: 0.25rem;
-    color: #7d766d;
-    font-size: 0.59rem;
-}
-
-.driving-preview-strip {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    margin-top: 0.75rem;
-    padding: 0.85rem 1rem;
-    border-radius: 0.8rem;
-    background: rgba(36, 49, 56, 0.08);
-    color: #5d5851;
-    font-size: 0.56rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-}
-
-
-
 // Responsive
 @media (max-width: 991.5px) {
     .projects-section {
@@ -498,6 +632,11 @@
     .project-preview {
         min-height: 27rem;
     }
+
+    .project-preview-frames {
+        height: calc(27rem - 3rem);
+    }
+
 }
 
 @media (max-width: 767.5px) {
@@ -527,22 +666,90 @@
         border-radius: 0.9rem;
     }
 
-    .pokemon-simple-preview-nav {
-        align-items: flex-start;
-        flex-direction: column;
+    .project-preview-frames {
+        height: calc(22rem - 3rem);
     }
 
-    .pokemon-simple-preview-nav > div {
-        flex-wrap: wrap;
+    .telecom-preview {
+        min-height: 19rem;
+        padding: 0.9rem;
     }
 
-    .pokemon-simple-preview-hero {
-        min-height: 18rem;
-        padding: 1.5rem;
+    .telecom-preview-nav {
+        min-height: 3.2rem;
     }
 
-    .pokemon-simple-preview-hero > strong {
-        font-size: 2.3rem;
+    .telecom-preview-links,
+    .telecom-preview-nav > b {
+        display: none;
+    }
+
+    .telecom-preview-brand strong {
+        font-size: 0.68rem;
+    }
+
+    .telecom-preview-hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        padding-top: 1rem;
+    }
+
+    .telecom-preview-hero figure {
+        display: none;
+    }
+
+    .telecom-preview-hero strong,
+    .telecom-page-hero strong {
+        font-size: 1.55rem;
+    }
+
+    .telecom-preview-hero p,
+    .telecom-page-hero p {
+        font-size: 0.64rem;
+    }
+
+    .telecom-trust-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .telecom-page-hero {
+        padding: 0.95rem;
+    }
+
+    .telecom-service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+    }
+
+    .telecom-service-grid > div {
+        min-height: 5rem;
+        padding: 0.7rem;
+    }
+
+    .telecom-service-grid i {
+        width: 1.85rem;
+        height: 1.85rem;
+        margin-bottom: 0.42rem;
+    }
+
+    .telecom-price-tool,
+    .telecom-about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .telecom-price-tool > div,
+    .telecom-about-grid > div {
+        min-height: 4.9rem;
+        padding: 0.75rem;
+    }
+
+    .telecom-price-tool b {
+        font-size: 1.35rem;
+    }
+
+    .preview-slider-arrow {
+        width: 2.4rem;
+        height: 2.4rem;
     }
 
     .project-details {
@@ -553,13 +760,4 @@
         display: none;
     }
 
-    .driving-preview-stats,
-    .driving-preview-cards,
-    .driving-preview-strip {
-        grid-template-columns: 1fr;
-    }
-
-    .driving-preview-strip {
-        gap: 0.35rem;
-    }
 }

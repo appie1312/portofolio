@@ -3,31 +3,15 @@ export const siteUrl = "https://abdulkadirabdalla.nl";
 export const pageSeo = {
     "/": {
         title: "Portfolio Abdulkadir",
-        description: "Portfolio van Abdulkadir Abdalla, software development student uit Breukelen. Bekijk mijn projecten en ervaring met React, JavaScript, Node.js en webdevelopment.",
+        description: "Portfolio van Abdulkadir Abdalla, developer en designer uit Breukelen. Ik werk met WordPress, Claude Design en webdevelopment.",
     },
     "/over-mij": {
         title: "Over mij | Portfolio Abdulkadir",
-        description: "Lees meer over Abdulkadir Abdalla, zijn opleiding, vaardigheden en ontwikkeling als software developer.",
+        description: "Lees meer over Abdulkadir Abdalla, developer en designer, zijn vaardigheden en manier van werken.",
     },
     "/projecten": {
         title: "Projecten | Portfolio Abdulkadir",
-        description: "Bekijk de softwareprojecten van Abdulkadir Abdalla, gebouwd met onder andere React, JavaScript en API's.",
-    },
-    "/projecten/pokemon": {
-        title: "Pokémon Team Builder | Portfolio Abdulkadir",
-        description: "Een interactief React-project waarin je Pokémon bekijkt en een eigen team samenstelt met data uit de PokéAPI.",
-    },
-    "/projecten/list": {
-        title: "Pokémonlijst | Portfolio Abdulkadir",
-        description: "Bekijk een overzicht van Pokémon in deze React- en PokéAPI-demo van Abdulkadir Abdalla.",
-    },
-    "/projecten/teams": {
-        title: "Pokémon Teams | Portfolio Abdulkadir",
-        description: "Maak en beheer Pokémon-teams in deze interactieve React-demo van Abdulkadir Abdalla.",
-    },
-    "/projecten/rijschool": {
-        title: "Autorijschool Rijvaardig | Portfolio Abdulkadir",
-        description: "Een React-demo voor het beheren van rijschoolinstructeurs, lesvoertuigen en voertuigtoewijzingen.",
+        description: "Bekijk projecten van Abdulkadir Abdalla, waaronder de website voor Maarssen Telecom met React, SCSS, Bootstrap, Supabase, Vercel en TransIP.",
     },
     "/privacy": {
         title: "Privacyverklaring | Portfolio Abdulkadir",
@@ -42,19 +26,9 @@ export function normalizePathname(pathname) {
 
 export function getSeo(pathname) {
     const normalizedPath = normalizePathname(pathname);
-    const isPokemonDetail = normalizedPath.startsWith("/projecten/list/");
 
     if (pageSeo[normalizedPath]) {
         return { ...pageSeo[normalizedPath], canonicalPath: normalizedPath, index: true };
-    }
-
-    if (isPokemonDetail) {
-        return {
-            title: "Pokémon detail | Portfolio Abdulkadir",
-            description: "Bekijk Pokémon-details in deze React- en PokéAPI-demo van Abdulkadir Abdalla.",
-            canonicalPath: "/projecten/list",
-            index: false,
-        };
     }
 
     return {

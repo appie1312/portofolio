@@ -24,7 +24,7 @@ function HeroVisual({ mobile = false }) {
             </div>
             <div className="availability-badge">
                 <span aria-hidden="true"></span>
-                Developer in opleiding
+                Developer & designer
             </div>
         </div>
     );
@@ -36,19 +36,17 @@ export default function Home() {
             <section className="container hero-section">
                 <div className="row align-items-center hero-row g-5">
                     <div className="col-lg-7 hero-content">
-                        <p className="hero-label mb-3 hero-animate hero-delay-1">Software development student</p>
-                        <div className="hero-visual-inline">
-                            <HeroVisual mobile />
-                        </div>
+                        <p className="hero-label mb-3 hero-animate hero-delay-1">Developer & designer</p>
                         <h1 className="hero-name mb-3 hero-animate hero-delay-2">
                             Abdulkadir<br />Abdalla<span>.</span>
                         </h1>
                         <h2 className="hero-title mb-4 hero-animate hero-delay-3">
-                            Ik ben leergierig en wil mezelf verder ontwikkelen als developer.
+                            Ik ontwerp en bouw websites die helder werken en er verzorgd uitzien.
                         </h2>
                         <p className="hero-intro mb-4">
-                         Ik ben Abdulkadir, een full stack developer uit Breukelen, en studeer Software Development aan MBO Utrecht. 
-                         Ik richt me het liefst op de frontend: van een ontwerp in Figma tot een volledige website met React, PHP en MySQL.
+                         Ik ben Abdulkadir, developer en designer uit Breukelen. Bij Social Elephant werk ik aan
+                         WordPress-websites en gebruik ik Claude Design om ideeën sneller om te zetten naar goede
+                         ontwerpen.
                         </p>
 
                         <div className="d-flex flex-wrap gap-3 mb-5 hero-actions">
@@ -62,8 +60,8 @@ export default function Home() {
                         </div>
 
                         <ul className="hero-facts d-flex flex-wrap gap-3 gap-md-4 p-0 mb-0" aria-label="Korte informatie">
-                            <li><strong>Focus</strong><span>Full stack, voorkeur frontend</span></li>
-                            <li><strong>Opleiding</strong><span>MBO niveau 4</span></li>
+                            <li><strong>Focus</strong><span>Development & design</span></li>
+                            <li><strong>Werk</strong><span>Social Elephant</span></li>
                             <li><strong>Talen</strong><span>Nederlands, Engels & Somalisch</span></li>
                         </ul>
                     </div>

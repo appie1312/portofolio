@@ -23,6 +23,10 @@
   ],
   "rewrites": [
     {
+      "source": "/gmos",
+      "destination": "/index.html"
+    },
+    {
       "source": "/over-mij",
       "destination": "/over-mij/index.html"
     },

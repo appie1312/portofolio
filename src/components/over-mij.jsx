@@ -10,7 +10,7 @@ const frontendSkills = [
     },
     {
         name: "JavaScript",
-        level: "Veel gebruikt",
+        level: "Medium",
         progress: 60,
         description: "Ik gebruik JavaScript om websites interactief te maken en om gegevens uit een API op te halen. Hier wil ik nog beter in worden.",
     },
@@ -18,7 +18,7 @@ const frontendSkills = [
         name: "React",
         level: "Veel gebruikt",
         progress: 85,
-        description: "Met React maak ik onderdelen die ik opnieuw kan gebruiken. Ik heb React gebruikt voor mijn portfolio en mijn Pokémon-project.",
+        description: "Met React maak ik onderdelen die ik opnieuw kan gebruiken. Ik heb React gebruikt voor mijn portfolio en wil er meer projecten mee bouwen.",
     },
     {
         name: "Bootstrap",
@@ -40,7 +40,7 @@ const frontendSkills = [
     },
     {
         name: "Vue & Tailwind",
-        level: "Aan het leren",
+        level: "Medium",
         progress: 40,
         description: "Ik ken de basis van Vue en Tailwind. Ik ben hier nog mee aan het oefenen en wil er later meer projecten mee maken.",
     },
@@ -49,57 +49,100 @@ const frontendSkills = [
 const backendSkills = [
     {
         name: "MySQL",
-        level: "Basiservaring",
+        level: "Medium",
         progress: 75,
         description: "Met MySQL kan ik gegevens opslaan, opvragen, aanpassen en verwijderen. Ik heb dit gebruikt bij verschillende schoolopdrachten.",
     },
     {
         name: "PHP",
-        level: "Basiservaring",
+        level: "Medium",
         progress: 65,
         description: "Ik heb PHP gebruikt voor schoolopdrachten. Ik ken de basis en wil nog meer leren over PHP en databases.",
     },
     {
-        name: "Git & GitHub",
+        name: "Git",
         level: "Veel gebruikt",
         progress: 70,
-        description: "Met Git en GitHub houd ik mijn code en veranderingen bij. Zo kan ik veilig werken en oudere versies terugvinden.",
+        description: "Met Git houd ik mijn code en veranderingen bij. Zo kan ik veilig werken en oudere versies terugvinden.",
     },
 ];
 
+const toolSkills = [
+    {
+        name: "Claude Design",
+        level: "Aan het leren",
+        progress: 65,
+        description: "Ik gebruik Claude Design om sneller ideeën voor layouts en visuele richtingen uit te werken.",
+    },
+    {
+        name: "Claude Co-work",
+        level: "Aan het leren",
+        progress: 65,
+        description: "Met Claude Co-work werk ik samen aan teksten, ideeën en verbeteringen voor mijn projecten.",
+    },
+    {
+        name: "Codex",
+        level: "Veel gebruikt",
+        progress: 75,
+        description: "Codex helpt mij om code sneller te begrijpen, aan te passen en fouten op te lossen.",
+    },
+    {
+        name: "WordPress",
+        level: "Medium",
+        progress: 65,
+        description: "Met WordPress kan ik websites beheren en aanpassen met thema's, plugins en content.",
+    },
+    {
+        name: "VS Code",
+        level: "Veel gebruikt",
+        progress: 85,
+        description: "VS Code gebruik ik als mijn vaste editor voor het schrijven, testen en organiseren van code.",
+    },
+    {
+        name: "Figma",
+        level: "Zelfstandig",
+        progress: 80,
+        description: "In Figma maak en bekijk ik ontwerpen voordat ik ze omzet naar werkende pagina's.",
+    },
+];
+
+const skillCategories = {
+    frontend: frontendSkills,
+    backend: backendSkills,
+    tools: toolSkills,
+};
+
 export default function OverMij() {
     const [activeCategory, setActiveCategory] = useState("frontend");
-    const skills = activeCategory === "frontend" ? frontendSkills : backendSkills;
+    const skills = skillCategories[activeCategory];
 
     return (
 <main>
     <section className="container about-section py-5">
         <div className="row g-5">
-            <div className="col-lg-5">
-                <p className="section-label hero-animate hero-delay-1">Over mij</p>
-                <h1 className="display-5 fw-bold mb-4 hero-animate hero-delay-2">Ik ben leergierig en vind het leuk om websites en applicaties te bouwen.</h1>
-                <p className="hero-animate hero-delay-3">
-                    Mijn naam is Abdulkadir Abdalla en ik woon in Breukelen. Ik volg de opleiding Software
-                    Development niveau 4 aan het MBO Utrecht. Tijdens mijn opleiding heb ik veel geleerd over frontend en backend
-                    development. Ik leer graag de volledige stack, maar mijn voorkeur ligt bij frontend development.
+            <div className="col-lg-5 hero-animate hero-delay-1">
+                <p className="section-label">Over mij</p>
+                <h1 className="display-5 fw-bold mb-4">Ik ontwerp en bouw websites die duidelijk, netjes en gebruiksvriendelijk zijn.</h1>
+                <p>
+                    Mijn naam is Abdulkadir Abdalla en ik woon in Breukelen. Ik werk als developer en designer bij
+                    Social Elephant. In mijn werk combineer ik techniek met ontwerp, zodat een website niet alleen
+                    werkt, maar ook logisch aanvoelt.
                 </p>
-                <p className="hero-animate hero-delay-3">
-                    Ik vind het vooral leuk om websites te bouwen die er netjes uitzien en goed werken. Ik heb ervaring met HTML,
-                    CSS, JavaScript, PHP, databases en WordPress. Ook wil ik mezelf graag verder ontwikkelen in tools en systemen
-                    zoals Shopify, API-koppelingen en moderne frameworks.
+                <p>
+                    Bij Social Elephant werk ik veel met WordPress en Claude Design. Daarnaast gebruik ik HTML, CSS,
+                    JavaScript, PHP, databases en frontend tools om websites stap voor stap beter te maken.
                 </p>
-                <p className="hero-animate hero-delay-3">
-                    Ik ben iemand die graag nieuwe dingen leert en problemen eerst zelf probeert op te lossen. Als ik ergens niet
-                    uitkom, vraag ik op tijd om hulp en sta ik open voor feedback. Ik neem mijn werk serieus en wil tijdens mijn
-                    stage zoveel mogelijk leren in de praktijk.
+                <p>
+                    Ik werk graag rustig en precies. Ik probeer problemen eerst zelf goed te begrijpen, vraag hulp
+                    wanneer dat nodig is en sta open voor feedback. Zo blijf ik beter worden in mijn werk.
                 </p>
-                <p className="mb-0 hero-animate hero-delay-3">
-                    Ik spreek Nederlands, Engels en Somalisch. Later wil ik graag als software developer werken en steeds betere
-                    en grotere projecten maken.
+                <p className="mb-0">
+                    Ik spreek Nederlands, Engels en Somalisch. Mijn doel is om steeds betere websites te maken en
+                    verder te groeien als developer en designer.
                 </p>
             </div>
 
-            <div className="col-lg-7 hero-animate hero-delay-3">
+            <div className="col-lg-7 hero-animate hero-delay-2">
                 <div className="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
                     <div>
                         <p className="section-label">Mijn gereedschap</p>
@@ -126,6 +169,14 @@ export default function OverMij() {
                             aria-pressed={activeCategory === "backend"}
                         >
                             Backend
+                        </button>
+                        <button
+                            type="button"
+                            className={activeCategory === "tools" ? "active" : ""}
+                            onClick={() => setActiveCategory("tools")}
+                            aria-pressed={activeCategory === "tools"}
+                        >
+                            Tools
                         </button>
                     </div>
                 </div>

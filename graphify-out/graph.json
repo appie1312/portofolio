@@ -4,316 +4,6 @@
   "graph": {},
   "nodes": [
     {
-      "label": "package.json",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "package",
-      "community": 4,
-      "norm_label": "package.json"
-    },
-    {
-      "label": "name",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L2",
-      "_origin": "ast",
-      "id": "package_name",
-      "community": 4,
-      "norm_label": "name"
-    },
-    {
-      "label": "private",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "package_private",
-      "community": 4,
-      "norm_label": "private"
-    },
-    {
-      "label": "version",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "package_version",
-      "community": 4,
-      "norm_label": "version"
-    },
-    {
-      "label": "type",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "package_type",
-      "community": 4,
-      "norm_label": "type"
-    },
-    {
-      "label": "scripts",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L6",
-      "_origin": "ast",
-      "id": "package_scripts",
-      "community": 4,
-      "norm_label": "scripts"
-    },
-    {
-      "label": "dev",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "package_scripts_dev",
-      "community": 4,
-      "norm_label": "dev"
-    },
-    {
-      "label": "build",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "package_scripts_build",
-      "community": 4,
-      "norm_label": "build"
-    },
-    {
-      "label": "lint",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "package_scripts_lint",
-      "community": 4,
-      "norm_label": "lint"
-    },
-    {
-      "label": "preview",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L10",
-      "_origin": "ast",
-      "id": "package_scripts_preview",
-      "community": 4,
-      "norm_label": "preview"
-    },
-    {
-      "label": "test",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "package_scripts_test",
-      "community": 4,
-      "norm_label": "test"
-    },
-    {
-      "label": "dependencies",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L13",
-      "_origin": "ast",
-      "id": "package_dependencies",
-      "community": 5,
-      "norm_label": "dependencies"
-    },
-    {
-      "label": "@vercel/analytics",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "package_dependencies_vercel_analytics",
-      "community": 5,
-      "norm_label": "@vercel/analytics"
-    },
-    {
-      "label": "@vercel/speed-insights",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "package_dependencies_vercel_speed_insights",
-      "community": 5,
-      "norm_label": "@vercel/speed-insights"
-    },
-    {
-      "label": "bootstrap",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "package_dependencies_bootstrap",
-      "community": 5,
-      "norm_label": "bootstrap"
-    },
-    {
-      "label": "bootstrap-icons",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L17",
-      "_origin": "ast",
-      "id": "package_dependencies_bootstrap_icons",
-      "community": 5,
-      "norm_label": "bootstrap-icons"
-    },
-    {
-      "label": "react",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L18",
-      "_origin": "ast",
-      "id": "package_dependencies_react",
-      "community": 5,
-      "norm_label": "react"
-    },
-    {
-      "label": "react-dom",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "package_dependencies_react_dom",
-      "community": 5,
-      "norm_label": "react-dom"
-    },
-    {
-      "label": "react-router-dom",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L20",
-      "_origin": "ast",
-      "id": "package_dependencies_react_router_dom",
-      "community": 5,
-      "norm_label": "react-router-dom"
-    },
-    {
-      "label": "devDependencies",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L22",
-      "_origin": "ast",
-      "id": "package_devdependencies",
-      "community": 4,
-      "norm_label": "devdependencies"
-    },
-    {
-      "label": "@eslint/js",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L23",
-      "_origin": "ast",
-      "id": "package_devdependencies_eslint_js",
-      "community": 4,
-      "norm_label": "@eslint/js"
-    },
-    {
-      "label": "@types/react",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L24",
-      "_origin": "ast",
-      "id": "package_devdependencies_types_react",
-      "community": 4,
-      "norm_label": "@types/react"
-    },
-    {
-      "label": "@types/react-dom",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "package_devdependencies_types_react_dom",
-      "community": 4,
-      "norm_label": "@types/react-dom"
-    },
-    {
-      "label": "@vitejs/plugin-react",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L26",
-      "_origin": "ast",
-      "id": "package_devdependencies_vitejs_plugin_react",
-      "community": 4,
-      "norm_label": "@vitejs/plugin-react"
-    },
-    {
-      "label": "eslint",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L27",
-      "_origin": "ast",
-      "id": "package_devdependencies_eslint",
-      "community": 4,
-      "norm_label": "eslint"
-    },
-    {
-      "label": "eslint-plugin-react-hooks",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L28",
-      "_origin": "ast",
-      "id": "package_devdependencies_eslint_plugin_react_hooks",
-      "community": 4,
-      "norm_label": "eslint-plugin-react-hooks"
-    },
-    {
-      "label": "eslint-plugin-react-refresh",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L29",
-      "_origin": "ast",
-      "id": "package_devdependencies_eslint_plugin_react_refresh",
-      "community": 4,
-      "norm_label": "eslint-plugin-react-refresh"
-    },
-    {
-      "label": "globals",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L30",
-      "_origin": "ast",
-      "id": "package_devdependencies_globals",
-      "community": 4,
-      "norm_label": "globals"
-    },
-    {
-      "label": "pyright",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L31",
-      "_origin": "ast",
-      "id": "package_devdependencies_pyright",
-      "community": 4,
-      "norm_label": "pyright"
-    },
-    {
-      "label": "sass-embedded",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L32",
-      "_origin": "ast",
-      "id": "package_devdependencies_sass_embedded",
-      "community": 4,
-      "norm_label": "sass-embedded"
-    },
-    {
-      "label": "vite",
-      "file_type": "code",
-      "source_file": "package.json",
-      "source_location": "L33",
-      "_origin": "ast",
-      "id": "package_devdependencies_vite",
-      "community": 4,
-      "norm_label": "vite"
-    },
-    {
       "label": "App.jsx",
       "file_type": "code",
       "source_file": "src/App.jsx",
@@ -327,7 +17,7 @@
       "label": "OverMij",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L11",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "src_app_overmij",
       "community": 0,
@@ -337,87 +27,47 @@
       "label": "Projecten",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L12",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "src_app_projecten",
       "community": 0,
       "norm_label": "projecten"
     },
     {
-      "label": "Pokemon",
-      "file_type": "code",
-      "source_file": "src/App.jsx",
-      "source_location": "L13",
-      "_origin": "ast",
-      "id": "src_app_pokemon",
-      "community": 0,
-      "norm_label": "pokemon"
-    },
-    {
-      "label": "List",
-      "file_type": "code",
-      "source_file": "src/App.jsx",
-      "source_location": "L14",
-      "_origin": "ast",
-      "id": "src_app_list",
-      "community": 0,
-      "norm_label": "list"
-    },
-    {
-      "label": "Teams",
-      "file_type": "code",
-      "source_file": "src/App.jsx",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "src_app_teams",
-      "community": 0,
-      "norm_label": "teams"
-    },
-    {
-      "label": "PokemonDetail",
-      "file_type": "code",
-      "source_file": "src/App.jsx",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "src_app_pokemondetail",
-      "community": 0,
-      "norm_label": "pokemondetail"
-    },
-    {
       "label": "NotFound",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L17",
+      "source_location": "L15",
       "_origin": "ast",
       "id": "src_app_notfound",
       "community": 0,
       "norm_label": "notfound"
     },
     {
-      "label": "Rijschool",
-      "file_type": "code",
-      "source_file": "src/App.jsx",
-      "source_location": "L18",
-      "_origin": "ast",
-      "id": "src_app_rijschool",
-      "community": 0,
-      "norm_label": "rijschool"
-    },
-    {
       "label": "Privacy",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L19",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "src_app_privacy",
       "community": 0,
       "norm_label": "privacy"
     },
     {
+      "label": "routes",
+      "file_type": "code",
+      "source_file": "src/App.jsx",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "src_app_routes",
+      "community": 0,
+      "norm_label": "routes"
+    },
+    {
       "label": "updateMeta()",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L21",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "src_app_updatemeta",
       "community": 0,
@@ -427,11 +77,411 @@
       "label": "App()",
       "file_type": "code",
       "source_file": "src/App.jsx",
-      "source_location": "L35",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "src_app_app",
       "community": 6,
       "norm_label": "app()"
+    },
+    {
+      "label": "IntroAnimation.jsx",
+      "file_type": "code",
+      "source_file": "src/components/IntroAnimation.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_introanimation",
+      "community": 0,
+      "norm_label": "introanimation.jsx"
+    },
+    {
+      "label": "IntroName()",
+      "file_type": "code",
+      "source_file": "src/components/IntroAnimation.jsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "components_introanimation_introname",
+      "community": 0,
+      "norm_label": "introname()"
+    },
+    {
+      "label": "IntroAnimation()",
+      "file_type": "code",
+      "source_file": "src/components/IntroAnimation.jsx",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "components_introanimation_introanimation",
+      "community": 0,
+      "norm_label": "introanimation()"
+    },
+    {
+      "label": "LoadingCircle.jsx",
+      "file_type": "code",
+      "source_file": "src/components/LoadingCircle.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_loadingcircle",
+      "community": 0,
+      "norm_label": "loadingcircle.jsx"
+    },
+    {
+      "label": "LoadingCircle()",
+      "file_type": "code",
+      "source_file": "src/components/LoadingCircle.jsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "components_loadingcircle_loadingcircle",
+      "community": 0,
+      "norm_label": "loadingcircle()"
+    },
+    {
+      "label": "footer.jsx",
+      "file_type": "code",
+      "source_file": "src/components/footer.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_footer",
+      "community": 0,
+      "norm_label": "footer.jsx"
+    },
+    {
+      "label": "quickLinks",
+      "file_type": "code",
+      "source_file": "src/components/footer.jsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "components_footer_quicklinks",
+      "community": 0,
+      "norm_label": "quicklinks"
+    },
+    {
+      "label": "socialLinks",
+      "file_type": "code",
+      "source_file": "src/components/footer.jsx",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "components_footer_sociallinks",
+      "community": 0,
+      "norm_label": "sociallinks"
+    },
+    {
+      "label": "Footer()",
+      "file_type": "code",
+      "source_file": "src/components/footer.jsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "components_footer_footer",
+      "community": 0,
+      "norm_label": "footer()"
+    },
+    {
+      "label": "home.jsx",
+      "file_type": "code",
+      "source_file": "src/components/home.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_home",
+      "community": 0,
+      "norm_label": "home.jsx"
+    },
+    {
+      "label": "HeroVisual()",
+      "file_type": "code",
+      "source_file": "src/components/home.jsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "components_home_herovisual",
+      "community": 0,
+      "norm_label": "herovisual()"
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "src/components/home.jsx",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "components_home_home",
+      "community": 0,
+      "norm_label": "home()"
+    },
+    {
+      "label": "navbar.jsx",
+      "file_type": "code",
+      "source_file": "src/components/navbar.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_navbar",
+      "community": 0,
+      "norm_label": "navbar.jsx"
+    },
+    {
+      "label": "navigationItems",
+      "file_type": "code",
+      "source_file": "src/components/navbar.jsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "components_navbar_navigationitems",
+      "community": 0,
+      "norm_label": "navigationitems"
+    },
+    {
+      "label": "contactItems",
+      "file_type": "code",
+      "source_file": "src/components/navbar.jsx",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "components_navbar_contactitems",
+      "community": 0,
+      "norm_label": "contactitems"
+    },
+    {
+      "label": "Navbar()",
+      "file_type": "code",
+      "source_file": "src/components/navbar.jsx",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "components_navbar_navbar",
+      "community": 0,
+      "norm_label": "navbar()"
+    },
+    {
+      "label": "over-mij.jsx",
+      "file_type": "code",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_over_mij",
+      "community": 10,
+      "norm_label": "over-mij.jsx"
+    },
+    {
+      "label": "frontendSkills",
+      "file_type": "code",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "components_over_mij_frontendskills",
+      "community": 10,
+      "norm_label": "frontendskills"
+    },
+    {
+      "label": "backendSkills",
+      "file_type": "code",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "components_over_mij_backendskills",
+      "community": 10,
+      "norm_label": "backendskills"
+    },
+    {
+      "label": "toolSkills",
+      "file_type": "code",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L70",
+      "_origin": "ast",
+      "id": "components_over_mij_toolskills",
+      "community": 10,
+      "norm_label": "toolskills"
+    },
+    {
+      "label": "skillCategories",
+      "file_type": "code",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L109",
+      "_origin": "ast",
+      "id": "components_over_mij_skillcategories",
+      "community": 10,
+      "norm_label": "skillcategories"
+    },
+    {
+      "label": "OverMij()",
+      "file_type": "code",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L115",
+      "_origin": "ast",
+      "id": "components_over_mij_overmij",
+      "community": 10,
+      "norm_label": "overmij()"
+    },
+    {
+      "label": "privacy.jsx",
+      "file_type": "code",
+      "source_file": "src/components/privacy.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_privacy",
+      "community": 12,
+      "norm_label": "privacy.jsx"
+    },
+    {
+      "label": "Privacy()",
+      "file_type": "code",
+      "source_file": "src/components/privacy.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_privacy_privacy",
+      "community": 12,
+      "norm_label": "privacy()"
+    },
+    {
+      "label": "projecten.jsx",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "components_projecten",
+      "community": 11,
+      "norm_label": "projecten.jsx"
+    },
+    {
+      "label": "telecomPreviewSlides",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "components_projecten_telecompreviewslides",
+      "community": 11,
+      "norm_label": "telecompreviewslides"
+    },
+    {
+      "label": "nextSlide()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "components_projecten_nextslide",
+      "community": 11,
+      "norm_label": "nextslide()"
+    },
+    {
+      "label": "previousSlide()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "components_projecten_previousslide",
+      "community": 11,
+      "norm_label": "previousslide()"
+    },
+    {
+      "label": "ProjectPreviewSlide()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "components_projecten_projectpreviewslide",
+      "community": 11,
+      "norm_label": "projectpreviewslide()"
+    },
+    {
+      "label": "ProjectPreviewSlider()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L142",
+      "_origin": "ast",
+      "id": "components_projecten_projectpreviewslider",
+      "community": 11,
+      "norm_label": "projectpreviewslider()"
+    },
+    {
+      "label": "ProjectFeatures()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L195",
+      "_origin": "ast",
+      "id": "components_projecten_projectfeatures",
+      "community": 11,
+      "norm_label": "projectfeatures()"
+    },
+    {
+      "label": "ProjectTags()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L205",
+      "_origin": "ast",
+      "id": "components_projecten_projecttags",
+      "community": 11,
+      "norm_label": "projecttags()"
+    },
+    {
+      "label": "Projecten()",
+      "file_type": "code",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L213",
+      "_origin": "ast",
+      "id": "components_projecten_projecten",
+      "community": 11,
+      "norm_label": "projecten()"
+    },
+    {
+      "label": "prerender-content.js",
+      "file_type": "code",
+      "source_file": "src/data/prerender-content.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "data_prerender_content",
+      "community": 6,
+      "norm_label": "prerender-content.js"
+    },
+    {
+      "label": "prerenderContent",
+      "file_type": "code",
+      "source_file": "src/data/prerender-content.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "data_prerender_content_prerendercontent",
+      "community": 6,
+      "norm_label": "prerendercontent"
+    },
+    {
+      "label": "seo.js",
+      "file_type": "code",
+      "source_file": "src/data/seo.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "data_seo",
+      "community": 6,
+      "norm_label": "seo.js"
+    },
+    {
+      "label": "pageSeo",
+      "file_type": "code",
+      "source_file": "src/data/seo.js",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "data_seo_pageseo",
+      "community": 6,
+      "norm_label": "pageseo"
+    },
+    {
+      "label": "normalizePathname()",
+      "file_type": "code",
+      "source_file": "src/data/seo.js",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "data_seo_normalizepathname",
+      "community": 6,
+      "norm_label": "normalizepathname()"
+    },
+    {
+      "label": "getSeo()",
+      "file_type": "code",
+      "source_file": "src/data/seo.js",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "data_seo_getseo",
+      "community": 6,
+      "norm_label": "getseo()"
+    },
+    {
+      "label": "getCanonicalUrl()",
+      "file_type": "code",
+      "source_file": "src/data/seo.js",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "data_seo_getcanonicalurl",
+      "community": 6,
+      "norm_label": "getcanonicalurl()"
     },
     {
       "label": "app.test.js",
@@ -444,14 +494,334 @@
       "norm_label": "app.test.js"
     },
     {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "package.json",
+      "id": "package"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "name",
+      "id": "package_name"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "private",
+      "id": "package_private"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "version",
+      "id": "package_version"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "type",
+      "id": "package_type"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "scripts",
+      "id": "package_scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "dev",
+      "id": "package_scripts_dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "build",
+      "id": "package_scripts_build"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "lint",
+      "id": "package_scripts_lint"
+    },
+    {
+      "label": "preview",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "preview",
+      "id": "package_scripts_preview"
+    },
+    {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "_origin": "ast",
+      "community": 3,
+      "norm_label": "test",
+      "id": "package_scripts_test"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "dependencies",
+      "id": "package_dependencies"
+    },
+    {
+      "label": "@vercel/analytics",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "@vercel/analytics",
+      "id": "package_dependencies_vercel_analytics"
+    },
+    {
+      "label": "@vercel/speed-insights",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "@vercel/speed-insights",
+      "id": "package_dependencies_vercel_speed_insights"
+    },
+    {
+      "label": "bootstrap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "bootstrap",
+      "id": "package_dependencies_bootstrap"
+    },
+    {
+      "label": "bootstrap-icons",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "bootstrap-icons",
+      "id": "package_dependencies_bootstrap_icons"
+    },
+    {
+      "label": "gsap",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "gsap",
+      "id": "package_dependencies_gsap"
+    },
+    {
+      "label": "react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "react",
+      "id": "package_dependencies_react"
+    },
+    {
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "react-dom",
+      "id": "package_dependencies_react_dom"
+    },
+    {
+      "label": "react-router-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "_origin": "ast",
+      "community": 5,
+      "norm_label": "react-router-dom",
+      "id": "package_dependencies_react_router_dom"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "devdependencies",
+      "id": "package_devdependencies"
+    },
+    {
+      "label": "@eslint/js",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "@eslint/js",
+      "id": "package_devdependencies_eslint_js"
+    },
+    {
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "@types/react",
+      "id": "package_devdependencies_types_react"
+    },
+    {
+      "label": "@types/react-dom",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "@types/react-dom",
+      "id": "package_devdependencies_types_react_dom"
+    },
+    {
+      "label": "@vitejs/plugin-react",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L27",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "@vitejs/plugin-react",
+      "id": "package_devdependencies_vitejs_plugin_react"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "eslint",
+      "id": "package_devdependencies_eslint"
+    },
+    {
+      "label": "eslint-plugin-react-hooks",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "eslint-plugin-react-hooks",
+      "id": "package_devdependencies_eslint_plugin_react_hooks"
+    },
+    {
+      "label": "eslint-plugin-react-refresh",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "eslint-plugin-react-refresh",
+      "id": "package_devdependencies_eslint_plugin_react_refresh"
+    },
+    {
+      "label": "globals",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L31",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "globals",
+      "id": "package_devdependencies_globals"
+    },
+    {
+      "label": "pyright",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L32",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "pyright",
+      "id": "package_devdependencies_pyright"
+    },
+    {
+      "label": "sass-embedded",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L33",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "sass-embedded",
+      "id": "package_devdependencies_sass_embedded"
+    },
+    {
+      "label": "vite",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L34",
+      "_origin": "ast",
+      "community": 4,
+      "norm_label": "vite",
+      "id": "package_devdependencies_vite"
+    },
+    {
       "label": "vercel.json",
       "file_type": "code",
       "source_file": "vercel.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "vercel",
       "community": 1,
-      "norm_label": "vercel.json"
+      "norm_label": "vercel.json",
+      "id": "vercel"
     },
     {
       "label": "$schema",
@@ -459,9 +829,9 @@
       "source_file": "vercel.json",
       "source_location": "L2",
       "_origin": "ast",
-      "id": "vercel_schema",
       "community": 1,
-      "norm_label": "$schema"
+      "norm_label": "$schema",
+      "id": "vercel_schema"
     },
     {
       "label": "framework",
@@ -469,9 +839,9 @@
       "source_file": "vercel.json",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "vercel_framework",
       "community": 1,
-      "norm_label": "framework"
+      "norm_label": "framework",
+      "id": "vercel_framework"
     },
     {
       "label": "trailingSlash",
@@ -479,9 +849,9 @@
       "source_file": "vercel.json",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "vercel_trailingslash",
       "community": 1,
-      "norm_label": "trailingslash"
+      "norm_label": "trailingslash",
+      "id": "vercel_trailingslash"
     },
     {
       "label": "buildCommand",
@@ -489,9 +859,9 @@
       "source_file": "vercel.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "vercel_buildcommand",
       "community": 1,
-      "norm_label": "buildcommand"
+      "norm_label": "buildcommand",
+      "id": "vercel_buildcommand"
     },
     {
       "label": "outputDirectory",
@@ -499,9 +869,9 @@
       "source_file": "vercel.json",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "vercel_outputdirectory",
       "community": 1,
-      "norm_label": "outputdirectory"
+      "norm_label": "outputdirectory",
+      "id": "vercel_outputdirectory"
     },
     {
       "label": "headers",
@@ -509,9 +879,9 @@
       "source_file": "vercel.json",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "vercel_headers",
       "community": 1,
-      "norm_label": "headers"
+      "norm_label": "headers",
+      "id": "vercel_headers"
     },
     {
       "label": "rewrites",
@@ -519,199 +889,9 @@
       "source_file": "vercel.json",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "vercel_rewrites",
       "community": 1,
-      "norm_label": "rewrites"
-    },
-    {
-      "label": "footer.jsx",
-      "file_type": "code",
-      "source_file": "src/components/footer.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "footer.jsx",
-      "id": "components_footer"
-    },
-    {
-      "label": "quickLinks",
-      "file_type": "code",
-      "source_file": "src/components/footer.jsx",
-      "source_location": "L3",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "quicklinks",
-      "id": "components_footer_quicklinks"
-    },
-    {
-      "label": "socialLinks",
-      "file_type": "code",
-      "source_file": "src/components/footer.jsx",
-      "source_location": "L10",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "sociallinks",
-      "id": "components_footer_sociallinks"
-    },
-    {
-      "label": "Footer()",
-      "file_type": "code",
-      "source_file": "src/components/footer.jsx",
-      "source_location": "L16",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "footer()",
-      "id": "components_footer_footer"
-    },
-    {
-      "label": "privacy.jsx",
-      "file_type": "code",
-      "source_file": "src/components/privacy.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 12,
-      "norm_label": "privacy.jsx",
-      "id": "components_privacy"
-    },
-    {
-      "label": "Privacy()",
-      "file_type": "code",
-      "source_file": "src/components/privacy.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 12,
-      "norm_label": "privacy()",
-      "id": "components_privacy_privacy"
-    },
-    {
-      "label": "rijschool.jsx",
-      "file_type": "code",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "rijschool.jsx",
-      "id": "components_rijschool"
-    },
-    {
-      "label": "instructors",
-      "file_type": "code",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "instructors",
-      "id": "components_rijschool_instructors"
-    },
-    {
-      "label": "vehicleTypes",
-      "file_type": "code",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L13",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "vehicletypes",
-      "id": "components_rijschool_vehicletypes"
-    },
-    {
-      "label": "initialVehicles",
-      "file_type": "code",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L20",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "initialvehicles",
-      "id": "components_rijschool_initialvehicles"
-    },
-    {
-      "label": "initialAssignments",
-      "file_type": "code",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L35",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "initialassignments",
-      "id": "components_rijschool_initialassignments"
-    },
-    {
-      "label": "Rijschool()",
-      "file_type": "code",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L37",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "rijschool()",
-      "id": "components_rijschool_rijschool"
-    },
-    {
-      "label": "prerender-content.js",
-      "file_type": "code",
-      "source_file": "src/data/prerender-content.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 6,
-      "norm_label": "prerender-content.js",
-      "id": "data_prerender_content"
-    },
-    {
-      "label": "prerenderContent",
-      "file_type": "code",
-      "source_file": "src/data/prerender-content.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 6,
-      "norm_label": "prerendercontent",
-      "id": "data_prerender_content_prerendercontent"
-    },
-    {
-      "label": "seo.js",
-      "file_type": "code",
-      "source_file": "src/data/seo.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 6,
-      "norm_label": "seo.js",
-      "id": "data_seo"
-    },
-    {
-      "label": "pageSeo",
-      "file_type": "code",
-      "source_file": "src/data/seo.js",
-      "source_location": "L3",
-      "_origin": "ast",
-      "community": 6,
-      "norm_label": "pageseo",
-      "id": "data_seo_pageseo"
-    },
-    {
-      "label": "normalizePathname()",
-      "file_type": "code",
-      "source_file": "src/data/seo.js",
-      "source_location": "L38",
-      "_origin": "ast",
-      "community": 6,
-      "norm_label": "normalizepathname()",
-      "id": "data_seo_normalizepathname"
-    },
-    {
-      "label": "getSeo()",
-      "file_type": "code",
-      "source_file": "src/data/seo.js",
-      "source_location": "L43",
-      "_origin": "ast",
-      "community": 6,
-      "norm_label": "getseo()",
-      "id": "data_seo_getseo"
-    },
-    {
-      "label": "getCanonicalUrl()",
-      "file_type": "code",
-      "source_file": "src/data/seo.js",
-      "source_location": "L68",
-      "_origin": "ast",
-      "community": 6,
-      "norm_label": "getcanonicalurl()",
-      "id": "data_seo_getcanonicalurl"
+      "norm_label": "rewrites",
+      "id": "vercel_rewrites"
     },
     {
       "label": "prerender-seo.mjs",
@@ -822,286 +1002,6 @@
       "community": 2,
       "norm_label": "deployen op vercel",
       "id": "readme_deployen_op_vercel"
-    },
-    {
-      "label": "PokemonDetail.jsx",
-      "file_type": "code",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemondetail.jsx",
-      "id": "components_pokemondetail"
-    },
-    {
-      "label": "PokemonDetail()",
-      "file_type": "code",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L6",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemondetail()",
-      "id": "components_pokemondetail_pokemondetail"
-    },
-    {
-      "label": "PokemonList.jsx",
-      "file_type": "code",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemonlist.jsx",
-      "id": "components_pokemonlist"
-    },
-    {
-      "label": "PokemonList()",
-      "file_type": "code",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L6",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemonlist()",
-      "id": "components_pokemonlist_pokemonlist"
-    },
-    {
-      "label": "home.jsx",
-      "file_type": "code",
-      "source_file": "src/components/home.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "home.jsx",
-      "id": "components_home"
-    },
-    {
-      "label": "HeroVisual()",
-      "file_type": "code",
-      "source_file": "src/components/home.jsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "herovisual()",
-      "id": "components_home_herovisual"
-    },
-    {
-      "label": "Home()",
-      "file_type": "code",
-      "source_file": "src/components/home.jsx",
-      "source_location": "L33",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "home()",
-      "id": "components_home_home"
-    },
-    {
-      "label": "navbar.jsx",
-      "file_type": "code",
-      "source_file": "src/components/navbar.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 11,
-      "norm_label": "navbar.jsx",
-      "id": "components_navbar"
-    },
-    {
-      "label": "navigationItems",
-      "file_type": "code",
-      "source_file": "src/components/navbar.jsx",
-      "source_location": "L5",
-      "_origin": "ast",
-      "community": 11,
-      "norm_label": "navigationitems",
-      "id": "components_navbar_navigationitems"
-    },
-    {
-      "label": "Navbar()",
-      "file_type": "code",
-      "source_file": "src/components/navbar.jsx",
-      "source_location": "L11",
-      "_origin": "ast",
-      "community": 11,
-      "norm_label": "navbar()",
-      "id": "components_navbar_navbar"
-    },
-    {
-      "label": "over-mij.jsx",
-      "file_type": "code",
-      "source_file": "src/components/over-mij.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 10,
-      "norm_label": "over-mij.jsx",
-      "id": "components_over_mij"
-    },
-    {
-      "label": "frontendSkills",
-      "file_type": "code",
-      "source_file": "src/components/over-mij.jsx",
-      "source_location": "L4",
-      "_origin": "ast",
-      "community": 10,
-      "norm_label": "frontendskills",
-      "id": "components_over_mij_frontendskills"
-    },
-    {
-      "label": "backendSkills",
-      "file_type": "code",
-      "source_file": "src/components/over-mij.jsx",
-      "source_location": "L43",
-      "_origin": "ast",
-      "community": 10,
-      "norm_label": "backendskills",
-      "id": "components_over_mij_backendskills"
-    },
-    {
-      "label": "OverMij()",
-      "file_type": "code",
-      "source_file": "src/components/over-mij.jsx",
-      "source_location": "L64",
-      "_origin": "ast",
-      "community": 10,
-      "norm_label": "overmij()",
-      "id": "components_over_mij_overmij"
-    },
-    {
-      "label": "teams.jsx",
-      "file_type": "code",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "teams.jsx",
-      "id": "components_teams"
-    },
-    {
-      "label": "List()",
-      "file_type": "code",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L6",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "list()",
-      "id": "components_teams_list"
-    },
-    {
-      "label": "navbarVisibility.js",
-      "file_type": "code",
-      "source_file": "src/utils/navbarVisibility.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 11,
-      "norm_label": "navbarvisibility.js",
-      "id": "utils_navbarvisibility"
-    },
-    {
-      "label": "shouldHideNavbar()",
-      "file_type": "code",
-      "source_file": "src/utils/navbarVisibility.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 11,
-      "norm_label": "shouldhidenavbar()",
-      "id": "utils_navbarvisibility_shouldhidenavbar"
-    },
-    {
-      "label": "pokemonApi.js",
-      "file_type": "code",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemonapi.js",
-      "id": "utils_pokemonapi"
-    },
-    {
-      "label": "requestPokemon()",
-      "file_type": "code",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L3",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "requestpokemon()",
-      "id": "utils_pokemonapi_requestpokemon"
-    },
-    {
-      "label": "fetchPokemonList()",
-      "file_type": "code",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L13",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "fetchpokemonlist()",
-      "id": "utils_pokemonapi_fetchpokemonlist"
-    },
-    {
-      "label": "fetchPokemon()",
-      "file_type": "code",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L17",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "fetchpokemon()",
-      "id": "utils_pokemonapi_fetchpokemon"
-    },
-    {
-      "label": "teams.js",
-      "file_type": "code",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "teams.js",
-      "id": "utils_teams"
-    },
-    {
-      "label": "createId()",
-      "file_type": "code",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L3",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "createid()",
-      "id": "utils_teams_createid"
-    },
-    {
-      "label": "normalizeTeam()",
-      "file_type": "code",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L7",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "normalizeteam()",
-      "id": "utils_teams_normalizeteam"
-    },
-    {
-      "label": "loadTeams()",
-      "file_type": "code",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L23",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "loadteams()",
-      "id": "utils_teams_loadteams"
-    },
-    {
-      "label": "saveTeams()",
-      "file_type": "code",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L33",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "saveteams()",
-      "id": "utils_teams_saveteams"
-    },
-    {
-      "label": "createTeam()",
-      "file_type": "code",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L43",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "createteam()",
-      "id": "utils_teams_createteam"
     },
     {
       "label": "SKILL.md",
@@ -1434,66 +1334,6 @@
       "id": "references_exports_step_8_token_reduction_benchmark_only_if_total_words_5000"
     },
     {
-      "label": "PokemonNav.jsx",
-      "file_type": "code",
-      "source_file": "src/components/PokemonNav.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemonnav.jsx",
-      "id": "components_pokemonnav"
-    },
-    {
-      "label": "PokemonNav()",
-      "file_type": "code",
-      "source_file": "src/components/PokemonNav.jsx",
-      "source_location": "L4",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemonnav()",
-      "id": "components_pokemonnav_pokemonnav"
-    },
-    {
-      "label": "projecten.jsx",
-      "file_type": "code",
-      "source_file": "src/components/projecten.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "projecten.jsx",
-      "id": "components_projecten"
-    },
-    {
-      "label": "Projecten()",
-      "file_type": "code",
-      "source_file": "src/components/projecten.jsx",
-      "source_location": "L4",
-      "_origin": "ast",
-      "community": 0,
-      "norm_label": "projecten()",
-      "id": "components_projecten_projecten"
-    },
-    {
-      "label": "pokemon.jsx",
-      "file_type": "code",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L1",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemon.jsx",
-      "id": "components_pokemon"
-    },
-    {
-      "label": "Pokemon()",
-      "file_type": "code",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L4",
-      "_origin": "ast",
-      "community": 3,
-      "norm_label": "pokemon()",
-      "id": "components_pokemon_pokemon"
-    },
-    {
       "label": "not-found.jsx",
       "file_type": "code",
       "source_file": "src/components/not-found.jsx",
@@ -1515,6 +1355,772 @@
     }
   ],
   "links": [
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_footer"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_footer_footer"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_home"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_home_home"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_introanimation"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_introanimation_introanimation"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_app",
+      "target": "components_loadingcircle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_app",
+      "target": "components_loadingcircle_loadingcircle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_navbar"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_navbar_navbar"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_not_found"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_not_found_notfound"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_projecten"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "components_projecten_projecten"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "data_seo"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "data_seo_getcanonicalurl"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "data_seo_getseo"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "data_seo_normalizepathname"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "src_app_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "src_app_notfound"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "src_app_overmij"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "src_app_privacy"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "src_app_projecten"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_app",
+      "target": "src_app_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app",
+      "target": "src_app_updatemeta"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_app"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L44",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_app",
+      "target": "data_seo_getcanonicalurl"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_app",
+      "target": "data_seo_getseo"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/App.jsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_app_app",
+      "target": "data_seo_normalizepathname"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_main",
+      "target": "src_app_app"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/IntroAnimation.jsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_introanimation",
+      "target": "components_introanimation_introanimation"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/IntroAnimation.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_introanimation",
+      "target": "components_introanimation_introname"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/LoadingCircle.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_loadingcircle",
+      "target": "components_loadingcircle_loadingcircle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/footer.jsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_footer",
+      "target": "components_footer_footer"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/footer.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_footer",
+      "target": "components_footer_quicklinks"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/footer.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_footer",
+      "target": "components_footer_sociallinks"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home",
+      "target": "components_home_herovisual"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/home.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_home",
+      "target": "components_home_home"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/navbar.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "components_navbar",
+      "target": "components_navbar_contactitems",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/navbar.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_navbar",
+      "target": "components_navbar_navbar"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/navbar.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_navbar",
+      "target": "components_navbar_navigationitems"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L43",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_over_mij",
+      "target": "components_over_mij_backendskills"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_over_mij",
+      "target": "components_over_mij_frontendskills"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_over_mij",
+      "target": "components_over_mij_overmij"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L109",
+      "weight": 1.0,
+      "source": "components_over_mij",
+      "target": "components_over_mij_skillcategories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/over-mij.jsx",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "components_over_mij",
+      "target": "components_over_mij_toolskills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/privacy.jsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_privacy",
+      "target": "components_privacy_privacy"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_nextslide",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_previousslide",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_projecten"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L195",
+      "weight": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_projectfeatures",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_projectpreviewslide",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_projectpreviewslider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L205",
+      "weight": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_projecttags",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/components/projecten.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "components_projecten",
+      "target": "components_projecten_telecompreviewslides",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/prerender-content.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_prerender_content",
+      "target": "data_prerender_content_prerendercontent"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prerender-seo.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_prerender_seo",
+      "target": "data_prerender_content"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_app_test",
+      "target": "data_prerender_content"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prerender-seo.mjs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_prerender_seo",
+      "target": "data_prerender_content_prerendercontent"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_app_test",
+      "target": "data_prerender_content_prerendercontent"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/seo.js",
+      "source_location": "L64",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_seo",
+      "target": "data_seo_getcanonicalurl"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/seo.js",
+      "source_location": "L39",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_seo",
+      "target": "data_seo_getseo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/seo.js",
+      "source_location": "L34",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_seo",
+      "target": "data_seo_normalizepathname"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/seo.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_seo",
+      "target": "data_seo_pageseo"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prerender-seo.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_prerender_seo",
+      "target": "data_seo"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_app_test",
+      "target": "data_seo"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prerender-seo.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_prerender_seo",
+      "target": "data_seo_pageseo"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_app_test",
+      "target": "data_seo_pageseo"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/seo.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_seo_getcanonicalurl",
+      "target": "data_seo_normalizepathname"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/data/seo.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "data_seo_getseo",
+      "target": "data_seo_normalizepathname"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_app_test",
+      "target": "data_seo_normalizepathname"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "tests_app_test",
+      "target": "data_seo_getseo"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "scripts/prerender-seo.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scripts_prerender_seo",
+      "target": "data_seo_getcanonicalurl"
+    },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
@@ -1659,6 +2265,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_gsap"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
       "source_location": "L16",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -1691,9 +2307,9 @@
       "source_file": "package.json",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "package_dependencies",
-      "target": "package_dependencies_vercel_analytics",
-      "confidence_score": 1.0
+      "target": "package_dependencies_vercel_analytics"
     },
     {
       "relation": "contains",
@@ -1816,501 +2432,6 @@
       "target": "package_devdependencies_vitejs_plugin_react"
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_footer"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_footer_footer"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_home"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_home_home"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_navbar"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_navbar_navbar"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L12",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_not_found"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L12",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_not_found_notfound"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_projecten"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_projecten_projecten"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_rijschool"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "components_rijschool_rijschool"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "data_seo"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "data_seo_getcanonicalurl"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "data_seo_getseo"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "data_seo_normalizepathname"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_app"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_list"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_notfound"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_overmij"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_pokemon"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_pokemondetail"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L18",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_privacy"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_projecten"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L15",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_rijschool"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L12",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_teams"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L19",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app",
-      "target": "src_app_updatemeta"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/main.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_main",
-      "target": "src_app"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L44",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app_app",
-      "target": "data_seo_getcanonicalurl"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L43",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app_app",
-      "target": "data_seo_getseo"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/App.jsx",
-      "source_location": "L36",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_app_app",
-      "target": "data_seo_normalizepathname"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/main.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_main",
-      "target": "src_app_app"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "data_prerender_content"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "data_prerender_content_prerendercontent"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "data_seo"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "data_seo_getseo"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "data_seo_normalizepathname"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "data_seo_pageseo"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_navbarvisibility"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_navbarvisibility_shouldhidenavbar"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_pokemonapi"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_pokemonapi_fetchpokemon"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_teams"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_teams_createteam"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_teams_loadteams"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "tests/app.test.js",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "tests_app_test",
-      "target": "utils_teams_saveteams"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "vercel.json",
@@ -2379,223 +2500,6 @@
       "confidence_score": 1.0,
       "source": "vercel",
       "target": "vercel_trailingslash"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/footer.jsx",
-      "source_location": "L15",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_footer",
-      "target": "components_footer_footer"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/footer.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_footer",
-      "target": "components_footer_quicklinks"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/footer.jsx",
-      "source_location": "L9",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_footer",
-      "target": "components_footer_sociallinks"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/privacy.jsx",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_privacy",
-      "target": "components_privacy_privacy"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L34",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_rijschool",
-      "target": "components_rijschool_initialassignments"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L19",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_rijschool",
-      "target": "components_rijschool_initialvehicles"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_rijschool",
-      "target": "components_rijschool_instructors"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L36",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_rijschool",
-      "target": "components_rijschool_rijschool"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/rijschool.jsx",
-      "source_location": "L12",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_rijschool",
-      "target": "components_rijschool_vehicletypes"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/data/prerender-content.js",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_prerender_content",
-      "target": "data_prerender_content_prerendercontent"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "scripts/prerender-seo.mjs",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "scripts_prerender_seo",
-      "target": "data_prerender_content"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "scripts/prerender-seo.mjs",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "scripts_prerender_seo",
-      "target": "data_prerender_content_prerendercontent"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/data/seo.js",
-      "source_location": "L64",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_seo",
-      "target": "data_seo_getcanonicalurl"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/data/seo.js",
-      "source_location": "L39",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_seo",
-      "target": "data_seo_getseo"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/data/seo.js",
-      "source_location": "L34",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_seo",
-      "target": "data_seo_normalizepathname"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/data/seo.js",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_seo",
-      "target": "data_seo_pageseo"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "scripts/prerender-seo.mjs",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "scripts_prerender_seo",
-      "target": "data_seo"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "scripts/prerender-seo.mjs",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "scripts_prerender_seo",
-      "target": "data_seo_pageseo"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/data/seo.js",
-      "source_location": "L65",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_seo_getcanonicalurl",
-      "target": "data_seo_normalizepathname"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/data/seo.js",
-      "source_location": "L40",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_seo_getseo",
-      "target": "data_seo_normalizepathname"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "scripts/prerender-seo.mjs",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "scripts_prerender_seo",
-      "target": "data_seo_getcanonicalurl"
     },
     {
       "relation": "contains",
@@ -2687,493 +2591,6 @@
       "confidence_score": 1.0,
       "source": "readme_portfolio_abdulkadir_abdalla",
       "target": "readme_lokaal_starten"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemondetail",
-      "target": "components_pokemondetail_pokemondetail"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemondetail",
-      "target": "components_pokemonnav"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemondetail",
-      "target": "components_pokemonnav_pokemonnav"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemondetail",
-      "target": "utils_pokemonapi"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemondetail",
-      "target": "utils_pokemonapi_fetchpokemon"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonDetail.jsx",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemondetail_pokemondetail",
-      "target": "utils_pokemonapi_fetchpokemon"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemonlist",
-      "target": "components_pokemonlist_pokemonlist"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemonlist",
-      "target": "components_pokemonnav"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemonlist",
-      "target": "components_pokemonnav_pokemonnav"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemonlist",
-      "target": "utils_pokemonapi"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemonlist",
-      "target": "utils_pokemonapi_fetchpokemonlist"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonList.jsx",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemonlist_pokemonlist",
-      "target": "utils_pokemonapi_fetchpokemonlist"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/home.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_home",
-      "target": "components_home_herovisual"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/home.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_home",
-      "target": "components_home_home"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/navbar.jsx",
-      "source_location": "L11",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_navbar",
-      "target": "components_navbar_navbar"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/navbar.jsx",
-      "source_location": "L5",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_navbar",
-      "target": "components_navbar_navigationitems"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/navbar.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_navbar",
-      "target": "utils_navbarvisibility"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/navbar.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_navbar",
-      "target": "utils_navbarvisibility_shouldhidenavbar"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/over-mij.jsx",
-      "source_location": "L43",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_over_mij",
-      "target": "components_over_mij_backendskills"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/over-mij.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_over_mij",
-      "target": "components_over_mij_frontendskills"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/over-mij.jsx",
-      "source_location": "L64",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_over_mij",
-      "target": "components_over_mij_overmij"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "components_pokemonnav"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "components_pokemonnav_pokemonnav"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "components_teams_list"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "utils_pokemonapi"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "utils_pokemonapi_fetchpokemonlist"
-    },
-    {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "utils_teams"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "utils_teams_createteam"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "utils_teams_loadteams"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams",
-      "target": "utils_teams_saveteams"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L16",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams_list",
-      "target": "utils_pokemonapi_fetchpokemonlist"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L39",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams_list",
-      "target": "utils_teams_createteam"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/teams.jsx",
-      "source_location": "L30",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_teams_list",
-      "target": "utils_teams_saveteams"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/navbarVisibility.js",
-      "source_location": "L1",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_navbarvisibility",
-      "target": "utils_navbarvisibility_shouldhidenavbar"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L17",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_pokemonapi",
-      "target": "utils_pokemonapi_fetchpokemon"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L13",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_pokemonapi",
-      "target": "utils_pokemonapi_fetchpokemonlist"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_pokemonapi",
-      "target": "utils_pokemonapi_requestpokemon"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L18",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_pokemonapi_fetchpokemon",
-      "target": "utils_pokemonapi_requestpokemon"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/pokemonApi.js",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_pokemonapi_fetchpokemonlist",
-      "target": "utils_pokemonapi_requestpokemon"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_teams",
-      "target": "utils_teams_createid"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L43",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_teams",
-      "target": "utils_teams_createteam"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L23",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_teams",
-      "target": "utils_teams_loadteams"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L7",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_teams",
-      "target": "utils_teams_normalizeteam"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L33",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_teams",
-      "target": "utils_teams_saveteams"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L45",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_teams_createteam",
-      "target": "utils_teams_createid"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "src/utils/teams.js",
-      "source_location": "L17",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "utils_teams_normalizeteam",
-      "target": "utils_teams_createid"
     },
     {
       "relation": "contains",
@@ -3486,58 +2903,6 @@
       "target": "references_exports_step_8_token_reduction_benchmark_only_if_total_words_5000"
     },
     {
-      "relation": "imports_from",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemon",
-      "target": "components_pokemonnav"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/PokemonNav.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemonnav",
-      "target": "components_pokemonnav_pokemonnav"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L2",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemon",
-      "target": "components_pokemonnav_pokemonnav"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/projecten.jsx",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_projecten",
-      "target": "components_projecten_projecten"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/components/pokemon.jsx",
-      "source_location": "L4",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "components_pokemon",
-      "target": "components_pokemon_pokemon"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/components/not-found.jsx",
@@ -3549,5 +2914,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d5b427fb16885a8eb8f1216a0db77b076701d711"
+  "built_at_commit": "54d70341ba8aa60369d31e90e4dd458b61be8017"
 }

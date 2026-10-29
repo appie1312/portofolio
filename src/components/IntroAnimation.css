@@ -1,0 +1,83 @@
+:root {
+    --intro-background: #05060f;
+    --website-background: #f5f3ee;
+    --intro-paint: #5f604b;
+}
+
+.intro-overlay {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    overflow: hidden;
+    background-color: var(--intro-paint);
+}
+
+.intro-overlay-complete {
+    display: none !important;
+}
+
+.erase-canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    touch-action: none;
+}
+
+.erase-stroke {
+    fill: none;
+    stroke: var(--website-background);
+    stroke-linecap: round;
+    will-change: stroke-dashoffset;
+}
+
+@media (max-width: 767.5px) {
+    .intro-overlay,
+    .erase-canvas {
+        width: 100dvw;
+        height: 100dvh;
+    }
+}
+
+.intro-name {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: auto;
+    height: auto;
+    margin: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    font-size: inherit;
+    font-weight: 700;
+    letter-spacing: -0.065em;
+    line-height: 0.82;
+    text-align: left;
+    visibility: hidden;
+    opacity: 0;
+    z-index: 3;
+    color: #ffffff;
+    will-change: color, transform;
+}
+
+.intro-type-cursor {
+    display: inline-block;
+    width: 0.055em;
+    height: 0.85em;
+    margin-left: 0.07em;
+    border-radius: 0.02em;
+    background-color: #c8553d;
+    vertical-align: -0.04em;
+    opacity: 1;
+    transform-origin: center center;
+    will-change: width, height, border-radius, opacity, transform;
+}
+
+@keyframes introCursorBlink {
+    50% {
+        opacity: 0.25;
+    }
+}

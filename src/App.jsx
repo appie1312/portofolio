@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useLayoutEffect } from 'react'
+import { Suspense, lazy, useCallback, useEffect, useLayoutEffect, useState } from 'react'
 import { Analytics } from "@vercel/analytics/react"
 import { SpeedInsights } from "@vercel/speed-insights/react"
 import './App.scss'
@@ -6,17 +6,24 @@ import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from './components/navbar.jsx';
 import Home from './components/home.jsx';
 import Footer from './components/footer.jsx';
+import IntroAnimation from './components/IntroAnimation.jsx';
+import LoadingCircle from './components/LoadingCircle.jsx';
 import { getCanonicalUrl, getSeo, normalizePathname } from './data/seo.js';
 
 const OverMij = lazy(() => import('./components/over-mij.jsx'));
 const Projecten = lazy(() => import('./components/projecten.jsx'));
-const Pokemon = lazy(() => import('./components/pokemon.jsx'));
-const List = lazy(() => import('./components/PokemonList.jsx'));
-const Teams = lazy(() => import('./components/teams.jsx'));
-const PokemonDetail = lazy(() => import('./components/PokemonDetail.jsx'));
 const NotFound = lazy(() => import('./components/not-found.jsx'));
-const Rijschool = lazy(() => import('./components/rijschool.jsx'));
 const Privacy = lazy(() => import('./components/privacy.jsx'));
+const GmosApp = lazy(() => import('./gmos/GmosApp.jsx'));
+
+const routes = [
+  { path: "/", element: <Home /> },
+  { path: "/over-mij", element: <OverMij /> },
+  { path: "/projecten", element: <Projecten /> },
+  { path: "/privacy", element: <Privacy /> },
+  { path: "/gmos", element: <GmosApp /> },
+  { path: "*", element: <NotFound /> },
+];
 
 function updateMeta(selector, attribute, value) {
   let element = document.head.querySelector(selector);
@@ -36,6 +43,8 @@ function App() {
 
   const location = useLocation();
   const pathname = normalizePathname(location.pathname);
+  const [introActive, setIntroActive] = useState(pathname === "/");
+  const finishIntro = useCallback(() => setIntroActive(false), []);
 
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
@@ -68,30 +77,24 @@ function App() {
     pathname === "/over-mij" ||
     pathname === "/projecten" ||
     pathname === "/privacy";
-  const showFooter = !pathname.startsWith("/projecten");
+  const showFooter = pathname !== "/gmos" && (pathname === "/projecten" || !pathname.startsWith("/projecten"));
 
   const routeFallback = (
-    <main className="container py-5 route-loading-state">
-      <p className="mb-0">Pagina wordt geladen...</p>
-    </main>
+    <div className="route-loading-state">
+      <LoadingCircle label="Pagina wordt geladen..." />
+    </div>
   );
 
   return (
     <>
-      {showNavbar && <Navbar key={location.pathname} />}
+      {pathname === "/" && introActive && <IntroAnimation onComplete={finishIntro} />}
+      {showNavbar && <Navbar key={location.pathname} introActive={pathname === "/" && introActive} />}
 
       <Suspense fallback={routeFallback}>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/over-mij" element={<OverMij />} />
-          <Route path="/projecten" element={<Projecten />} />
-          <Route path="/projecten/pokemon" element={<Pokemon />} />
-          <Route path="/projecten/list" element={<List />} />
-          <Route path="/projecten/teams" element={<Teams />} />
-          <Route path="/projecten/list/:name" element={<PokemonDetail />} />
-          <Route path="/projecten/rijschool" element={<Rijschool />} />
-          <Route path="/privacy" element={<Privacy />} />
-          <Route path="*" element={<NotFound />} />
+          {routes.map((route) => (
+            <Route key={route.path} path={route.path} element={route.element} />
+          ))}
         </Routes>
       </Suspense>
       {showFooter && <Footer />}

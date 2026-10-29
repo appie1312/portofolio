@@ -1,6 +1,5 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { NavLink } from "react-router-dom";
-import { shouldHideNavbar } from "../utils/navbarVisibility.js";
 
 const navigationItems = [
     { label: "Home", to: "/", end: true },
@@ -8,10 +7,22 @@ const navigationItems = [
     { label: "Projecten", to: "/projecten" },
 ];
 
-export default function Navbar() {
+const contactItems = [
+    {
+        label: "LinkedIn",
+        href: "https://www.linkedin.com/in/abdulkadir-abdalla-791a25366/",
+        icon: "bi-linkedin",
+        external: true,
+    },
+    {
+        label: "E-mail",
+        href: "mailto:abdulkadirabdalla1312@gmail.com",
+        icon: "bi-envelope",
+    },
+];
+
+export default function Navbar({ introActive = false }) {
     const [menuOpen, setMenuOpen] = useState(false);
-    const [isHidden, setIsHidden] = useState(false);
-    const lastScrollY = useRef(0);
 
     useEffect(() => {
         const closeMenu = (event) => {
@@ -24,23 +35,8 @@ export default function Navbar() {
         return () => window.removeEventListener("keydown", closeMenu);
     }, []);
 
-    useEffect(() => {
-        lastScrollY.current = window.scrollY;
-
-        const handleScroll = () => {
-            const currentScrollY = window.scrollY;
-            const nextVisibility = shouldHideNavbar(currentScrollY, lastScrollY.current, menuOpen);
-            if (nextVisibility !== null) setIsHidden(nextVisibility);
-
-            lastScrollY.current = currentScrollY;
-        };
-
-        window.addEventListener("scroll", handleScroll, { passive: true });
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, [menuOpen]);
-
     return (
-        <header className={`site-header${isHidden ? " is-hidden" : ""}`}>
+        <header className={`site-header${introActive ? " intro-hidden" : ""}`}>
             <nav className="navbar navbar-expand-lg" aria-label="Hoofdnavigatie">
                 <div className="container site-nav">
                 <NavLink to="/" className="navbar-brand site-logo" aria-label="Ga naar de homepage">
@@ -74,7 +70,7 @@ export default function Navbar() {
                         ))}
                     </ul>
 
-                    <div className="dropdown contact-dropdown">
+                    <div className="dropdown contact-dropdown desktop-contact-dropdown">
                         <button
                             className="btn nav-contact dropdown-toggle"
                             type="button"
@@ -84,25 +80,36 @@ export default function Navbar() {
                             Contact
                         </button>
                         <ul className="dropdown-menu dropdown-menu-end contact-menu">
-                            <li>
-                                <a className="dropdown-item" href="mailto:abdulkadirabdalla1312@gmail.com">
-                                    <i className="bi bi-envelope" aria-hidden="true"></i>
-                                    E-mail
-                                </a>
-                            </li>
-                            <li>
-                                <a className="dropdown-item" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/abdulkadir-abdalla-791a25366/">
-                                    <i className="bi bi-linkedin" aria-hidden="true"></i>
-                                    LinkedIn
-                                </a>
-                            </li>
-                            <li>
-                                <a className="dropdown-item" target="_blank" rel="noreferrer" href="https://github.com/appie1312">
-                                    <i className="bi bi-github" aria-hidden="true"></i>
-                                    GitHub
-                                </a>
-                            </li>
+                            {contactItems.map((item) => (
+                                <li key={item.href}>
+                                    <a
+                                        className="dropdown-item"
+                                        href={item.href}
+                                        target={item.external ? "_blank" : undefined}
+                                        rel={item.external ? "noreferrer" : undefined}
+                                    >
+                                        <i className={`bi ${item.icon}`} aria-hidden="true"></i>
+                                        {item.label}
+                                    </a>
+                                </li>
+                            ))}
                         </ul>
+                    </div>
+
+                    <div className="contact-links mobile-contact-links" aria-label="Contact opties">
+                        {contactItems.map((item) => (
+                            <a
+                                key={item.href}
+                                className="nav-contact"
+                                href={item.href}
+                                target={item.external ? "_blank" : undefined}
+                                rel={item.external ? "noreferrer" : undefined}
+                                onClick={() => setMenuOpen(false)}
+                            >
+                                <i className={`bi ${item.icon}`} aria-hidden="true"></i>
+                                <span>{item.label}</span>
+                            </a>
+                        ))}
                     </div>
                 </div>
                 </div>

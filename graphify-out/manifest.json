@@ -10,38 +10,23 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1781445362.5132132,
-    "ast_hash": "05b8480e6ee0d7b520dd343bdb939393",
+    "mtime": 1781478762.7666872,
+    "ast_hash": "3523d78ff7aa2ba9ec97c9d4e6d6aed3",
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1781445370.3887763,
-    "ast_hash": "f701e2995b092922a8bfec382436719c",
-    "semantic_hash": ""
-  },
-  "src/components/PokemonDetail.jsx": {
-    "mtime": 1781437480.933331,
-    "ast_hash": "b1b6191d978087864eeba90791839608",
-    "semantic_hash": ""
-  },
-  "src/components/PokemonList.jsx": {
-    "mtime": 1781437217.2263057,
-    "ast_hash": "30323e7cb8f7a243358ae234fcb6a880",
-    "semantic_hash": ""
-  },
-  "src/components/PokemonNav.jsx": {
-    "mtime": 1781359744.4163246,
-    "ast_hash": "c69c14ae357864189be4f58bd24225e1",
+    "mtime": 1787162524.3899786,
+    "ast_hash": "55e0f8481508b2bbbeec6b3c8e670d0d",
     "semantic_hash": ""
   },
   "src/components/home.jsx": {
-    "mtime": 1781437480.9492009,
-    "ast_hash": "4b7999991d91afaab4b751e7b899ef21",
+    "mtime": 1787163315.9576957,
+    "ast_hash": "fd19c4ea8c517f324ce39ff865d95d13",
     "semantic_hash": ""
   },
   "src/components/navbar.jsx": {
-    "mtime": 1781437068.0251825,
-    "ast_hash": "0b56737ace64fff30adfa570f244127e",
+    "mtime": 1787163033.355662,
+    "ast_hash": "008fb63d8cb2b43da77ad8c53ea2f91c",
     "semantic_hash": ""
   },
   "src/components/not-found.jsx": {
@@ -50,13 +35,8 @@
     "semantic_hash": ""
   },
   "src/components/over-mij.jsx": {
-    "mtime": 1781437068.0331821,
-    "ast_hash": "bd28e0b477cce37033f530b1124f0836",
-    "semantic_hash": ""
-  },
-  "src/components/pokemon.jsx": {
-    "mtime": 1781272245.5990877,
-    "ast_hash": "a90aec33eb20a26f013d5797f9f50d60",
+    "mtime": 1787163315.9602256,
+    "ast_hash": "12d0f88a061da3cc452091cf11c93cb2",
     "semantic_hash": ""
   },
   "src/components/progressbar.jsx": {
@@ -65,13 +45,8 @@
     "semantic_hash": ""
   },
   "src/components/projecten.jsx": {
-    "mtime": 1781359744.4136405,
-    "ast_hash": "bce487c20026fc5b0330abd71df63cca",
-    "semantic_hash": ""
-  },
-  "src/components/teams.jsx": {
-    "mtime": 1781437872.5618587,
-    "ast_hash": "cf8c43afe79749169905c2a76807bad9",
+    "mtime": 1787164337.9703107,
+    "ast_hash": "1cbbc53d1a25daf997e4e1e3e6c5ea87",
     "semantic_hash": ""
   },
   "src/main.jsx": {
@@ -140,8 +115,8 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1781441535.3547735,
-    "ast_hash": "0f5af849d478cf53f0c97ca6ad62158f",
+    "mtime": 1787163315.9613063,
+    "ast_hash": "e30e41833fa069281664208160c9c513",
     "semantic_hash": ""
   },
   "src/assets/fonts/OFL.txt": {
@@ -154,14 +129,9 @@
     "ast_hash": "55b5da18894f8121d940361fd0bbffe9",
     "semantic_hash": ""
   },
-  "src/components/rijschool.jsx": {
-    "mtime": 1781442418.342077,
-    "ast_hash": "9bd54a7b972ff3549c478fb0615c6330",
-    "semantic_hash": ""
-  },
   "public/robots.txt": {
-    "mtime": 1781358502.215358,
-    "ast_hash": "21c91678e027012ef2eb2755716c15b5",
+    "mtime": 1781467140.0636768,
+    "ast_hash": "51c44469ea2caf7614bbc8a9248fd7df",
     "semantic_hash": ""
   },
   "src/assets/img/home-img.webp": {
@@ -175,33 +145,18 @@
     "semantic_hash": ""
   },
   "src/components/footer.jsx": {
-    "mtime": 1781442418.3340733,
-    "ast_hash": "5633f96734f67a7e4fdcaccade1c3680",
+    "mtime": 1787162387.955759,
+    "ast_hash": "22ea2e722ba577d71ccbc9abbad21547",
     "semantic_hash": ""
   },
   "src/data/seo.js": {
-    "mtime": 1781442418.362618,
-    "ast_hash": "85bd0ff65886eba6ab18d561bac19361",
-    "semantic_hash": ""
-  },
-  "src/utils/navbarVisibility.js": {
-    "mtime": 1781437024.4495852,
-    "ast_hash": "8a09b10a98d47d84fdb614fe5a55d2e8",
-    "semantic_hash": ""
-  },
-  "src/utils/pokemonApi.js": {
-    "mtime": 1781437024.431788,
-    "ast_hash": "22f454307025f20759c8aa9119c646d5",
-    "semantic_hash": ""
-  },
-  "src/utils/teams.js": {
-    "mtime": 1781437523.6989963,
-    "ast_hash": "97a6c520bbda036a0a898a30d60e7be8",
+    "mtime": 1787164337.9723637,
+    "ast_hash": "204eee7a3679b2e4241136498a620f29",
     "semantic_hash": ""
   },
   "tests/app.test.js": {
-    "mtime": 1781443205.3571033,
-    "ast_hash": "8a02cb91fe7faf399aa8c1393f85e5b7",
+    "mtime": 1787163033.3602757,
+    "ast_hash": "e6b73e0582537011d6a71622d3a1b9e1",
     "semantic_hash": ""
   },
   "public/google52b2532be2252c55.html": {
@@ -210,8 +165,8 @@
     "semantic_hash": ""
   },
   "src/data/prerender-content.js": {
-    "mtime": 1781442418.3728206,
-    "ast_hash": "276463ca215ca97ab854f1589c7f4367",
+    "mtime": 1787164052.730726,
+    "ast_hash": "60d4b6166299f0b40b7eb4a03b0feaa2",
     "semantic_hash": ""
   },
   "public/apple-touch-icon.png": {
@@ -230,13 +185,23 @@
     "semantic_hash": ""
   },
   "src/components/privacy.jsx": {
-    "mtime": 1781442418.296081,
-    "ast_hash": "b8c26e1749af6716c14a97f7ddb1f42b",
+    "mtime": 1787162524.3968418,
+    "ast_hash": "fcbfdb42e195427e12b409c58368a834",
     "semantic_hash": ""
   },
   "public/404.html": {
     "mtime": 1781443205.3339472,
     "ast_hash": "936a33fa84596d73268d1c5fbb4e4121",
+    "semantic_hash": ""
+  },
+  "src/components/IntroAnimation.jsx": {
+    "mtime": 1787163700.4153323,
+    "ast_hash": "60efe5f81ae61e82e76221c36ff61847",
+    "semantic_hash": ""
+  },
+  "src/components/LoadingCircle.jsx": {
+    "mtime": 1781702596.7073092,
+    "ast_hash": "63f7751be81d8bebd73a3824868ace08",
     "semantic_hash": ""
   }
 }

@@ -8,7 +8,6 @@ const quickLinks = [
 ];
 
 const socialLinks = [
-    { label: "GitHub", href: "https://github.com/appie1312", icon: "bi-github" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/abdulkadir-abdalla-791a25366/", icon: "bi-linkedin" },
     { label: "E-mail", href: "mailto:abdulkadirabdalla1312@gmail.com", icon: "bi-envelope" },
 ];
