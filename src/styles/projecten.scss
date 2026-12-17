@@ -57,6 +57,188 @@
     margin-top: 2rem;
 }
 
+.project-art {
+    position: relative;
+    display: flex;
+    width: 100%;
+    min-height: 31rem;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba($white, 0.55);
+    border-radius: 1.2rem;
+    box-shadow: 0 22px 45px rgba(30, 30, 30, 0.18);
+    transform: rotate(-1deg);
+    transition: transform 0.35s ease;
+}
+
+.featured-project:hover .project-art {
+    transform: rotate(0) translateY(-3px);
+}
+
+.podcast-jungle-art {
+    background: #e7eee8;
+    color: #173c32;
+}
+
+.podcast-browser-bar {
+    display: flex;
+    min-height: 3rem;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0 1rem;
+    border-bottom: 1px solid rgba(23, 60, 50, 0.12);
+    background: #f7f8f2;
+}
+
+.podcast-browser-bar i {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: #a7b9aa;
+}
+
+.podcast-browser-bar span {
+    margin-left: 0.7rem;
+    color: #50665a;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.podcast-art-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    background: radial-gradient(ellipse at 88% 18%, rgba(196, 146, 86, 0.27), transparent 16rem), #e7eee8;
+}
+
+.podcast-art-content > p {
+    margin-bottom: 1.1rem;
+    color: #a95f35;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.podcast-art-content > strong {
+    max-width: 27rem;
+    color: #173c32;
+    font-family: Georgia, serif;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 500;
+    letter-spacing: -0.055em;
+    line-height: 0.98;
+}
+
+.podcast-art-content > span {
+    margin-top: 1rem;
+    color: #50665a;
+    font-size: 0.9rem;
+}
+
+.podcast-art-player {
+    display: flex;
+    max-width: 27rem;
+    align-items: center;
+    gap: 0.8rem;
+    margin-top: 2rem;
+    padding: 0.85rem;
+    border: 1px solid rgba(23, 60, 50, 0.12);
+    border-radius: 0.8rem;
+    background: rgba(255, 255, 255, 0.78);
+}
+
+.podcast-art-player > b {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: #173c32;
+    color: #fff;
+    font-size: 0.75rem;
+}
+
+.podcast-art-player > span {
+    display: grid;
+    min-width: 0;
+    gap: 0.2rem;
+}
+
+.podcast-art-player strong { color: #173c32; font-size: 0.75rem; }
+.podcast-art-player small { color: #718077; font-size: 0.62rem; }
+.podcast-art-player > small { margin-left: auto; }
+
+.human-european-art {
+    align-items: center;
+    justify-content: center;
+    background: #d7d0c3;
+}
+
+.law-review-paper {
+    position: relative;
+    display: flex;
+    width: min(68%, 23rem);
+    min-height: 26rem;
+    flex-direction: column;
+    padding: 2rem;
+    background: #f8f5ed;
+    box-shadow: 0 24px 45px rgba(38, 34, 27, 0.2);
+    color: #263d39;
+}
+
+.law-review-paper > p {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 0.93rem;
+    letter-spacing: 0.13em;
+    line-height: 1.2;
+}
+
+.law-review-rule {
+    width: 100%;
+    height: 1px;
+    margin-top: 1.1rem;
+    background: #a1855c;
+}
+
+.law-review-paper > strong {
+    margin: auto 0;
+    font-family: Georgia, serif;
+    font-size: clamp(2.4rem, 5vw, 4.1rem);
+    font-weight: 400;
+    letter-spacing: -0.06em;
+    line-height: 0.9;
+}
+
+.law-review-edition {
+    color: #876e4b;
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    line-height: 1.7;
+}
+
+.law-review-footer {
+    margin-top: 1.8rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid #c9c0af;
+    color: #706b60;
+    font-size: 0.52rem;
+    letter-spacing: 0.11em;
+}
+
+.law-review-caption {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    color: #5b584f;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
 .project-preview-column {
     display: flex;
     padding: 1.5rem;
@@ -633,6 +815,10 @@
         min-height: 27rem;
     }
 
+    .project-art {
+        min-height: 27rem;
+    }
+
     .project-preview-frames {
         height: calc(27rem - 3rem);
     }
@@ -664,6 +850,33 @@
     .project-preview {
         min-height: 22rem;
         border-radius: 0.9rem;
+    }
+
+    .project-art {
+        min-height: 22rem;
+        border-radius: 0.9rem;
+    }
+
+    .law-review-paper {
+        width: min(72%, 18rem);
+        min-height: 18rem;
+        padding: 1.3rem;
+    }
+
+    .law-review-paper > p {
+        font-size: 0.72rem;
+    }
+
+    .law-review-paper > strong {
+        font-size: clamp(2.1rem, 11vw, 3rem);
+    }
+
+    .podcast-art-content {
+        padding: 1.35rem;
+    }
+
+    .podcast-art-content > strong {
+        font-size: clamp(2rem, 10vw, 3rem);
     }
 
     .project-preview-frames {

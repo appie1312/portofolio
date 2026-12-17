@@ -23,10 +23,6 @@
   ],
   "rewrites": [
     {
-      "source": "/gmos",
-      "destination": "/index.html"
-    },
-    {
       "source": "/over-mij",
       "destination": "/over-mij/index.html"
     },
@@ -35,28 +31,8 @@
       "destination": "/projecten/index.html"
     },
     {
-      "source": "/projecten/pokemon",
-      "destination": "/projecten/pokemon/index.html"
-    },
-    {
-      "source": "/projecten/list",
-      "destination": "/projecten/list/index.html"
-    },
-    {
-      "source": "/projecten/teams",
-      "destination": "/projecten/teams/index.html"
-    },
-    {
-      "source": "/projecten/rijschool",
-      "destination": "/projecten/rijschool/index.html"
-    },
-    {
       "source": "/privacy",
       "destination": "/privacy/index.html"
-    },
-    {
-      "source": "/projecten/list/:name",
-      "destination": "/index.html"
     }
   ]
 }

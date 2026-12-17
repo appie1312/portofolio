@@ -11,7 +11,7 @@ export const pageSeo = {
     },
     "/projecten": {
         title: "Projecten | Portfolio Abdulkadir",
-        description: "Bekijk projecten van Abdulkadir Abdalla, waaronder de website voor Maarssen Telecom met React, SCSS, Bootstrap, Supabase, Vercel en TransIP.",
+        description: "Bekijk het werk van Abdulkadir Abdalla aan de website van Podcast Jungle en de layout voor Human European Law Review 2026.",
     },
     "/privacy": {
         title: "Privacyverklaring | Portfolio Abdulkadir",

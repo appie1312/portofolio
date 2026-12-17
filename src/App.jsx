@@ -14,14 +14,12 @@ const OverMij = lazy(() => import('./components/over-mij.jsx'));
 const Projecten = lazy(() => import('./components/projecten.jsx'));
 const NotFound = lazy(() => import('./components/not-found.jsx'));
 const Privacy = lazy(() => import('./components/privacy.jsx'));
-const GmosApp = lazy(() => import('./gmos/GmosApp.jsx'));
 
 const routes = [
   { path: "/", element: <Home /> },
   { path: "/over-mij", element: <OverMij /> },
   { path: "/projecten", element: <Projecten /> },
   { path: "/privacy", element: <Privacy /> },
-  { path: "/gmos", element: <GmosApp /> },
   { path: "*", element: <NotFound /> },
 ];
 
@@ -77,7 +75,7 @@ function App() {
     pathname === "/over-mij" ||
     pathname === "/projecten" ||
     pathname === "/privacy";
-  const showFooter = pathname !== "/gmos" && (pathname === "/projecten" || !pathname.startsWith("/projecten"));
+  const showFooter = pathname === "/projecten" || !pathname.startsWith("/projecten");
 
   const routeFallback = (
     <div className="route-loading-state">
@@ -87,6 +85,7 @@ function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">Ga naar de inhoud</a>
       {pathname === "/" && introActive && <IntroAnimation onComplete={finishIntro} />}
       {showNavbar && <Navbar key={location.pathname} introActive={pathname === "/" && introActive} />}
 

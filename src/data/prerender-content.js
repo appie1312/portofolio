@@ -16,11 +16,11 @@ export const prerenderContent = {
         ],
     },
     "/projecten": {
-        heading: "Softwareprojecten van Abdulkadir",
-        intro: "Bekijk mijn werk, waaronder de website voor Maarssen Telecom.",
+        heading: "Projecten van Abdulkadir",
+        intro: "Bekijk mijn werk aan de website van Podcast Jungle en de layout voor Human European Law Review 2026.",
         links: [
             { href: "/over-mij", label: "Meer over mij" },
-            { href: "https://maarssentelecom.nl/", label: "Bekijk Maarssen Telecom" },
+            { href: "/projecten", label: "Bekijk mijn projecten" },
         ],
     },
     "/privacy": {
